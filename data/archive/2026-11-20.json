@@ -2062,7 +2062,13 @@
 "reason": "叙述性综述，受综述上限约束，信息量一般",
 "abstract": "[Clinical nutrition ESPEN] Artificial intelligence (AI) is increasingly being investigated as a tool for precision nutrition because it can analyse heterogeneous dietary, clinical, physiological, behavioural, and molecular data. This narrative review critically examines how machine learning, deep learning, computer vision, natural language processing, explainable AI, continuous glucose monitoring, wearable technologies, and multi-omics approaches may support individualized nutritional assessment and decision-making. Particular attention is given to the distinction between predictive research, digital personalized nutrition, AI-enabled clinical interventions, and commercial nutrition platforms. Current evidence shows that personalized digital nutrition can improve selected dietary behaviours, while observational AI and multi-omics studies can predict substantial inter-individual variation in metabolic responses. Importantly, evidence that an AI-enabled intervention improves clinical outcomes is still limited and is concentrated in selected settings, including a multicentre randomized trial of an AI-based dietary management platform in adults with type 2 diabetes. Emerging technologies such as large language models, digital twins, federated learning, and adaptive algorithms remain promising but require prospective clinical validation. Major barriers include data quality, algorithmic bias, privacy, interoperability, model transparency, regulatory uncertainty, and limited external validation. Future research should prioritize pragmatic multicentre randomized trials, transparent reporting of model performance, independent validation, health-economic evaluation, and clinically meaningful outcomes. AI should therefore be considered an adjunct to evidence-based nutritional care rather than a replacement for professional clinical judgement. The review differs from technology-centred and methodology-focused reviews by explicitly linking AI modalities and multi-omics data with evidence maturity, clinical trial findings, implementation barriers, and the level of inference justified for each technology.",
 "day": "2026-11-20",
-"rank": 8.14
+"rank": 8.14,
+"also": [
+{
+"source": "PubMed · Journal of the American Nutrition Association",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43099952/"
+}
+]
 },
 {
 "title": "AI-Driven Monitoring of Biomechanical Loading in Mild Traumatic Brain Injury.",

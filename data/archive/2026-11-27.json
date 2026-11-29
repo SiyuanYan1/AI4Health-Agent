@@ -99,7 +99,8 @@
 "abstract_days": [
 "2026-11-27",
 "2026-11-28",
-"2026-11-29"
+"2026-11-29",
+"2026-11-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -200,7 +201,8 @@
 "abstract_days": [
 "2026-11-27",
 "2026-11-28",
-"2026-11-29"
+"2026-11-29",
+"2026-11-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: empty"
 },
@@ -270,7 +272,8 @@
 "abstract_days": [
 "2026-11-27",
 "2026-11-28",
-"2026-11-29"
+"2026-11-29",
+"2026-11-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -308,7 +311,8 @@
 "abstract_days": [
 "2026-11-27",
 "2026-11-28",
-"2026-11-29"
+"2026-11-29",
+"2026-11-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -342,7 +346,8 @@
 "abstract_days": [
 "2026-11-27",
 "2026-11-28",
-"2026-11-29"
+"2026-11-29",
+"2026-11-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -380,7 +385,8 @@
 "abstract_days": [
 "2026-11-27",
 "2026-11-28",
-"2026-11-29"
+"2026-11-29",
+"2026-11-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -417,7 +423,8 @@
 "abstract_days": [
 "2026-11-27",
 "2026-11-28",
-"2026-11-29"
+"2026-11-29",
+"2026-11-30"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1394,7 +1401,8 @@
 "abstract_days": [
 "2026-11-27",
 "2026-11-28",
-"2026-11-29"
+"2026-11-29",
+"2026-11-30"
 ],
 "abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
 },

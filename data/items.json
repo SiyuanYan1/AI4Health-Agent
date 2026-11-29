@@ -1,5 +1,679 @@
 [
  {
+  "title": "RD-Embed: unified representations of rare-disease knowledge from clinical records",
+  "link": "https://www.nature.com/articles/s41746-026-03496-3",
+  "date": "2026-11-29T00:00:00+00:00",
+  "source": "npj Digital Medicine",
+  "source_group": "npj Digital Medicine",
+  "home": "",
+  "thin": false,
+  "badge": "DOI 10.1038/s41746-026-03496-3",
+  "pop": null,
+  "id": "7341d7b2b9fa",
+  "keep": true,
+  "zh_title": "RD-Embed：基于临床记录的罕见病知识统一表征",
+  "summary": "提出三阶段表征框架 RD-Embed，对齐临床文本与 SNOMED 信号并用图学习优化，用于从异构临床记录中检索罕见病。",
+  "key_points": [
+   "三阶段：保留领域知识的基础空间、文本与SNOMED对齐、图学习精炼",
+   "在十个罕见病数据集上评估",
+   "文文本加表型特征时 top-10 诊断检索最高超过50%"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "临床NLP",
+   "电子病历",
+   "医学大模型"
+  ],
+  "evidence": "同行评审",
+  "score": 6,
+  "reason": "领域专用表征方法，十数据集评估；外部验证信息不足，属值得一看档",
+  "abstract": "Rare diseases often present with incomplete, evolving symptoms and signs scattered across clinical notes and coded records, making diagnosis and gene discovery difficult even when genomic data are available. Existing approaches either depend on curated phenotype profiles or use general biomedical language models that are not aligned to rare-disease knowledge, limiting performance in early or ambiguous clinical presentations. Here, we show that RD-Embed – a three-stage representation framework that builds a base space that preserves domain knowledge, aligns clinical text and SNOMED-derived signals, and refines relationships with graph-based learning – enables robust rare-disease retrieval from heterogeneous clinical records. Across ten rare-disease datasets, RD-Embed attains up to >50% top-ten diagnostic retrieval using combined text and phenotype features, compared with ~30% on average for other embedding models and similarly sized large language models. On an EHR stress test, clinical alignment substantially improves text-based retrieval compared with ontology-only representations, supporting use in routine EHR data. We suggest that RD‑Embed is a lightweight model that can be incorporated into existing hospital systems to support rare‑disease identification and diagnosis, as well as gene prioritization.",
+  "day": "2026-11-30",
+  "rank": 11.81,
+  "zh_abstract": "罕见病的症状和体征往往不完整且不断演变，散见于临床记录和编码记录中，因此即使有基因组数据，诊断和基因发现仍然困难。现有方法要么依赖经过整理的表型谱，要么使用未与罕见病知识对齐的通用生物医学语言模型，从而限制了其在早期或表现不明确的临床情形中的性能。在此，我们证明 RD-Embed 能够从异质性临床记录中实现稳健的罕见病检索。RD-Embed 是一个三阶段表征框架：构建保留领域知识的基础空间，对齐临床文本与源自 SNOMED 的信号，并通过基于图的学习优化关系。在十个罕见病数据集中，RD-Embed 结合文本和表型特征，前十位诊断检索率最高可达 >50%，而其他嵌入模型和规模相近的大语言模型平均约为 30%。在电子健康记录（EHR）压力测试中，与仅使用本体的表征相比，临床对齐显著提高了基于文本的检索效果，支持其在常规 EHR 数据中的应用。我们认为，RD-Embed 是一种轻量级模型，可整合到现有医院系统中，以支持罕见病识别与诊断以及基因优先级排序。"
+ },
+ {
+  "title": "The SAGES Critical View of Safety challenge: A global benchmark for AI-assisted surgical quality assessment",
+  "link": "https://www.sciencedirect.com/science/article/pii/S1361841526004706?dgcid=rss_sd_all",
+  "date": "2026-11-29T22:30:23.978524+00:00",
+  "source": "Medical Image Analysis",
+  "source_group": "Medical Image Analysis",
+  "home": "",
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "304948d456e4",
+  "keep": true,
+  "zh_title": "SAGES 关键安全视野挑战：AI 辅助手术质量评估的全球基准",
+  "summary": "Medical Image Analysis 发表的全球挑战赛基准，面向 AI 辅助手术质量评估（关键安全视野），多团队参与。",
+  "key_points": [
+   "聚焦腹腔镜手术关键安全视野评估",
+   "为全球性挑战赛基准",
+   "多个国际团队参与"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "手术",
+   "基准",
+   "医学影像"
+  ],
+  "evidence": "同行评审",
+  "score": 6,
+  "reason": "手术视频领域的多团队全球基准，但摘要信息有限，属值得一看档",
+  "abstract": "Publication date: February 2027 Source: Medical Image Analysis, Volume 116 Author(s): Deepak Alapatt, Jennifer Eckhoff, Zhiliang Lyu, Yutong Ban, Jean-Paul Mazellier, Sarah Choksi, Kunyi Yang, Po-Hsing Chiang, Noemi Zorzetti, Samuele Cannas, Daniel Neimark, Omri Bar, Amine Yamlahi, Jakob Hennighausen, Xiaohan Wang, Rui Li, Long Liang, Yuxian Wang, Saurabh Koju, Binod Bhattarai",
+  "day": "2026-11-30",
+  "rank": 11.0,
+  "zh_abstract": "出版日期：2027年2月 来源：Medical Image Analysis，第116卷 作者：Deepak Alapatt, Jennifer Eckhoff, Zhiliang Lyu, Yutong Ban, Jean-Paul Mazellier, Sarah Choksi, Kunyi Yang, Po-Hsing Chiang, Noemi Zorzetti, Samuele Cannas, Daniel Neimark, Omri Bar, Amine Yamlahi, Jakob Hennighausen, Xiaohan Wang, Rui Li, Long Liang, Yuxian Wang, Saurabh Koju, Binod Bhattarai"
+ },
+ {
+  "title": "AI-assisted coronary CT angiography interpretation by emergency physicians for patients with intermediate-risk chest pain: protocol for a prospective randomised controlled trial.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43098571/",
+  "date": "2026-11-26T00:00:00+00:00",
+  "badge": "DOI 10.1136/bmjopen-2026-124102",
+  "source": "PubMed · BMJ open",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "001db216e49e",
+  "keep": true,
+  "zh_title": "急诊医师AI辅助冠脉CTA解读：前瞻性随机对照试验方案",
+  "summary": "在首尔Severance医院开展的单中心前瞻性RCT方案，评估AI辅助能否改善急诊医师对中危胸痛患者冠脉CTA的解读。",
+  "key_points": [
+   "患者1:1随机分入AI辅助或无辅助解读",
+   "评估≥50%狭窄判读及诊断信心",
+   "两名放射科医师盲法评估"
+  ],
+  "section": "临床预测与决策",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "临床决策支持",
+   "临床落地"
+  ],
+  "evidence": "同行评审",
+  "score": 6,
+  "reason": "RCT设计与人机对照加分，但为方案且单中心，尚无结果",
+  "abstract": "[BMJ open] Timely expert coronary CT angiography (CCTA) interpretation is not always available in emergency departments. Artificial intelligence (AI) tools show promising standalone diagnostic performance, but their prospective impact on emergency physicians (EPs) remains uncertain. This trial will assess whether AI assistance improves EP interpretation. This single-centre, prospective, open-label, parallel-group randomised controlled trial is conducted at Severance Hospital, Seoul, Republic of Korea. Adults with acute chest pain, a History, ECG, Age, Risk factors, Troponin score of 4–6 and a clinical CCTA order will be eligible. After consent and enrolment, patients will be randomised 1:1 before CCTA acquisition to AI-assisted or unaided EP interpretation. EPs will report ≥50% luminal stenosis in four major coronary vessels and diagnostic confidence. Two cardiovascular radiologists blinded to AI outputs, EP assessments and allocation will provide the consensus reference standard. The primary outcome will be the between-group difference in per-patient negative predictive value. Secondary outcomes will include other patient-level and vessel-level diagnostic measures, confidence and protocol deviations; cardiology consultation and time to disposition will be exploratory. The target is 620 patients including dropout. One interim analysis has been conducted. The primary modified intention-to-treat analysis will exclude cases with EP exposure to radiology interpretation before study assessment; AI failures will remain in the assigned group. The Severance Hospital institutional review board approved the study (4-2025-1002). Written informed consent will be obtained. Results will be disseminated through peer-reviewed publication and conferences. NCT07235657.",
+  "day": "2026-11-30",
+  "rank": 9.85,
+  "zh_abstract": "[BMJ open] 急诊科并非总能获得及时的专家冠状动脉CT血管造影（CCTA）解读。人工智能（AI）工具在独立诊断性能方面显示出良好前景，但其对急诊医师（EP）的前瞻性影响仍不确定。本试验将评估AI辅助是否能改善EP的解读。这是一项在韩国首尔Severance医院开展的单中心、前瞻性、开放标签、平行组随机对照试验。符合条件的为急性胸痛成人患者，其History、ECG、Age、Risk factors、Troponin（HEART）评分为4–6分，且有临床CCTA医嘱。在获得同意并入组后，患者将在CCTA采集前按1:1随机分配至AI辅助或无辅助的EP解读。EP将报告四条主要冠状动脉血管的管腔狭窄≥50%情况及诊断信心。两名对AI输出、EP评估和分组均设盲的心血管放射科医师将提供共识参考标准。主要结局为组间每名患者阴性预测值的差异。次要结局包括其他患者水平和血管水平的诊断指标、信心及方案偏离；心脏科会诊和处置时间将作为探索性结局。目标样本量为620例（包括脱落）。已进行一次中期分析。主要的改良意向性治疗分析将排除在研究评估前EP接触过放射学解读的病例；AI失败的病例将保留在所分配的组中。Severance医院机构审查委员会已批准本研究（4-2025-1002）。将获取书面知情同意。结果将通过同行评审出版物和学术会议传播。NCT07235657。"
+ },
+ {
+  "title": "AutoMiSeg: Automatic Medical Image Segmentation via Test-Time Adaptation of Foundation Models.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43105698/",
+  "date": "2026-11-28T00:00:00+00:00",
+  "badge": "DOI 10.5244/c.40.182",
+  "source": "PubMed · BMVC : proceedings of the British Machine Vision Conference. British Machine Vision Conference",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "f36d7b27d9e9",
+  "keep": true,
+  "zh_title": "AutoMiSeg：基于基础模型测试时自适应的自动医学图像分割",
+  "summary": "提出零样本自动分割流程，组合现成视觉-语言模型与可提示分割模型，通过提示增强和测试时自适应应对域差异。",
+  "key_points": [
+   "用 grounding 模型生成初始边界框",
+   "提示增强模块后接可提示分割模型",
+   "针对域差异与结果验证引入测试时自适应"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "医学大模型",
+   "多模态"
+  ],
+  "evidence": "同行评审",
+  "score": 5,
+  "reason": "新颖零样本方法，摘要未见充分验证细节，属值得一看档",
+  "abstract": "[BMVC : proceedings of the British Machine Vision Conference. British Machine Vision Conference] Medical image segmentation is vital for clinical diagnosis, yet current deep learning methods often demand extensive expert effort, i.e., either through annotating large training datasets or providing prompts at inference time for each new case. This paper introduces a zero-shot and automatic segmentation pipeline that combines off-the-shelf vision-language and segmentation foundation models. Given a medical image and a task definition (e.g., \"segment the optic disc in an eye fundus image\"), our method uses a grounding model to generate an initial bounding box, followed by a visual prompt boosting module that enhances the prompts, which are then processed by a promptable segmentation model to produce the final mask. To address the challenges of domain gap and result verification, we introduce a test-time adaptation framework featuring a set of learnable adaptors that align the medical inputs with foundation model representations. Its hyperparameters are optimized via Bayesian Optimization, guided by a proxy validation model without requiring ground-truth labels. Our pipeline offers an annotation-efficient and scalable solution for zero-shot medical image segmentation across diverse tasks. Our pipeline is evaluated on seven diverse medical imaging datasets and shows promising results. By proper decomposition and test-time adaptation, our fully automatic pipeline not only substantially surpasses the previously best-performing method, yielding a 69% relative improvement in accuracy (Dice Score from 42.53 to 72.02), but also performs competitively with weakly-prompted interactive foundation models.",
+  "day": "2026-11-30",
+  "rank": 9.14,
+  "zh_abstract": "[BMVC : proceedings of the British Machine Vision Conference. British Machine Vision Conference] 医学图像分割对临床诊断至关重要，但当前的深度学习方法往往需要大量专家投入，即要么标注大型训练数据集，要么在推理时针对每个新病例提供提示。本文提出了一种零样本、自动的分割流程，结合了现成的视觉-语言基础模型和分割基础模型。给定一幅医学图像和一项任务定义（例如“在眼底图像中分割视盘”），我们的方法使用定位（grounding）模型生成初始边界框，随后由视觉提示增强模块对提示进行增强，再由可提示分割模型处理以生成最终掩码。为应对领域差异和结果验证方面的挑战，我们提出了一种测试时自适应框架，其包含一组可学习的适配器，使医学输入与基础模型的表征对齐。其超参数通过贝叶斯优化进行优化，由代理验证模型引导，无需真实标签。我们的流程为跨多种任务的零样本医学图像分割提供了一种标注高效且可扩展的解决方案。该流程在七个不同的医学影像数据集上进行了评估，显示出良好的结果。通过恰当的任务分解和测试时自适应，我们的全自动流程不仅大幅超越此前表现最好的方法，准确度相对提高69%（Dice分数从42.53提高到72.02），而且与弱提示的交互式基础模型相比也具有竞争力。"
+ },
+ {
+  "title": "Interleaved hybrid spatiotemporal modeling with linear temporal complexity for surgical workflow recognition",
+  "link": "https://www.sciencedirect.com/science/article/pii/S1361841526004767?dgcid=rss_sd_all",
+  "date": "2026-11-29T22:30:23.978524+00:00",
+  "source": "Medical Image Analysis",
+  "source_group": "Medical Image Analysis",
+  "home": "",
+  "thin": false,
+  "badge": "",
+  "pop": null,
+  "id": "59545f5ffee7",
+  "_abs_err": "page: HTTP Error 403: Forbidden",
+  "keep": true,
+  "zh_title": "线性时间复杂度的交错混合时空建模用于手术流程识别",
+  "summary": "Medical Image Analysis 论文，提出交错混合时空建模方法，具有线性时间复杂度，用于手术流程识别。",
+  "key_points": [],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "手术",
+   "医学影像"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "仅有标题与作者信息，方法细节不明，属增量档",
+  "day": "2026-11-30",
+  "rank": 9.0,
+  "abstract_days": [
+   "2026-11-30"
+  ],
+  "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
+ },
+ {
+  "title": "Dual-Magnification Deep Learning Predicts KRASG12D Status from H&E Images of Pancreatic Cancer: A Multi-Cohort Study.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43089428/",
+  "date": "2026-11-15T00:00:00+00:00",
+  "badge": "DOI 10.3390/genes17111432",
+  "source": "PubMed · Genes",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "6b7d70518df9",
+  "keep": true,
+  "zh_title": "双倍率深度学习从H&E图像预测胰腺癌KRAS G12D状态：多队列研究",
+  "summary": "提出多尺度框架，从H&E全切片图像（并整合CT）预测胰腺癌KRAS G12D突变状态，使用TCGA、CPTAC训练，并在大阪都市大学医院独立外部队列验证。",
+  "key_points": [
+   "首次尝试等位基因特异性突变预测",
+   "TCGA与CPTAC训练，外部医院队列验证",
+   "可辅助筛选需分子检测的患者"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "病理",
+   "肿瘤",
+   "多模态"
+  ],
+  "evidence": "同行评审",
+  "score": 6,
+  "reason": "病理突变预测有外部验证，但样本量与结果不详，属值得一看档，命中病理偏好",
+  "abstract": "[Genes] Background: KRAS mutations occur in over 90% of pancreatic ductal adenocarcinomas (PDAC), and KRASG12D is the most frequent variant. G12D-selective inhibitors are now in clinical development, but computational pathology has so far predicted mutation status only at the gene level, leaving allele-specific prediction unexplored. Because genomic testing can be time-consuming and costly, a tool that predicts KRASG12D mutation status from routine hematoxylin and eosin (H&E) images could help identify patients for confirmatory molecular testing and potential treatment with KRASG12D inhibitors. Here we present a multi-scale framework that predicts KRASG12D status from H&E whole-slide images, with integration of computed tomography (CT). Methods: Two public cohorts (TCGA, CPTAC) formed the training set, and an independent external cohort (Osaka Metropolitan University Hospital) served as validation. We developed a dual-magnification pipeline. In the high-magnification branch, a pathology foundation model (CONCH v1.5) was fine-tuned with low-rank adaptation (LoRA) and an attention-based multiple-instance learning head on 20× patches; in the low-magnification branch, a generative image model encoded a whole-slide overview. The two branches were integrated by late fusion into a multi-scale pathomics model, which was further combined with a radiomics model of CT. Results: The multi-scale pathomics model reached a pooled internal test area under the receiver operating characteristic curve (AUC) of 0.611 and an external AUC of 0.701. In the external patients with CT, the combined model reached an AUC of 0.772, compared with 0.753 for pathomics alone. Conclusions: KRASG12D status leaves a signal in routine H&E images and CT of PDAC that deep learning can detect and that transfers to an independent institution. After prospective validation, the framework might help prioritize patients for KRAS testing.",
+  "day": "2026-11-30",
+  "rank": 8.95,
+  "zh_abstract": "[Genes]【背景】超过90%的胰腺导管腺癌（PDAC）存在KRAS突变，其中KRASG12D是最常见的变异类型。G12D选择性抑制剂目前正处于临床开发阶段，但迄今为止，计算病理学仅在基因水平预测突变状态，等位基因特异性预测尚未被探索。由于基因检测可能耗时且费用高昂，一种能够根据常规苏木精-伊红（H&E）图像预测KRASG12D突变状态的工具，有助于筛选出需进行确证性分子检测并可能接受KRASG12D抑制剂治疗的患者。在此，我们提出一种多尺度框架，可根据H&E全切片图像预测KRASG12D状态，并整合计算机断层扫描（CT）。\n【方法】两个公共队列（TCGA、CPTAC）构成训练集，一个独立的外部队列（大阪都市大学医院）用作验证。我们开发了双倍率流程。在高倍率分支中，采用低秩适配（LoRA）对病理基础模型（CONCH v1.5）进行微调，并在20×图像块上结合基于注意力的多示例学习头；在低倍率分支中，使用生成式图像模型对全切片概览图进行编码。两个分支通过后期融合整合为多尺度病理组学模型，并进一步与CT影像组学模型相结合。\n【结果】多尺度病理组学模型在合并的内部测试中受试者操作特征曲线下面积（AUC）为0.611，外部AUC为0.701。在有CT的外部患者中，联合模型的AUC为0.772，而单独使用病理组学为0.753。\n【结论】KRASG12D状态在PDAC的常规H&E图像和CT中留有信号，深度学习可以检测到该信号，并且可迁移至独立机构。经前瞻性验证后，该框架可能有助于确定KRAS检测的优先患者。"
+ },
+ {
+  "title": "Artificial Intelligence in Colorectal Cancer Histopathology: From Image Analysis to Clinical Translation-A Systematic Review.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43088186/",
+  "date": "2026-11-15T00:00:00+00:00",
+  "badge": "DOI 10.3390/cancers18223656",
+  "source": "PubMed · Cancers",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "47e834bd7242",
+  "keep": true,
+  "zh_title": "结直肠癌组织病理AI：系统综述",
+  "summary": "PRISMA系统综述纳入102项H&E病理CNN研究，仅21.6%在独立外部队列测试固定模型，临床转化证据有限。",
+  "key_points": [
+   "纳入102项研究，多为二分类肿瘤/良性判别（53.9%）",
+   "超半数仅评估图像块，62.7%依赖公开数据集",
+   "仅21.6%做独立外部队列验证"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "病理",
+   "肿瘤",
+   "临床落地"
+  ],
+  "evidence": "同行评审",
+  "score": 6,
+  "reason": "系统综述，病理方向，结论明确但综述类上限6分",
+  "abstract": "[Cancers] Convolutional neural networks (CNNs) are increasingly applied to haematoxylin and eosin (H&E)-stained colorectal cancer (CRC) histopathology, but it remains unclear how far reported performance reflects readiness for clinical use. Following PRISMA 2020, PubMed and Scopus were searched to 30 August 2026, and two reviewers independently selected studies; 102 studies were included. Each was classified by principal task, level of analysis, and validation strategy, and risk of bias was assessed with an adapted QUADAS-2 tool. Most studies addressed binary tumour-versus-benign classification (53.9%) or multiclass tissue classification (26.5%); dysplasia grading, segmentation, and molecular prediction were less common. Over half evaluated isolated patches, 62.7% relied on public datasets, and only 21.6% tested a fixed model on an independent external cohort. Only 6 (5.9%) studies were at low risk of bias. Near-perfect accuracies came mainly from randomly partitioned benchmarks, performance declined on independent cohorts, and no study reported a prospective trial. This systematic review provides a task- and validation-stratified appraisal of CNNs in CRC histopathology, showing that the main barrier to clinical adoption is no longer algorithmic accuracy but the quality of validation evidence. Patient-level data separation, multicentre external validation, slide-level evaluation, and prospective evaluation of pathologist-AI collaboration are priorities.",
+  "day": "2026-11-30",
+  "rank": 8.95,
+  "zh_abstract": "[Cancers] 卷积神经网络（CNN）越来越多地应用于苏木精-伊红（H&E）染色的结直肠癌（CRC）组织病理学，但已报道的性能在多大程度上反映其临床应用的就绪程度仍不明确。依据 PRISMA 2020，检索了 PubMed 和 Scopus 至 2026 年 8 月 30 日，由两名评审员独立筛选研究；共纳入 102 项研究。按主要任务、分析层级和验证策略对每项研究进行分类，并使用改编的 QUADAS-2 工具评估偏倚风险。大多数研究针对二分类的肿瘤与良性组织分类（53.9%）或多分类组织分类（26.5%）；异型增生分级、分割和分子预测较少见。超过一半的研究评估的是孤立的图像块，62.7% 依赖公共数据集，仅 21.6% 在独立外部队列中测试了固定模型。仅 6 项（5.9%）研究为低偏倚风险。接近完美的准确率主要来自随机划分的基准数据集，在独立队列中性能下降，且没有研究报告前瞻性试验。本系统综述对 CRC 组织病理学中的 CNN 按任务和验证方式进行了分层评价，表明临床应用的主要障碍已不再是算法准确率，而是验证证据的质量。患者层面的数据分离、多中心外部验证、玻片层面评估，以及对病理医师与 AI 协作的前瞻性评估是优先方向。"
+ },
+ {
+  "title": "Development of Cervical Cancer Diagnosis Tool From Histological and Colposcopy Images Using Multimodal Deep Learning Architecture: A Retrospective Dataset-Based Study.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43105430/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "badge": "DOI 10.1002/hsr2.73444",
+  "source": "PubMed · Health science reports",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "bba740da0234",
+  "keep": true,
+  "zh_title": "基于多模态深度学习的宫颈癌诊断工具：组织学与阴道镜图像回顾性研究",
+  "summary": "用 PBViT 提取阴道镜图像特征，CRNet 处理临床史，融合后区分正常、CIN1 与 CIN2+，基于 IARC 图库数据集。",
+  "key_points": [
+   "PBViT 提取阴道镜图像特征",
+   "分层 CNN 处理临床病史特征",
+   "基于 IARC 阴道镜图库回顾性训练"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "多模态",
+   "肿瘤"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "回顾性、公开数据集，未见外部验证，属增量档",
+  "abstract": "[Health science reports] Cervical cancer continues to be a primary contributor to cancer-related mortality, predominantly in lower-resource economies. Analysis of colposcopy images and clinical data is delayed by subjectivity and limited reproducibility. A Multimodal Deep Learning Architecture is designed to diagnose the presence of Normal, CIN1, and CIN2+from colposcopy images and clinical history. The model is trained using the IARC Colposcopy Image Bank dataset. Patch-based vision transformer (PBViT) extracted features from colposcopy images, which captured high-level visual representations. A Hierarchical Convolutional Neural Network (Clinical Representation Network (CRNet)) was used to identify essential features from clinical history to learn discriminative feature embeddings. The feature vectors obtained from both modalities were fused to form a unique feature vector. The proposed model was validated, and it achieved a test accuracy of 91.85%. The proposed model provided better diagnosis of cervical cancer compared to other architectures. The result showed that the combination of the modalities led to a more accurate, reliable, and personalized cervical cancer diagnosis and risk assessment. This type of analysis will empower the doctor and pathologist to diagnose cervical cancer in the early stage.",
+  "day": "2026-11-30",
+  "rank": 7.99,
+  "zh_abstract": "[Health science reports] 宫颈癌仍然是癌症相关死亡的主要原因之一，在低资源经济体尤为突出。阴道镜图像和临床数据的分析受到主观性和可重复性有限的影响而被延误。本研究设计了一种多模态深度学习架构，用于根据阴道镜图像和临床病史诊断正常、CIN1和CIN2+。该模型使用IARC阴道镜图像库数据集进行训练。基于图像块的视觉Transformer（PBViT）从阴道镜图像中提取特征，捕获高层视觉表征。采用分层卷积神经网络（临床表征网络，CRNet）从临床病史中识别关键特征，以学习具有判别力的特征嵌入。将两种模态获得的特征向量融合，形成唯一的特征向量。所提出的模型经过验证，测试准确率达到91.85%。与其他架构相比，所提出的模型对宫颈癌的诊断效果更好。结果表明，多模态的结合使宫颈癌的诊断和风险评估更准确、更可靠且更个体化。此类分析将有助于医生和病理学家在早期诊断宫颈癌。"
+ },
+ {
+  "title": "3D segmentation of brain white matter microstructures from sparsely annotated X-ray Nano-Holotomography data.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43102649/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "badge": "DOI 10.1007/s00429-026-03210-9",
+  "source": "PubMed · Brain structure & function",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "4db8db9ed5db",
+  "keep": true,
+  "zh_title": "稀疏标注XNH数据的脑白质微结构3D分割",
+  "summary": "提出专家参与的3D U-Net框架，用于分割猴脑白质XNH大视野体数据中的轴突、血管、细胞和空泡。",
+  "key_points": [
+   "同步辐射纳米全息断层成像大视野体数据",
+   "稀疏标注+高置信预测经专家修正后迭代训练",
+   "分割轴突、血管、细胞、空泡四类结构"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "神经科学"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "基础神经影像分割，单物种数据，增量档",
+  "abstract": "[Brain structure & function] We present a multi-class 3D segmentation framework for white matter (WM) microstructures in large field-of-view (FOV) volumes up to (~ 202 × 202 × 780 µm3) acquired using synchrotron X-ray Nano-Holotomography (XNH) imaging. XNH offers wide FOV, nanoscale resolution, and fast volumetric acquisition. However, manual segmentation of tiny and densely packed WM microstructures it resolves is infeasible at this scale. We implemented an expert-in-the-loop deep learning approach for segmenting long-range axons, blood vessels, cells, and vacuoles from large XNH volumes of monkey brain WM. Our initial model, a 3D U-Net, was trained on sparsely annotated corpus callosum (CC) data, a region with relatively homogeneous axonal structure. High-confidence predictions (p ≥ 0.7) from CC and more anatomically complex fiber-crossing regions were refined by an expert and incorporated into an iterative training process, expanding the segmented dataset sixfold within four iterations. Using the expanded dataset, we investigated multiple well-established 3D convolutional and transformer-based architectures with multiple loss functions in this segmentation context. We evaluated model performance at two complementary scales: voxel-wise across entire XNH volumes and object-wise on 3D segmented objects. All trained models performed strongly across every class at both scales, with average voxel-wise Dice > 0.8. This work presents an enabling segmentation framework for XNH-based neuroanatomy, demonstrating feasibility at large FOVs approaching a single MRI voxel. We show that integrating deep learning with iterative expert refinement substantially reduces manual annotation burden, providing a scalable framework for microstructural mapping in XNH data and a basis for informing biophysical models used to interpret MRI.",
+  "day": "2026-11-30",
+  "rank": 7.99,
+  "zh_abstract": "[脑结构与功能] 我们提出了一种多类别三维分割框架，用于分割利用同步辐射X射线纳米全息断层成像（X-ray Nano-Holotomography，XNH）获得的大视野（FOV）体数据（最大约 202 × 202 × 780 µm3）中的白质（WM）微结构。XNH 具有视野宽、分辨率达纳米级以及容积采集速度快的特点。然而，在这一尺度上，对其所分辨出的微小且密集排列的白质微结构进行人工分割是不可行的。我们采用专家参与（expert-in-the-loop）的深度学习方法，从猴脑白质的大型 XNH 体数据中分割长程轴突、血管、细胞和空泡。我们的初始模型为 3D U-Net，在稀疏标注的胼胝体（CC）数据上训练，该区域轴突结构相对均一。来自胼胝体及解剖结构更为复杂的纤维交叉区域的高置信度预测（p ≥ 0.7）经专家修正后纳入迭代训练过程，在四次迭代内将已分割数据集扩大了六倍。利用扩充后的数据集，我们在该分割任务中研究了多种成熟的三维卷积和基于 Transformer 的架构，并配合多种损失函数。我们在两个互补的尺度上评估模型性能：覆盖整个 XNH 体数据的体素级评估，以及针对三维分割对象的对象级评估。所有训练的模型在两个尺度上对每个类别均表现良好，平均体素级 Dice > 0.8。本研究提出了一种面向基于 XNH 的神经解剖学的可行分割框架，证明了在接近单个 MRI 体素的大视野下的可行性。我们表明，将深度学习与专家迭代修正相结合可显著减轻人工标注负担，为 XNH 数据中的微结构图谱绘制提供了可扩展的框架，并为用于解释 MRI 的生物物理模型提供依据。"
+ },
+ {
+  "title": "Large Language Models and Professional Formation in Pre-Registration Nursing Education: Relevance to Readiness for Practice-An Integrative Review.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43099953/",
+  "date": "2026-11-27T00:00:00+00:00",
+  "badge": "DOI 10.1155/jonm/8825808",
+  "source": "PubMed · Journal of nursing management",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "6385cfab4b9b",
+  "keep": true,
+  "zh_title": "大语言模型与护理本科生职业养成：整合性综述",
+  "summary": "整合性综述纳入34项实证研究，探讨LLM使用如何影响护理学生职业养成及执业准备。",
+  "key_points": [
+   "遵循Whittemore和Knafl框架",
+   "检索CINAHL、MEDLINE等数据库",
+   "关注LLM辅助表现与独立判断能力差异"
+  ],
+  "section": "落地与监管",
+  "type": "观点",
+  "tags": [
+   "医学大模型",
+   "临床落地"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "医学教育综述，受综述上限约束，增量档",
+  "abstract": "[Journal of nursing management] To synthesise empirical evidence on how large language model (LLM) use may shape professional formation in pre-registration nursing students, examine the relevance of these findings to readiness for transition to practice and consider implications for nursing management. LLMs are increasingly used in learning and assessment through which nursing students develop and demonstrate capability. This raises uncertainty about whether LLM-assisted performance reflects the reasoning and judgement students can demonstrate independently at transition to practice. An integrative review following Whittemore and Knafl's framework included 34 peer-reviewed empirical studies identified through searches of CINAHL, MEDLINE, Scopus and ERIC. Quantitative findings were transformed into narrative form, integrated with qualitative findings and analysed using reflexive thematic analysis. Confidence and assessed performance provided only partial evidence of students' understanding and application of nursing knowledge. Students described defining acceptable LLM use amid limited formal preparation and guidance, while weighing perceived academic benefits against concerns about over-reliance. Studies of guided LLM-supported learning activities involving questioning, verification and refinement reported benefits in assessed decision-making and self-reported critical-thinking disposition or competence. Measures and comparators varied, and no studies followed graduates into practice. LLM-supported learning may contribute to the development of nursing judgement while complicating how confidence and educational achievement are interpreted as evidence of readiness for practice. Clear expectations and guidance are needed to support students in developing and demonstrating their own reasoning and professional responsibility. Education and health-service leaders should agree what reasoning students are expected to demonstrate at graduation and how graduate supervision should build on it. Supervision should explore how graduates justify care for a particular person, recognise uncertainty and decide when assistance or escalation is needed. Transition feedback should inform review of educational preparation and graduate support for safe, person-centred care.",
+  "day": "2026-11-30",
+  "rank": 7.99
+ },
+ {
+  "title": "The First Lawsuits at the Center of Medical AI Adoption.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43096143/",
+  "date": "2026-11-24T00:00:00+00:00",
+  "badge": "DOI 10.2196/116575",
+  "source": "PubMed · Journal of medical Internet research",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "62bda5d0ef44",
+  "keep": true,
+  "zh_title": "医疗AI应用中的首批诉讼",
+  "summary": "JMIR新闻与观点文章，报道围绕医疗AI责任与赔偿的早期诉讼案例。",
+  "key_points": [
+   "AI已进入就诊、研究、保险理赔环节",
+   "责任与法律归属问题凸显",
+   "介绍早期出现的相关诉讼"
+  ],
+  "section": "落地与监管",
+  "type": "观点",
+  "tags": [
+   "监管政策",
+   "公平与安全"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "新闻性观点，有治理意义但信息有限",
+  "abstract": "[Journal of medical Internet research] As AI enters nearly every aspect of the health care journey-from research to intake to insurance claims-new questions around responsibility and liability are being raised. In this News and Perspectives article, JMIR Correspondent Simon Spichak reports on some of the early lawsuits emerging around medical AI.",
+  "day": "2026-11-30",
+  "rank": 7.6,
+  "zh_abstract": "[Journal of medical Internet research] 随着 AI 进入医疗服务过程的几乎每个环节——从研究到接诊再到保险理赔——围绕责任与法律责任的新问题不断被提出。在这篇“新闻与观点”文章中，JMIR 特约记者 Simon Spichak 报道了围绕医疗 AI 出现的一些早期诉讼。"
+ },
+ {
+  "title": "Artificial Intelligence in Critical Care: Exploring Anxiety and Attitudes Among Nurses.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43104632/",
+  "date": "2026-11-28T00:00:00+00:00",
+  "badge": "DOI 10.1111/inr.70268",
+  "source": "PubMed · International nursing review",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "fe85f62f4f6e",
+  "keep": true,
+  "zh_title": "重症护士对AI的焦虑与态度",
+  "summary": "土耳其多中心横断面研究，对388名ICU护士调查其对AI的态度与焦虑及相关个体职业因素。",
+  "key_points": [
+   "多中心描述性横断面研究",
+   "样本388名ICU护士，在线问卷",
+   "使用AI焦虑量表与总体态度量表"
+  ],
+  "section": "落地与监管",
+  "type": "论文",
+  "tags": [
+   "临床落地",
+   "公平与安全"
+  ],
+  "evidence": "同行评审",
+  "score": 3,
+  "reason": "问卷调查、方便抽样，增量档",
+  "abstract": "[International nursing review] Artificial intelligence (AI) technologies are increasingly integrated into healthcare systems. Understanding nurses' attitudes and anxieties towards AI is important for supporting its safe and effective implementation in clinical practice. This descriptive cross-sectional multicentre study aimed to assess attitudes and anxiety towards AI among nurses working in intensive care units (ICUs) in Türkiye and to examine their associations with individual and professional characteristics. The sample consisted of 388 intensive care nurses who voluntarily participated in the study. Data were collected between March and August 2024 using an online questionnaire distributed through snowball sampling. The data collection instruments included the Demographic Data Form, the Artificial Intelligence Anxiety Scale (AIAS) and the General Attitude towards Artificial Intelligence Scale (GAAIS). Electronic informed consent was obtained from all participants before completing the online survey. Data were analysed using descriptive statistics, independent-samples t-tests, one-way ANOVA, Pearson correlation analysis and multiple linear regression with dummy-coded categorical predictors. The same predictor set was entered into all regression models, and Benjamini-Hochberg false discovery rate correction was applied to regression coefficients. The mean age of participants was 33.76 years, and 74.7% were female. Higher positive GAAIS scores were associated with AI knowledge (B = 5.04, p < .001), AI application use (B = 3.86, p = .005), older age (B = 0.37, p = .004) and employment in a training and research hospital (B = 4.79, p < .001), whereas employment in a private hospital was associated with lower positive-attitude scores (B = -5.52, p = .006). Training and research hospital employment was also associated with higher negative GAAIS scores, indicating less negative attitudes (B = 3.98, p < .001), and lower AI anxiety (B = -8.71, p < .001). Compared with bachelor's-degree nurses, associate-degree nurses had higher negative GAAIS scores (B = 4.45, p < .001) and lower AI anxiety (B = -6.85, p = .008). AI knowledge and AI application use were not independently associated with AI anxiety. AI knowledge and AI application use were associated with more positive attitudes towards AI, whereas AI anxiety was more strongly associated with institutional and educational characteristics than with AI exposure. These findings represent associations rather than causal effects and should be inter",
+  "day": "2026-11-30",
+  "rank": 7.14,
+  "zh_abstract": "[International nursing review] 人工智能（AI）技术正越来越多地融入医疗系统。了解护士对 AI 的态度和焦虑，对于支持其在临床实践中安全有效地实施十分重要。这项描述性横断面多中心研究旨在评估土耳其重症监护病房（ICU）护士对 AI 的态度和焦虑，并探讨其与个人及职业特征的关系。样本包括 388 名自愿参加的重症监护护士。数据于 2024 年 3 月至 8 月通过滚雪球抽样发放的在线问卷收集。数据收集工具包括人口统计学资料表、人工智能焦虑量表（AIAS）和对人工智能的一般态度量表（GAAIS）。所有参与者在填写在线问卷前均获得电子知情同意。数据采用描述性统计、独立样本 t 检验、单因素方差分析、Pearson 相关分析以及带哑变量编码分类预测变量的多元线性回归进行分析。所有回归模型纳入相同的预测变量集，并对回归系数进行 Benjamini-Hochberg 错误发现率校正。参与者平均年龄为 33.76 岁，74.7% 为女性。GAAIS 积极态度得分较高与 AI 知识（B = 5.04，p < .001）、使用 AI 应用（B = 3.86，p = .005）、年龄较大（B = 0.37，p = .004）以及在教学研究型医院工作（B = 4.79，p < .001）相关，而在私立医院工作与较低的积极态度得分相关（B = -5.52，p = .006）。在教学研究型医院工作还与较高的 GAAIS 消极态度得分（表示消极态度较少）相关（B = 3.98，p < .001），并与较低的 AI 焦虑相关（B = -8.71，p < .001）。与本科学历护士相比，专科学历护士的 GAAIS 消极态度得分较高（B = 4.45，p < .001），AI 焦虑较低（B = -6.85，p = .008）。AI 知识和 AI 应用使用与 AI 焦虑无独立关联。AI 知识和 AI 应用使用与对 AI 更积极的态度相关，而 AI 焦虑与机构和教育特征的关联比与 AI 接触的关联更强。这些发现代表的是关联而非因果效应，应谨慎解释（原文在此处截断）。"
+ },
+ {
+  "title": "Large language models for mental health.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43101493/",
+  "date": "2026-11-12T00:00:00+00:00",
+  "badge": "DOI 10.3389/fdgth.2026.1901454",
+  "source": "PubMed · Frontiers in digital health",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "abff5dc9d639",
+  "keep": true,
+  "zh_title": "面向精神健康的大语言模型教程式综述",
+  "summary": "教程式综述，用直观方式解释LLM基本概念，旨在弥合LLM开发者与精神健康领域之间的认知鸿沟。",
+  "key_points": [
+   "涵盖专有与开源LLM",
+   "指出开发者与受益社群缺乏共同语言",
+   "讲解技术原理、能力与风险"
+  ],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "医学大模型",
+   "心理健康"
+  ],
+  "evidence": "同行评审",
+  "score": 4,
+  "reason": "教程式综述，精神健康LLM方向，综述上限内",
+  "abstract": "[Frontiers in digital health] Digital technologies have long been explored as a complement to standard procedure in mental health research and practice, ranging from the management of electronic health records to app-based interventions. The recent emergence of large language models (LLMs), both proprietary and open-source ones, represents a major new opportunity on that front. Yet there is still a divide between the community developing LLMs and the one which may benefit from them, thus hindering the beneficial translation of the technology into clinical use. This divide largely stems from the lack of a common language and understanding regarding the technology's inner workings, capabilities, and risks. Our tutorial-style review attempts to bridge this gap by providing intuitive explanations behind the basic concepts related to contemporary LLMs.",
+  "day": "2026-11-30",
+  "rank": 6.84,
+  "zh_abstract": "[Frontiers in digital health] 长期以来，数字技术一直被探索用作心理健康研究和实践中标准流程的补充，范围从电子健康记录管理到基于应用程序的干预。近来出现的大型语言模型（LLM），无论是专有的还是开源的，在这方面带来了重大的新机遇。然而，开发 LLM 的群体与可能从中获益的群体之间仍存在隔阂，从而阻碍了该技术向临床应用的有益转化。这种隔阂主要源于对该技术内部运作、能力和风险缺乏共同的语言和理解。我们这篇教程式综述试图通过对当代 LLM 相关基本概念给出直观的解释来弥合这一差距。"
+ },
+ {
+  "title": "GE HealthCare's icometrix submits MS lesion and brain tumour MRI tools to FDA",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc2N2V3A3SWl5bG9TejRyS0JWa2hjYWZoNUFLQ05MVkVLYk5zZFpiS3JrVTR3XzNSOEZuTlVlTTZodjZsSEFrRnpyc2VyQjNRMHlZN2dvclFYenFvejczN1QzWGNLLVc1MGNfdVlVd3pLczdsTEdaM3JnVFZrTGlSZHFB?oc=5",
+  "date": "2026-11-29T15:26:02+00:00",
+  "source": "Mugglehead Investment Magazine",
+  "source_group": "Google News · FDA AI",
+  "home": "https://mugglehead.com",
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "5f9b4391005e",
+  "keep": true,
+  "zh_title": "GE HealthCare旗下icometrix向FDA提交MS病灶与脑肿瘤MRI工具",
+  "summary": "据报道，GE HealthCare旗下icometrix已向FDA提交多发性硬化病灶和脑肿瘤MRI分析工具的申请。",
+  "key_points": [],
+  "section": "落地与监管",
+  "type": "监管",
+  "tags": [
+   "医学影像",
+   "监管政策",
+   "神经科学"
+  ],
+  "evidence": "新闻",
+  "score": 4,
+  "reason": "仅标题，提交申请尚未获批，属增量档",
+  "day": "2026-11-30",
+  "rank": 6.31
+ },
+ {
+  "title": "AI Sleep Tools Lift Engagement but Not Sleep in Neurological and Psychiatric Patients, Review Finds",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU0VISXlubGloMlg5VHE2VjNQU3BmV01UdmtJT3BYb1FTYmUySlVSc1NQdFJ4VDM1T0pQVlR2MGxsdHlfWGh3aE1iUUY0R0NPRkwzN3djai1Idk1pcVV5dFhvbFI0d0swZFRDU0JybkpucGx0akQzMmhyakZZQkdzeEpWaDJidGFuMmVmYWpGN0NmNHhzUUxLbUpxTVRNdGFlX0lkVkRCWFRMOU16MHNMcDM4RXAxN2UycUlvQWt5SXFrMjFrV3F1VWxiV29sTUJ1aFZWSl91RXhNdw?oc=5",
+  "date": "2026-11-29T02:25:22+00:00",
+  "source": "Tech Times",
+  "source_group": "Google News · FDA AI",
+  "home": "https://www.techtimes.com",
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "5eebf751e995",
+  "keep": true,
+  "zh_title": "综述：AI睡眠工具提升参与度但未改善神经精神患者睡眠",
+  "summary": "报道称一项综述发现，AI睡眠工具可提高神经与精神疾病患者的参与度，但未改善睡眠。",
+  "key_points": [],
+  "section": "数字健康",
+  "type": "论文",
+  "tags": [
+   "数字健康",
+   "心理健康"
+  ],
+  "evidence": "新闻",
+  "score": 4,
+  "reason": "仅标题的综述报道，细节不明，属增量档",
+  "day": "2026-11-30",
+  "rank": 6.31
+ },
+ {
+  "title": "Artifact-guided restoration improves visualization of cellular ultrastructure in cryo-FIB-SEM volumes.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43100293/",
+  "date": "2026-11-16T00:00:00+00:00",
+  "badge": "DOI 10.64898/2026.11.09.765396",
+  "source": "PubMed · bioRxiv : the preprint server for biology",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "dbfb1a4f72d4",
+  "keep": true,
+  "zh_title": "伪影引导修复改善冷冻FIB-SEM超微结构可视化",
+  "summary": "两阶段深度学习框架将冷冻FIB-SEM图像转换至常温域，抑制荷电伪影并增强膜信号。",
+  "key_points": [
+   "在四个实验数据集上伪影减少、膜更清晰",
+   "合成测试显示与参考目标一致性提高",
+   "处理后体数据可用现有分割模型分析"
+  ],
+  "section": "影像与病理",
+  "type": "论文",
+  "tags": [
+   "医学影像",
+   "生成模型"
+  ],
+  "evidence": "预印本",
+  "score": 4,
+  "reason": "生物成像方法预印本，验证有限，增量档",
+  "abstract": "[bioRxiv : the preprint server for biology] Cryogenic focused ion beam scanning electron microscopy (cryo-FIB-SEM) enables volumetric imaging of vitrified specimens, but charging artifacts, high noise and weak membrane contrast hinder the interpretation of biological features. Here we present a two-stage deep-learning-based framework that translates cryo-FIB-SEM images toward the domain of conventional room-temperature FIB-SEM (RT-FIB-SEM), suppressing large-scale charging artifacts and enhancing local membrane signal. Held-out synthetic tests show improved agreement with constructed reference targets, while results on four experimental cryo-FIB-SEM datasets show reduced visible artifacts and clearer membrane features. Processed cryo-FIB-SEM volumes from our two-stage model can be directly analyzed by tools designed for RT-FIB-SEM, and an existing pretrained segmentation model is applied to our model output, yielding extensive predictions of membrane structures. This post-acquisition approach improves the visual inter-pretability and downstream analysis capabilities of cryo-FIB-SEM data without modifying imaging hardware.",
+  "day": "2026-11-30",
+  "rank": 6.0
+ },
+ {
+  "title": "Patient perceptions of artificial intelligence in breast disease management: a cross-sectional survey in China.",
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43101128/",
+  "date": "2026-11-12T00:00:00+00:00",
+  "badge": "DOI 10.3389/fpubh.2026.1973242",
+  "source": "PubMed · Frontiers in public health",
+  "source_group": "PubMed",
+  "home": "",
+  "thin": false,
+  "pop": null,
+  "id": "382278d31fda",
+  "keep": true,
+  "zh_title": "中国乳腺疾病患者对 AI 的认知：横断面调查",
+  "summary": "北京协和医院对乳腺手术患者开展问卷调查，457人完成，评估对AI工具的态度及年龄、教育程度的影响。",
+  "key_points": [
+   "530人受邀，457人完成，应答率86.2%",
+   "2025年3至5月线上问卷",
+   "关注年龄与教育对接受度的影响"
+  ],
+  "section": "落地与监管",
+  "type": "论文",
+  "tags": [
+   "临床落地",
+   "公平与安全"
+  ],
+  "evidence": "同行评审",
+  "score": 3,
+  "reason": "单中心问卷调查，非技术研究，属增量档",
+  "abstract": "[Frontiers in public health] Artificial intelligence (AI) tools are increasingly integrated into healthcare, yet patient perceptions-particularly in breast disease management-remain underexplored. Understanding these attitudes is critical for optimizing AI implementation and addressing disparities in trust and acceptance. To assess patient attitudes toward AI tools in breast disease management and identify how age and education influence willingness to adopt AI in clinical settings in China. A cross-sectional, online, questionnaire-based survey was conducted among patients who underwent surgery for breast diseases in the Department of Breast Surgery at Peking Union Medical College Hospital (PUMCH) through the wenjuanxing application (a survey platform) from March to May 2025. Of 530 invited participants, 457 (response rate: 86.2%) completed the questionnaire, which evaluated prior AI use, trust levels, concerns, and willingness to engage with AI tools. Primary outcomes included perceptions of AI utility, trust in AI versus physician recommendations, privacy concerns, and willingness to use AI for pre-diagnosis, triage, and clinical decision support. Among participants, 91.7% found AI tools at least \"somewhat helpful,\" though 66.7% cited lack of emotional support as a key drawback. When AI and physician advice conflicted, 50.8% fully trusted doctors, while 43.3% preferred integrating both. Willingness to use AI was high for pre-diagnosis (86.0%) and precise triage (92.1%), but lower for clinical diagnosis and treatment assistance (70.0%). Patients across different age groups and educational levels hold generally similar views on AI tools, yet distinct tendencies emerge among subgroups. Multivariable ordinal logistic regression revealed that patients aged over 45 tended to hold more negative evaluations of AI tools, whereas younger individuals showed more positive attitudes. Meanwhile, those with postgraduate education or above tended to express more negative attitudinal sentiment toward AI tools. Patients in this survey demonstrated strong acceptance of AI in breast disease management, but concerns about emotional support, privacy, and accuracy persist. Demographic variations highlight the need for tailored implementation strategies, including transparency protocols and equitable design. Furthermore, these findings provide valuable policy and ethical implications for establishing standardized AI disclosure mechanisms and optimizing human-AI collaborative clinical models, aiming to faci",
+  "day": "2026-11-30",
+  "rank": 5.84,
+  "zh_abstract": "[Frontiers in public health] 人工智能（AI）工具越来越多地融入医疗保健，但患者的看法——尤其是在乳腺疾病管理方面——仍未得到充分研究。了解这些态度对于优化 AI 的实施以及解决信任和接受度方面的差异至关重要。目的：评估患者对乳腺疾病管理中 AI 工具的态度，并确定年龄和教育程度如何影响中国患者在临床环境中采用 AI 的意愿。于2025年3月至5月，通过问卷星应用（一个调查平台），对北京协和医院（PUMCH）乳腺外科接受乳腺疾病手术的患者开展了一项横断面在线问卷调查。在受邀的530名参与者中，457人（应答率：86.2%）完成了问卷，问卷评估了既往 AI 使用情况、信任水平、顾虑以及使用 AI 工具的意愿。主要结局包括对 AI 实用性的看法、对 AI 与医生建议的信任度、隐私顾虑，以及将 AI 用于预诊断、分诊和临床决策支持的意愿。在参与者中，91.7% 认为 AI 工具至少“有些帮助”，但66.7% 将缺乏情感支持视为主要缺点。当 AI 与医生的建议冲突时，50.8% 完全信任医生，43.3% 倾向于将二者结合。使用 AI 的意愿在预诊断（86.0%）和精准分诊（92.1%）方面较高，但在临床诊断和治疗辅助方面较低（70.0%）。不同年龄组和教育水平的患者对 AI 工具的看法总体相似，但亚组之间出现了不同的倾向。多变量有序逻辑回归显示，45岁以上的患者对 AI 工具的评价倾向于更负面，而较年轻的个体态度更为积极。同时，具有研究生及以上学历者对 AI 工具倾向于表达更负面的态度情绪。本调查中的患者对乳腺疾病管理中的 AI 表现出较高的接受度，但对情感支持、隐私和准确性的顾虑依然存在。人口统计学差异凸显了制定量身定制的实施策略的必要性，包括透明度规程和公平的设计。此外，这些发现为建立标准化的 AI 披露机制和优化人机协作临床模式提供了有价值的政策和伦理启示，旨在促进……（原文至此截断）"
+ },
+ {
+  "title": "OpenMed/Inkling2-Mini-MedicalTrialReasoning-v1",
+  "link": "https://huggingface.co/OpenMed/Inkling2-Mini-MedicalTrialReasoning-v1",
+  "date": "2026-11-23T08:02:37.000Z",
+  "pop": "♥ 3",
+  "source": "Hugging Face",
+  "source_group": "Hugging Face",
+  "home": "",
+  "thin": false,
+  "badge": "",
+  "id": "bcabd167cd80",
+  "keep": true,
+  "zh_title": "OpenMed Inkling2-Mini 医学试验推理模型",
+  "summary": "Hugging Face 上发布的医学模型，标签涉及临床试验、定量推理与不良事件，基于 Inkling-2-Mini。",
+  "key_points": [
+   "基础模型为 Inkling-2-Mini",
+   "标签含临床试验与不良事件",
+   "仅有标签信息，无评测细节"
+  ],
+  "section": "大模型与智能体",
+  "type": "模型",
+  "tags": [
+   "医学大模型",
+   "临床决策支持"
+  ],
+  "evidence": "新闻",
+  "score": 3,
+  "reason": "仅模型标签信息，无评测，属增量档",
+  "abstract": "Hugging Face model; tags: transformers, safetensors, inkling2_loop, image-text-to-text, medical, clinical-trials, quantitative-reasoning, adverse-events, inkling, openmed, text-generation, conversational, en, arxiv:2508.01630, base_model:thinkingmachines/Inkling-2-Mini",
+  "day": "2026-11-30",
+  "rank": 5.36,
+  "zh_abstract": "Hugging Face 模型；标签：transformers, safetensors, inkling2_loop, image-text-to-text, medical, clinical-trials, quantitative-reasoning, adverse-events, inkling, openmed, text-generation, conversational, en, arxiv:2508.01630, base_model:thinkingmachines/Inkling-2-Mini"
+ },
+ {
+  "title": "Heroes23/PubMed-Research-Agent",
+  "link": "https://github.com/Heroes23/PubMed-Research-Agent",
+  "date": "2026-11-29T01:36:02Z",
+  "pop": "★ 7",
+  "image": "https://avatars.githubusercontent.com/u/86385393?v=4",
+  "shot": "https://opengraph.githubassets.com/1/Heroes23/PubMed-Research-Agent",
+  "source": "GitHub",
+  "source_group": "GitHub",
+  "home": "",
+  "thin": false,
+  "badge": "",
+  "id": "922ebfb3f53b",
+  "keep": true,
+  "zh_title": "PubMed-Research-Agent：PubMed 检索与摘要智能体（计划中）",
+  "summary": "GitHub 项目，计划构建可检索 PubMed、阅读摘要并生成带引用总结的 AI 助手，目前处于规划阶段。",
+  "key_points": [
+   "Python 实现",
+   "面向医疗研究问题",
+   "检索摘要并生成带引用总结"
+  ],
+  "section": "大模型与智能体",
+  "type": "模型",
+  "tags": [
+   "智能体",
+   "医学大模型"
+  ],
+  "evidence": "新闻",
+  "score": 2,
+  "reason": "仅为计划中的小型个人项目，信息极少",
+  "day": "2026-11-30",
+  "rank": 5.35
+ },
+ {
+  "title": "用AI给病理切片装上\"慧眼\"：诊断对了，治疗就成功了一半",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZkV6YWt1cHhUdXFndVRpZUVETkhWMTc3RVZ4VmttNEN6UFVqbHZpeW54QUpUMUpUM1p4ZmhHTWg4RHZUMHRQMXhGcmJEY2xyaERxMWNfbjlJTVVjNUVEcnZhNXlvdTU3ZWprcU91NTdHLTBWSEFRajBhX19OMjAySWoyQ2l6ZEZYY0xYNw?oc=5",
+  "date": "2026-11-29T06:12:04+00:00",
+  "source": "Sohu",
+  "source_group": "Google News · 中文医疗AI",
+  "home": "https://m.sohu.com",
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "43505c516787",
+  "keep": true,
+  "zh_title": "用AI为病理切片装上“慧眼”",
+  "summary": "报道标题称AI用于病理切片诊断，强调诊断准确对治疗的重要性。",
+  "key_points": [],
+  "section": "影像与病理",
+  "type": "观点",
+  "tags": [
+   "病理"
+  ],
+  "evidence": "新闻",
+  "score": 2,
+  "reason": "仅标题的科普类报道，信息几乎为零",
+  "day": "2026-11-30",
+  "rank": 4.31
+ },
+ {
+  "title": "谷歌：MKA基准测试揭秘多模态智能体短板",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mVTI1dGtQZ01GYUllczBEM1NJejJtcXFuMGl6cE9ueDFhVnNVRVB1UjVYekFHZkh2VWVtdnpkUXFkSi1ZeFp4UlVwemM5V1RWMmswbVBpcjJkZDRKSHp5MmptYVJibHlmUktfRHo5V18?oc=5",
+  "date": "2026-11-29T02:00:00+00:00",
+  "source": "CSDN博客",
+  "source_group": "Google News · 中文医疗AI",
+  "home": "https://blog.csdn.net",
+  "thin": true,
+  "badge": "",
+  "pop": null,
+  "id": "7cea2a7bddb6",
+  "keep": true,
+  "zh_title": "谷歌：MKA 基准揭示多模态智能体短板",
+  "summary": "标题称谷歌的 MKA 基准测试揭示了多模态智能体的短板，无正文，医疗相关性不明。",
+  "key_points": [],
+  "section": "大模型与智能体",
+  "type": "论文",
+  "tags": [
+   "基准",
+   "智能体",
+   "多模态"
+  ],
+  "evidence": "新闻",
+  "score": 2,
+  "reason": "仅标题，医疗相关性不明",
+  "day": "2026-11-30",
+  "rank": 4.31
+ },
+ {
   "title": "Clinical AI agents require oversight beyond answer accuracy",
   "link": "https://www.nature.com/articles/s41746-026-03559-5",
   "date": "2026-11-28T00:00:00+00:00",
@@ -1213,9 +1887,10 @@
   "rank": 11.81,
   "abstract_days": [
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
-  "abstract_err": "springer: empty; page: no abstract in meta (226422 bytes; title: Generating proteins with complex functions | Nature Machine ; text: Generating proteins with complex functions | Nature Machine Intelligence Skip to main content Thank ); europepmc: empty; openalex: empty"
+  "abstract_err": "springer: empty; page: no abstract in meta (227607 bytes; title: Generating proteins with complex functions | Nature Machine ; text: Generating proteins with complex functions | Nature Machine Intelligence Skip to main content Thank ); europepmc: empty; openalex: empty"
  },
  {
   "title": "AI-integrated versus Standard Mammography Screening Pathways: A Systematic Review and Network Meta-Analysis of Diagnostic Accuracy.",
@@ -1314,7 +1989,8 @@
   "rank": 10.0,
   "abstract_days": [
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -3732,7 +4408,8 @@
   "abstract_days": [
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -3833,7 +4510,8 @@
   "abstract_days": [
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: empty"
  },
@@ -3903,7 +4581,8 @@
   "abstract_days": [
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -3941,7 +4620,8 @@
   "abstract_days": [
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -3975,7 +4655,8 @@
   "abstract_days": [
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -4013,7 +4694,8 @@
   "abstract_days": [
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -4050,7 +4732,8 @@
   "abstract_days": [
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -5027,7 +5710,8 @@
   "abstract_days": [
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
  },
@@ -5320,6 +6004,10 @@
    {
     "source": "Radiology Business",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdXd5OUQ4dGl5VktfdTB3TWkycEZaTXVWd0cxQXk2V3RYbThRNEtWTnNiTS1MMk1mM1RLZWFqUnlaQVFqZkdJWW15aTJBdnJJcnpkcG9jWXFDc0ZpVzdHb3p0RTJQMHFnVW1GX2tpVk11SUdZb2lweVY1VUFqcGFnZWlPWndobW5JQ1p1Z1JZTHF1RmphdktYU1BtMkcwWFg0S0hleXNueWdJeDdydlkzcUUySlV5VTFZNU1wbmx6X1Z3d1l2Q09Qc0FmMjYwWjZhSEFTZVFSN0NndmtOdXc?oc=5"
+   },
+   {
+    "source": "Applied Radiology",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMjY1TzhFUy1RcEJ3ZndIOHc2VmlpazRLRjVrbjF5MWpLSlBvWlZuYmJOWmtuRmZJekpGZDdvMnJGSk1lTDU0cE5kMnlCcXc4ajVyQ2dOTUhhdTZwYzBJanBBNjdlNGpaeVFOeDhLUkliZlBCODJNcS1sZm1zczhtQVRPZHpEVlJSTURGVWNpYVdzVUZHbXVVdXlmU3JzbmtvSW9zNlhzOFFYOG83TS1UXzhIdTRMeEZEaWRCaWo5eV9wZlRDdjR4UEp4REFIajA?oc=5"
    }
   ],
   "keep": true,
@@ -8876,9 +9564,10 @@
    "2026-11-26",
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
-  "abstract_err": "springer: empty; page: no abstract in meta (240519 bytes; title: Watch out, AlphaFold: Claude and ChatGPT’s new biology skill; text: Watch out, AlphaFold: Claude and ChatGPT’s new biology skills wow scientists | Nature Skip to main c); europepmc: empty; openalex: empty"
+  "abstract_err": "springer: empty; page: no abstract in meta (240523 bytes; title: Watch out, AlphaFold: Claude and ChatGPT’s new biology skill; text: Watch out, AlphaFold: Claude and ChatGPT’s new biology skills wow scientists | Nature Skip to main c); europepmc: empty; openalex: empty"
  },
  {
   "title": "VoxelSlicer: Adaptive Voxel-wise Slicer for Deformable Image Registration.",
@@ -9896,7 +10585,8 @@
    "2026-11-26",
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -10425,7 +11115,8 @@
    "2026-11-26",
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: HTTP Error 404: Not Found"
  },
@@ -10496,7 +11187,8 @@
    "2026-11-26",
    "2026-11-27",
    "2026-11-28",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-11-30"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: empty"
  },
@@ -25279,7 +25971,13 @@
   "reason": "叙述性综述，受综述上限约束，信息量一般",
   "abstract": "[Clinical nutrition ESPEN] Artificial intelligence (AI) is increasingly being investigated as a tool for precision nutrition because it can analyse heterogeneous dietary, clinical, physiological, behavioural, and molecular data. This narrative review critically examines how machine learning, deep learning, computer vision, natural language processing, explainable AI, continuous glucose monitoring, wearable technologies, and multi-omics approaches may support individualized nutritional assessment and decision-making. Particular attention is given to the distinction between predictive research, digital personalized nutrition, AI-enabled clinical interventions, and commercial nutrition platforms. Current evidence shows that personalized digital nutrition can improve selected dietary behaviours, while observational AI and multi-omics studies can predict substantial inter-individual variation in metabolic responses. Importantly, evidence that an AI-enabled intervention improves clinical outcomes is still limited and is concentrated in selected settings, including a multicentre randomized trial of an AI-based dietary management platform in adults with type 2 diabetes. Emerging technologies such as large language models, digital twins, federated learning, and adaptive algorithms remain promising but require prospective clinical validation. Major barriers include data quality, algorithmic bias, privacy, interoperability, model transparency, regulatory uncertainty, and limited external validation. Future research should prioritize pragmatic multicentre randomized trials, transparent reporting of model performance, independent validation, health-economic evaluation, and clinically meaningful outcomes. AI should therefore be considered an adjunct to evidence-based nutritional care rather than a replacement for professional clinical judgement. The review differs from technology-centred and methodology-focused reviews by explicitly linking AI modalities and multi-omics data with evidence maturity, clinical trial findings, implementation barriers, and the level of inference justified for each technology.",
   "day": "2026-11-20",
-  "rank": 8.14
+  "rank": 8.14,
+  "also": [
+   {
+    "source": "PubMed · Journal of the American Nutrition Association",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43099952/"
+   }
+  ]
  },
  {
   "title": "AI-Driven Monitoring of Biomechanical Loading in Mild Traumatic Brain Injury.",
