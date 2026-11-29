@@ -435,7 +435,13 @@
 "abstract": "[Journal of clinical gastroenterology] In December 2025, the Food and Drug Administration assessed and qualified the first artificial intelligence (AI)-powered tool for use in drug development trials; this AI system evaluates digital liver biopsies for steatohepatitis and fibrosis. However, AI is still being investigated before it can be applied directly to patient care in the field of Hepatology. Current patient-facing applications at most institutions are limited to assistive tools such as computer-aided polyp detection and large language model documentation tools that draft clinic notes and patient communications, although there exist radiographic and pathologic liver AI tools that could function at and may even exceed human capabilities. This review provides a broad introduction to AI and highlights clinical research that use AI to enhance the diagnosis, prognostication, and management of liver diseases. It will also discuss the challenges that will need to be overcome before AI can be adopted to clinical practice.",
 "day": "2026-11-18",
 "rank": 9.31,
-"zh_abstract": "[Journal of clinical gastroenterology] 2025年12月，美国食品药品监督管理局（FDA）评估并认定了首个用于药物研发试验的人工智能（AI）工具；该AI系统可对数字化肝活检切片评估脂肪性肝炎和纤维化。然而，在肝病学领域，AI在能够直接应用于患者诊疗之前仍处于研究阶段。目前大多数机构中面向患者的应用仅限于辅助性工具，如计算机辅助息肉检测，以及用于起草门诊记录和患者沟通内容的大语言模型文书工具，尽管已有一些影像学和病理学肝脏AI工具可能达到甚至超越人类水平。本综述对AI作了较为全面的介绍，并重点介绍了利用AI改进肝病诊断、预后判断和管理的临床研究。本文还将讨论AI应用于临床实践之前需要克服的挑战。"
+"zh_abstract": "[Journal of clinical gastroenterology] 2025年12月，美国食品药品监督管理局（FDA）评估并认定了首个用于药物研发试验的人工智能（AI）工具；该AI系统可对数字化肝活检切片评估脂肪性肝炎和纤维化。然而，在肝病学领域，AI在能够直接应用于患者诊疗之前仍处于研究阶段。目前大多数机构中面向患者的应用仅限于辅助性工具，如计算机辅助息肉检测，以及用于起草门诊记录和患者沟通内容的大语言模型文书工具，尽管已有一些影像学和病理学肝脏AI工具可能达到甚至超越人类水平。本综述对AI作了较为全面的介绍，并重点介绍了利用AI改进肝病诊断、预后判断和管理的临床研究。本文还将讨论AI应用于临床实践之前需要克服的挑战。",
+"also": [
+{
+"source": "PubMed · Frontiers in medicine",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43105543/"
+}
+]
 },
 {
 "title": "From static structures to conformational ensembles: Artificial intelligence for protein sampling and dynamics.",

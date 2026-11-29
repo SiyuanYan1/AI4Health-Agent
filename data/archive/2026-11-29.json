@@ -1,5 +1,40 @@
 [
 {
+"title": "Clinical AI agents require oversight beyond answer accuracy",
+"link": "https://www.nature.com/articles/s41746-026-03559-5",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "npj Digital Medicine",
+"source_group": "npj Digital Medicine",
+"home": "",
+"thin": false,
+"badge": "DOI 10.1038/s41746-026-03559-5",
+"pop": null,
+"id": "01e272360b42",
+"keep": true,
+"zh_title": "临床AI智能体的监督不应止于回答准确性",
+"summary": "文章指出临床AI智能体可跨步骤执行任务，错误的工作叙事会经工具与任务传递，监督应审视其目标、叙事、工具、不确定性与停止条件。",
+"key_points": [
+"智能体安全问题不止于单次回答是否正确",
+"错误叙事可在工具、任务和诊疗间传播",
+"入驻工作流前应审查目标、不确定性与停止条件"
+],
+"section": "落地与监管",
+"type": "观点",
+"tags": [
+"智能体",
+"公平与安全",
+"临床落地"
+],
+"evidence": "同行评审",
+"score": 5,
+"reason": "观点类上限6分；智能体安全治理有参考价值但无实证",
+"title_only": false,
+"abstract": "Clinical AI agents can carry tasks across steps. This changes the safety problem. The question is not only whether an AI system gives a correct response, but what working narrative it carries into action. A wrong narrative can move through tools, tasks, and care. Clinical oversight should examine the agent’s goal, narrative, tools, uncertainty, and stopping conditions before it enters workflow.",
+"day": "2026-11-29",
+"rank": 10.81,
+"zh_abstract": "临床人工智能（AI）智能体能够跨步骤执行任务，这改变了安全问题的性质。问题不仅在于AI系统是否给出了正确的回答，还在于它将何种工作叙事带入行动。错误的叙事可能通过工具、任务和诊疗环节层层传递。在智能体进入工作流程之前，临床监管应当审查其目标、叙事、工具、不确定性和终止条件。"
+},
+{
 "title": "PABbind: A Hierarchical Geometric Framework for Mutation-Involved Antigen-Antibody Interaction Prediction and SARS-CoV-2 Immune Escape Assessment.",
 "link": "https://pubmed.ncbi.nlm.nih.gov/43095962/",
 "date": "2026-11-26T00:00:00+00:00",
@@ -166,6 +201,39 @@
 "day": "2026-11-29",
 "rank": 7.99,
 "zh_abstract": "[实验与分子医学] DNA修复通路维护基因组完整性，但在癌症和其他人类疾病中常常失调。在肿瘤中，DNA修复缺陷推动肿瘤演化，同时产生可被化疗、DNA损伤应答抑制剂和免疫治疗利用的治疗脆弱性。尽管以通路为中心的研究阐明了关键修复机制，但其规模不足以解读现代精准肿瘤学所产生的高维基因组、转录组、影像、结构和临床数据集。人工智能（AI）和机器学习的最新进展通过提供测量DNA修复活性、预测修复结局以及连接多样生物学数据的新方法，有助于弥补这一差距。在此，我们将AI在DNA修复中的应用归纳为一个以生物学为驱动的三波框架：基于突变足迹的修复状态推断；病变水平的修复结局预测；以及用于生物标志物发现、治疗反应预测、合成致死和结构导向药物发现的多模态修复状态推断。我们不止于罗列AI应用，还评估了它们的优势、局限和适用范围。我们还阐明了应如何解读AI的发现，从预测性相关性到经实验支持的机制。最后，我们讨论了模型透明度、数据集偏倚、标签不完善、过拟合、验证和临床转化方面的挑战，并概述了开发以生物学为基础的AI框架的原则，以推动机制发现和精准肿瘤学。AI通过情境感知的修复状态推断重新定义了DNA修复。图形摘要概括了本综述的核心论点：AI可以使DNA修复分析从以通路为中心的描述转向情境感知的修复状态推断。通过整合分子、转录组、细胞、组织水平、微环境、结构和临床信息，AI可帮助推断动态修复状态，建模序列情境对修复结局的影响，连接多尺度生物学证据，并将修复机制与治疗脆弱性联系起来。该框架支持精准肿瘤学中的生物标志物发现、患者分层、靶点优先排序、合成致死发现、治疗选择和反应预测。图由BioRender创建。"
+},
+{
+"title": "Physical Artificial Intelligence in Surgery: Current Status and Future Perspectives for Hand Surgery.",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43104746/",
+"date": "2026-11-26T00:00:00+00:00",
+"badge": "DOI 10.1142/S2424835526300112",
+"source": "PubMed · The journal of hand surgery Asian-Pacific volume",
+"source_group": "PubMed",
+"home": "",
+"thin": false,
+"pop": null,
+"id": "f8a9cae4bf56",
+"keep": true,
+"zh_title": "手外科中的物理人工智能：现状与展望",
+"summary": "综述阐释手术中物理（具身）AI的概念与现状，指出现有主从式机器人不属物理AI，自主能力仍限于临床前和特定任务。",
+"key_points": [
+"da Vinci等主从式机器人缺乏独立感知与决策",
+"具身AI结合感知、预测与行动",
+"目前仅见临床前、特定任务的早期自主性"
+],
+"section": "影像与病理",
+"type": "观点",
+"tags": [
+"手术",
+"医疗器械"
+],
+"evidence": "同行评审",
+"score": 4,
+"reason": "综述类，无新数据，上限偏低",
+"abstract": "[The journal of hand surgery Asian-Pacific volume] Surgical procedures follow a cycle of perception, decision-making and physical execution. While artificial intelligence (AI) has increasingly helped with sensing and decision-making, physical execution still relies on the surgeon's manual skills. Robotic systems such as the da Vinci, Symani and MUSA use a master-slave model, copying the surgeon's movements in real time but lacking independent perception or decision-making. As a result, they are not considered physical AI. Recently, physical (embodied) AI, which combines perception, prediction and action, has shown early signs of task-level autonomy in other surgical fields, but only in preclinical studies and for specific tasks. This review explains the concept and current state of physical AI in surgery, examines how autonomous surgical robotics developed in other fields might be adapted to hand surgery, and discusses the challenges in developing and bringing these systems into clinical use. Level of Evidence: Level V (Therapeutic).",
+"day": "2026-11-29",
+"rank": 7.99,
+"zh_abstract": "[The journal of hand surgery Asian-Pacific volume] 外科手术遵循感知、决策和物理执行的循环。尽管人工智能（AI）在感知和决策方面的帮助日益增多，但物理执行仍依赖外科医生的手工技能。达芬奇（da Vinci）、Symani 和 MUSA 等机器人系统采用主从模式，实时复制外科医生的动作，但缺乏独立的感知或决策能力，因此不被视为物理 AI。近来，结合感知、预测和行动的物理（具身）AI 已在其他外科领域显示出任务层面自主性的早期迹象，但仅限于临床前研究和特定任务。本综述阐释了物理 AI 在外科中的概念和现状，探讨了在其他领域发展起来的自主手术机器人技术如何可能适用于手外科，并讨论了开发这些系统并将其引入临床应用所面临的挑战。证据等级：V 级（治疗性）。"
 },
 {
 "title": "OncoVarAgent: An Autonomous Research Agent for Discovering Potential Therapeutic Strategies for Somatic Cancer Variants Lacking Established Guidance",
@@ -403,6 +471,105 @@
 "zh_abstract": "语言模型可能为分子测量数据提供一种交互界面，但其预测纤维化的能力仍不确定。MASLD-Bench 对基于固定肝脏组学数据集的已存档模型输出进行回顾性评估。我们考察了 19 个任务数据集，共 106,688 条提示，涵盖肝脏转录组、分期队列、疾病进展、扰动迁移以及血浆游离 RNA。每个模型-任务组合的评估子集包含 15–414 个条目，每个家族含 21–179 个样本。评价指标包括准确率、平均绝对误差（MAE）、响应解析覆盖率、95% 置信区间、配对差异和精确 McNemar 检验。组织分析纳入 17 个符合条件的模型。在 163 个共同的二分类条目上，6 个模型的准确率与多数类准确率持平（0.656）；无一超过该水平。Nemotron 的五分类准确率为 0.276，而多数类准确率为 0.264，均匀随机选择的机会水平为 0.200。在可解析的响应中，回归 MAE 分别为：Qwen3-1.7B v5 为 1.142（162/162 可解析），Llama 3.3 70B 为 1.517（150/162 可解析）；在 150 个共同可解析条目上的相应 MAE 分别为 1.127 和 1.517。不同格式和人群下模型排名有所变化。在第二个血浆游离 RNA 队列中，采用仅基于训练集的逐基因预处理时，逻辑回归的准确率为 0.609（95% CI，0.536–0.676），而多数类准确率为 0.531。采用逐样本预处理时，置信区间包含多数类比例。在参考队列中选出的五基因组合在外部验证中的准确率为 0.615，但未确立相对于多数类分类器的配对优越性（McNemar p = 0.133）。基线定义、训练暴露、输出有效性和预处理均会影响结果解读。这些回顾性发现既未确立临床实用性，也未证明语言模型在纤维化分期中具有普遍优势。通俗摘要：人工智能（AI）系统，包括大语言模型，正越来越多地被用于检验其能否解读复杂的医学数据并协助预测疾病。在本研究中，我们评估了几种常用 AI 系统能否预测 MASLD（一种常见的慢性肝病）患者的肝脏瘢痕形成（纤维化）。我们向 AI 模型提供来自肝活检和血液样本的基因活性数据，并要求其对疾病进行分期。我们发现，没有任何 AI 模型优于简单的“多数规则”——即没有模型比直接预测所有患者中最常见的结局更准确。虽然一些模型看起来具有非常低的 e"
 },
 {
+"title": "Ovarify: a generalizable deep learning method for the automatic characterization of ovarian morphology on pelvic ultrasonography",
+"link": "https://www.biorxiv.org/content/10.64898/2026.11.16.761040v1?rss=1",
+"date": "2026-11-28T00:00:00+00:00",
+"source": "bioRxiv",
+"source_group": "bioRxiv",
+"home": "",
+"thin": false,
+"badge": "DOI 10.64898/2026.11.16.761040",
+"pop": null,
+"id": "ec4de2feb8d9",
+"keep": true,
+"zh_title": "Ovarify：盆腔超声卵巢形态自动表征的深度学习方法",
+"summary": "Ovarify 是用于盆腔超声自动表征卵巢体积和窦卵泡计数等形态指标的深度学习流程，基于三中心经阴道超声容积训练，并在留出数据上评估。",
+"key_points": [
+"自动测量卵巢体积与卵泡数，减少操作者依赖",
+"训练数据来自三个中心的经阴道超声容积",
+"预印本，未经同行评审"
+],
+"section": "影像与病理",
+"type": "论文",
+"tags": [
+"医学影像",
+"临床落地"
+],
+"evidence": "预印本",
+"score": 5,
+"reason": "多中心训练的预印本方法，摘要显示有留出评估，但证据有限",
+"abstract": "Ovarian morphology on ultrasonography is commonly used in the assessment of female reproductive health, such as in the diagnostic evaluation of polyendocrine metabolic ovarian syndrome (PMOS) and monitoring of response to assisted reproduction. Standard morphological markers quantified on pelvic ultrasound are ovarian volume (OV) and measures of antral follicle count (AFC) such as follicle number per slice or per ovary (FNPS, FNPO). Manual assessment of these features is operator-dependent, which limits the reliability of these measurements, impacting the delivery of consistent care. To address this, we have developed Ovarify, the first deep learning workflow to automatically characterize ovarian morphology from pelvic ultrasonography across multiple clinical contexts. Ovarify was trained on transvaginal ultrasonographic volumes garnered across three centers and evaluated on a held-out internal test set in addition to three external datasets spanning heterogeneity in image collection protocols, scanner hardware, and populations, across both single frames as well as whole-volumes. Ovarify segmented the ovary and follicles with high fidelity, outperforming U-Net and ResNet-34 baselines (p<0.001). Morphological measurements agreed closely with validated image analysis protocols on an internal test set (OV: Pearson r=0.892, FNPS: r=0.667, FNPO: r=0.770); across external datasets, workflow performance was similar. Ovarify additionally retained performance when evaluated on unseen images of ovaries undergoing controlled ovarian stimulation (FNPS: Pearson r=0.813). Ovarify-derived measurements classified polycystic ovarian morphology with an AUPRC of 0.90 (F1=0.93) using FNPO and 0.80 using OV. Ultimately, Ovarify provides a reproducible, operator-independent characterization of ovarian morphology directly from routinely-acquired pelvic ultrasonograms, generalizing across scanners, acquisition formats, and clinically-distinct imaging contexts. Ovarify automates the assessment of clinically-relevant morphological markers, allowing for the unbiased and consistent evaluation of morphological features.",
+"day": "2026-11-29",
+"rank": 7.81,
+"zh_abstract": "超声检查中的卵巢形态常用于女性生殖健康评估，例如多内分泌代谢性卵巢综合征（PMOS）的诊断评估以及辅助生殖反应的监测。盆腔超声上定量的标准形态学标志物包括卵巢体积（OV）和窦卵泡计数（AFC）的测量指标，如每切面或每侧卵巢的卵泡数（FNPS、FNPO）。对这些特征的手工评估依赖于操作者，限制了测量的可靠性，影响了诊疗的一致性。为此，我们开发了Ovarify，这是首个能在多种临床场景下从盆腔超声自动表征卵巢形态的深度学习工作流程。Ovarify使用来自三个中心的经阴道超声容积数据进行训练，并在一个留出的内部测试集以及三个外部数据集上进行评估，这些外部数据集在图像采集方案、扫描设备和人群方面具有异质性，评估涵盖单帧图像和整个容积。Ovarify对卵巢和卵泡的分割精度很高，优于U-Net和ResNet-34基线（p<0.001）。在内部测试集上，形态学测量结果与经验证的图像分析方案高度一致（OV：Pearson r=0.892，FNPS：r=0.667，FNPO：r=0.770）；在外部数据集中，工作流程表现相似。在评估接受控制性卵巢刺激的卵巢的未见图像时，Ovarify仍保持其性能（FNPS：Pearson r=0.813）。基于Ovarify得出的测量值对多囊卵巢形态进行分类，使用FNPO时AUPRC为0.90（F1=0.93），使用OV时为0.80。总之，Ovarify可直接从常规获取的盆腔超声图像中提供可重复、不依赖操作者的卵巢形态表征，并可泛化至不同扫描仪、采集格式以及临床上不同的成像场景。Ovarify使临床相关形态学标志物的评估自动化，从而能够对形态学特征进行无偏且一致的评价。"
+},
+{
+"title": "Artificial Intelligence for Bone Health Assessment in Hand and Wrist Radiographs: A Systematic Review.",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43104747/",
+"date": "2026-11-24T00:00:00+00:00",
+"badge": "DOI 10.1142/S2424835526500591",
+"source": "PubMed · The journal of hand surgery Asian-Pacific volume",
+"source_group": "PubMed",
+"home": "",
+"thin": false,
+"pop": null,
+"id": "9e97c1a2ccbe",
+"keep": true,
+"zh_title": "AI评估手腕X线片骨健康：系统综述",
+"summary": "系统综述梳理了利用手和腕部X线片、通过机器学习与深度学习评估骨健康的研究，背景是手部骨折可作为骨质疏松性骨折的前哨事件。",
+"key_points": [
+"手与桡骨远端骨折可预示更严重的骨质疏松骨折",
+"手腕X线片常规可得，可用于预测骨健康",
+"综述涵盖机器学习与深度学习方法"
+],
+"section": "影像与病理",
+"type": "论文",
+"tags": [
+"医学影像",
+"临床预测"
+],
+"evidence": "同行评审",
+"score": 4,
+"reason": "专科系统综述，摘要信息有限，未见纳入规模与明确结论",
+"abstract": "[The journal of hand surgery Asian-Pacific volume] Background: Hand and distal radius fractures are increasingly recognised as sentinel events that may precede more serious osteoporotic fractures of the hip and spine. Despite growing awareness of osteoporosis assessment after fragility fractures, adoption into clinical practice has remained inadequate. As frontline providers managing sentinel fractures, hand surgeons are optimally positioned to identify compromised bone health. Because hand and wrist radiographs are routinely obtained in clinics, several approaches have been attempted to predict bone health through upper extremity radiography. Recent advances in artificial intelligence (AI), including machine learning (ML) and deep learning (DL) techniques, have been applied to the assessment of bone health. Methods: In this review focussing on radiographic imaging from the hand to the wrist, we summarise conventional attempts, perform a systematic review of current AI-based applications assessing bone health and review limitations and future directions. Conventional methods utilise the distal radius and second metacarpal (2MC) bones as predictive tools for bone health through measurements of cortical thickness by comparing dual-energy X-ray absorptiometry (DXA)-based bone mineral density (BMD) or osteoporosis classification. Results: We identified nine published studies through the systematic review. In earlier radiograph-based studies, predefined radiographic measurements were specified into conventional classifiers. With the development of convolutional neural networks (CNNs), models learned spatial and textural features directly from radiographs. Recent studies incorporate continuous BMD inference, segmentation-for-classification frameworks, self-supervised learning and explanatory methods. Conclusions: Current studies are limited by small and heterogeneous sample sizes, inconsistent reference standards and a lack of external validation, highlighting the need for further studies in this area. Level of Evidence: Level V (Diagnostic).",
+"day": "2026-11-29",
+"rank": 7.72,
+"zh_abstract": "[The journal of hand surgery Asian-Pacific volume]【背景】手部和桡骨远端骨折日益被认为是可能先于髋部和脊柱等更严重骨质疏松性骨折出现的警示性事件。尽管人们对脆性骨折后骨质疏松评估的认识不断提高，但其在临床实践中的采纳仍然不足。作为处理警示性骨折的一线医生，手外科医生最适合识别骨健康受损。由于手部和腕部X线片在门诊中常规获得，已有多种方法尝试通过上肢X线影像预测骨健康。人工智能（AI）的最新进展，包括机器学习（ML）和深度学习（DL）技术，已被应用于骨健康评估。【方法】在这篇聚焦于手部至腕部X线影像的综述中，我们总结了传统方法，对目前基于AI评估骨健康的应用进行了系统综述，并回顾了其局限性和未来方向。传统方法利用桡骨远端和第二掌骨（2MC）作为骨健康的预测工具，通过测量皮质厚度，并与基于双能X线吸收测定法（DXA）的骨密度（BMD）或骨质疏松分类进行比较。【结果】通过系统综述，我们纳入了九项已发表的研究。在早期基于X线片的研究中，预先定义的影像测量指标被输入传统分类器。随着卷积神经网络（CNN）的发展，模型可直接从X线片中学习空间和纹理特征。近期研究纳入了连续型BMD推断、用于分类的分割框架、自监督学习和可解释方法。【结论】目前的研究受限于样本量小且异质、参考标准不一致以及缺乏外部验证，凸显了该领域需要进一步研究。证据等级：V级（诊断）。"
+},
+{
+"title": "Artificial Intelligence in Hand Evaluation and Management.",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43104745/",
+"date": "2026-11-24T00:00:00+00:00",
+"badge": "DOI 10.1142/S2424835526300057",
+"source": "PubMed · The journal of hand surgery Asian-Pacific volume",
+"source_group": "PubMed",
+"home": "",
+"thin": false,
+"pop": null,
+"id": "26ee68277c42",
+"keep": true,
+"zh_title": "AI在手部评估与管理中的应用综述",
+"summary": "综述总结AI在手外科的应用，涵盖影像诊断、功能评估、决策支持、康复等，其中AI辅助手腕骨折检测有中等确定性证据。",
+"key_points": [
+"诊断影像是研究最多的应用方向",
+"计算机视觉可用于客观功能评估",
+"系统综述显示骨折检测证据为中等确定性"
+],
+"section": "影像与病理",
+"type": "论文",
+"tags": [
+"医学影像",
+"临床决策支持"
+],
+"evidence": "同行评审",
+"score": 4,
+"reason": "专科叙述性综述，信息有价值但范围较窄",
+"abstract": "[The journal of hand surgery Asian-Pacific volume] Artificial intelligence (AI) has emerged as a promising adjunct to hand surgery, spanning applications beyond diagnostic imaging into patient screening, functional assessment, clinical decision support, rehabilitation, patient communication and administrative workflow. Over the past several years, advances in computer vision, machine learning and generative AI have accelerated research in these areas. This review summarises clinically relevant developments and highlights current evidence across the hand evaluation and management pathway. Diagnostic imaging remains the most extensively studied application, with systematic reviews demonstrating moderate-certainty evidence for AI-assisted detection of hand and wrist fractures. Computer vision for objective functional assessment, predictive models for selected hand conditions and AI-assisted rehabilitation have shown encouraging early results but require broader validation. Generative AI has demonstrated potential to support clinical documentation, patient education and consultation workflows, although prospective studies evaluating its effects on clinical efficiency and patient outcomes in hand surgery remain limited. We also describe selected institutional experiences that illustrate the practical implementation of AI-assisted documentation and computer vision technologies within a resource-constrained health system. Current evidence still demonstrates that AI is most appropriately viewed as an assistive technology that augments, rather than replaces, clinicians in hand care. Level of Evidence: Level V.",
+"day": "2026-11-29",
+"rank": 7.72,
+"zh_abstract": "[The journal of hand surgery Asian-Pacific volume] 人工智能（AI）已成为手外科有前景的辅助手段，其应用已超出诊断影像，涵盖患者筛查、功能评估、临床决策支持、康复、医患沟通和行政工作流程。过去几年中，计算机视觉、机器学习和生成式AI的进展加速了这些领域的研究。本综述总结了临床相关进展，并重点介绍了手部评估和管理全流程中的现有证据。诊断影像仍是研究最广泛的应用，系统综述显示，AI辅助检测手部和腕部骨折具有中等确定性的证据。用于客观功能评估的计算机视觉、针对特定手部疾病的预测模型以及AI辅助康复已显示出令人鼓舞的早期结果，但仍需更广泛的验证。生成式AI已显示出支持临床文书、患者教育和会诊工作流程的潜力，但评估其对手外科临床效率和患者结局影响的前瞻性研究仍然有限。我们还介绍了若干机构经验，说明了在资源受限的卫生系统中AI辅助文书和计算机视觉技术的实际应用。目前的证据仍表明，AI最适合被视为一种辅助技术，在手部诊疗中增强而非取代临床医生。证据等级：V级。"
+},
+{
 "title": "Using deep learning to estimate the shifting mutational fitness landscape of SARS-CoV-2 spike along a phylogeny",
 "link": "https://www.biorxiv.org/content/10.64898/2026.11.27.768997v1?rss=1",
 "date": "2026-11-27T00:00:00+00:00",
@@ -636,6 +803,34 @@
 "zh_abstract": "[Bioengineering (Basel, Switzerland)] 癌症目前已跃居肯尼亚主要死因之一，每年约有35,867例新发病例和22,888例死亡；其预后受限的原因，与其说是治疗手段的可及性，不如说是必须先于治疗的诊断路径。全国病理学工作人员仅数百人，却要服务超过五千万人口，组织学诊断的延迟或缺失导致占全国疾病负担大部分的五种恶性肿瘤出现晚期就诊。在人力专业能力无法按疾病负担所需速度扩充的体系中，人工智能提供了一种扩展判读能力的机制。本通讯提出了一项按优先级排序的研究议程，涵盖：智能手机辅助的宫颈目视检查、乳腺超声分类与组织病理学分级、血液淋巴系统肿瘤的形态学与免疫表型分诊、胸部与肝脏疾病的影像组学分诊，以及人工智能辅助的放疗靶区勾画。我们提出了一条六阶段方法学流程，包括利益相关方参与、本地数据集构建、迁移学习、验证、可用性评估和数据治理，并给出了与实验室能力以及安全临床监督这些系统所需的人员能力相匹配的分层采用框架。该议程面向早期职业研究者，并可推广至类似的中低收入环境。"
 },
 {
+"title": "FDA seeks stakeholders’ feedback on robotic medical devices",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ0t0V0dZcEM1Mm9KSjNZdHkwU0ZJajdpMktla2pkaU1HZnhkYjhiX1JTZVJoUUZNdkpEY0xmMEpyVm9XYS1qbVhYeDU4WXNRWFNSRDVIbERYV2FGbDV4RjN3bFJtMjRneFItVlhIRkhoY3hlZVV3Z3F2MU80eFR4NXQwNHpuUmcxeFVVZ0JQcw?oc=5",
+"date": "2026-11-27T08:56:48+00:00",
+"source": "Medical Buyer",
+"source_group": "Google News · FDA AI",
+"home": "https://medicalbuyer.co.in",
+"thin": true,
+"badge": "",
+"pop": null,
+"id": "8c4ac0df87f9",
+"keep": true,
+"zh_title": "FDA就机器人医疗器械向利益相关方征求意见",
+"summary": "标题显示FDA正在就机器人医疗器械征求利益相关方反馈。",
+"key_points": [],
+"section": "落地与监管",
+"type": "监管",
+"tags": [
+"监管政策",
+"医疗器械"
+],
+"evidence": "新闻",
+"score": 4,
+"reason": "仅标题的监管动态，与AI关联不明，信息有限",
+"title_only": true,
+"day": "2026-11-29",
+"rank": 6.14
+},
+{
 "title": "Quality, readability, and potential safety risks of epididymitis information generated by six artificial intelligence chatbots: a cross-sectional comparative study.",
 "link": "https://pubmed.ncbi.nlm.nih.gov/43104926/",
 "date": "2026-11-13T00:00:00+00:00",
@@ -732,6 +927,34 @@
 "day": "2026-11-29",
 "rank": 5.64,
 "zh_abstract": "聚糖是共价连接于生物分子的复杂碳水化合物，在蛋白质折叠、稳定性、细胞内运输和分子识别中发挥重要作用。与聚糖相关的生物学过程对正常生理至关重要，其紊乱可导致多种疾病。在文献中，聚糖通过其结构或反复出现的子结构（称为聚糖结构术语，GST）来描述。我们开发了 GlycaNER，一种基于 Transformer 的实体识别工具，可检测文本中的 GST 及相关糖类术语，将其映射到现有词典条目，并将未匹配的术语提交专家审编。GlycaNER 的开发有三个目标。第一，它通过识别新条目和同义词，支持扩充聚糖结构词典（Glycan Structure Dictionary，GSD）；GSD 是一个现有但不完整的、经实验验证的 GST 集合，包含定义、同义词和文献证据。第二，由于以 GST 描述的聚糖连接的文本提及常提示糖基化事件，检测这些术语有助于从文献中提取糖基化信息。第三，由于文献将 GST 与生物学功能和疾病发病机制相联系，GlycaNER 可支持用于识别聚糖对生物学过程和疾病影响的工具。在标注摘要上评估时，GlycaNER 表现出色，F1 分数达 92.05%。为考察其可扩展性，我们将其应用于 10,000 篇 PubMed 摘要，识别出 50,000 多处糖类术语提及，其中约 14,000 个为唯一术语。约一半的提及被映射到 GSD 条目，另有 8,000 多个唯一提及与 GSD 条目部分匹配。这些发现凸显了 GlycaNER 在减少人工审编工作量、扩充 GSD 以及增强用于下游生物医学研究的聚糖资源方面的潜力。"
+},
+{
+"title": "医疗大模型，频现超千万元订单！",
+"link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WVlAtMXZ6a3A1QVhTWUhLTDRuUm90MjFfdFVENVZJUzF1X3RRVVRPN3dGbkpXU1ZZSE9Yb0V6TVd1MUlDUkp3?oc=5",
+"date": "2026-11-29T00:00:00+00:00",
+"source": "动脉网",
+"source_group": "Google News · 中文医疗AI",
+"home": "https://www.vbdata.cn",
+"thin": true,
+"badge": "",
+"pop": null,
+"id": "3769b56ec990",
+"keep": true,
+"zh_title": "医疗大模型频现超千万元订单",
+"summary": "标题显示医疗大模型领域出现超千万元订单。",
+"key_points": [],
+"section": "落地与监管",
+"type": "融资",
+"tags": [
+"医学大模型",
+"临床落地"
+],
+"evidence": "新闻",
+"score": 3,
+"reason": "仅标题的产业动态，无细节，属下调主题",
+"title_only": true,
+"day": "2026-11-29",
+"rank": 5.5
 },
 {
 "title": "AI 医疗为何难落地？不是算法精度，是医院组织那道缝|AI 医疗|七层架构|合规_新浪新闻",
