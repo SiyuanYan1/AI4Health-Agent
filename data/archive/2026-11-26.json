@@ -3513,7 +3513,13 @@
 "score": 3,
 "reason": "仅标题，产品发布，AI成分不明，增量档",
 "day": "2026-11-26",
-"rank": 5.14
+"rank": 5.14,
+"also": [
+{
+"source": "紫牛新闻",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QZHJ0Qnd6ZXlBMUJ5aFZMMDZubnBOU2ZEeV9vY3dFcTh5QkVrQUdnX0dLY2o2akpiN3I3czhweTRTeEpHRHpraTVmU0o5a0dHeE1iSkJaRmIzbDAxNXFFcHNGVzBLNzhD?oc=5"
+}
+]
 },
 {
 "title": "SullyHQ/open-clinical-conversations",

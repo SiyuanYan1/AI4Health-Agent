@@ -173,9 +173,10 @@
 "2026-11-27",
 "2026-11-28",
 "2026-11-29",
-"2026-11-30"
+"2026-11-30",
+"2026-12-01"
 ],
-"abstract_err": "springer: empty; page: no abstract in meta (240523 bytes; title: Watch out, AlphaFold: Claude and ChatGPT’s new biology skill; text: Watch out, AlphaFold: Claude and ChatGPT’s new biology skills wow scientists | Nature Skip to main c); europepmc: empty; openalex: empty"
+"abstract_err": "springer: empty; page: no abstract in meta (240716 bytes; title: Watch out, AlphaFold: Claude’s and ChatGPT’s new biology ski; text: Watch out, AlphaFold: Claude’s and ChatGPT’s new biology skills wow scientists | Nature Skip to main); europepmc: empty; openalex: empty"
 },
 {
 "title": "VoxelSlicer: Adaptive Voxel-wise Slicer for Deformable Image Registration.",
@@ -1194,7 +1195,8 @@
 "2026-11-27",
 "2026-11-28",
 "2026-11-29",
-"2026-11-30"
+"2026-11-30",
+"2026-12-01"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1724,7 +1726,8 @@
 "2026-11-27",
 "2026-11-28",
 "2026-11-29",
-"2026-11-30"
+"2026-11-30",
+"2026-12-01"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: HTTP Error 404: Not Found"
 },
@@ -1796,7 +1799,8 @@
 "2026-11-27",
 "2026-11-28",
 "2026-11-29",
-"2026-11-30"
+"2026-11-30",
+"2026-12-01"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: empty"
 },

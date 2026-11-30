@@ -197,7 +197,8 @@
 "day": "2026-11-30",
 "rank": 9.0,
 "abstract_days": [
-"2026-11-30"
+"2026-11-30",
+"2026-12-01"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -2608,7 +2609,13 @@
 "score": 3,
 "reason": "仅有标题，为提交申请而非批准，属增量档",
 "day": "2026-11-30",
-"rank": 5.5
+"rank": 5.5,
+"also": [
+{
+"source": "Medical Product Outsourcing",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaG9LV0dVN2NRRlRoZmdHVUVhcXd2MEg1MDJpT3o0Qy1KaEViMGtLNGFqY1M0U0RBSDljNkd1VGlPLWhnLVM1NDhZalRYV2d0SldGd19uSEk1MkE0NEp1a1JfeTlmdzF1X2VmdTFkM05CS2pfaEg5dkdiekRJd1ZXd3pjTnlYWkVlMDUwR3JMbU5HS0h4QXRpWVhfaXcxUmQwTF9VREVHUGs?oc=5"
+}
+]
 },
 {
 "title": "OpenMed/Inkling2-Mini-MedicalTrialReasoning-v1",
