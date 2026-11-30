@@ -1,0 +1,109 @@
+{
+ "week": "2026-W48",
+ "range": "2026-11-23 ~ 2026-11-29",
+ "partial": false,
+ "generated": "2026-11-30T09:18:45.254437+00:00",
+ "summary": "本周20条条目均为同行评审成果，以下按主题梳理，不构成医疗建议。\n\n临床预测方面，多项研究围绕风险分层展开。内侧颞叶癫痫研究构建了从术后复发预测到停药风险分层的序贯模型，在1278例多队列中验证，并含外部验证集[1]。胰腺囊性病变研究基于8707例患者的23,398份CT/MRI报告与临床数据，XGBoost模型的AUC约为0.94–0.96[16]。急诊脓毒症评分在分诊时计算，可在不同医疗系统间无需本地重估而保持区分度，但仍需前瞻评估[20]。VitaFlux在浙江17.9万人、444万次就诊的数据上学习潜在健康状态，其预测不稳定性与1年、3年死亡率相关[5]。\n\n影像与病理方面，融合术前CT与术后WSI的模型基于1078例患者，预测I期肺腺癌无病生存，优于单模态，并在验证队列中分层有效[4]。GAUGE从超声图像估算孕周而不依赖胎儿大小，在为前瞻性队列的研究中，其定年龄及胎儿生长受限检测表现优于基于生物测量的模型[18]。咽部图像与临床元数据融合模型基于44家机构6666次就诊数据，内部验证AUC为0.917[19]。InfantAngio将彩色眼底照到荧光造影的合成表述为确定性潜空间传输，面向婴幼儿视网膜疾病的无创筛查[15]。autoPET3挑战赛关注全身PET/CT病灶分割在多示踪剂、多中心条件下的泛化[6]。一项纳入38项研究、逾420万例的贝叶斯网络荟萃分析，比较了AI整合与标准乳腺钼靶筛查路径的诊断准确性[17]。\n\n大模型方面，肿瘤多学科会诊研究在四家机构数据上发现，LLM的病例总结评分较高，建议生成则更为困难[3]。SaFE-Scale框架与RadSaFE-200基准在六种部署条件下评估了34个本地LLM，探讨准确率是否等同于安全性[12]。在治理层面，一项心理健康支持研究提出模型外置的安全架构，基于合成对话评估，医生偏好的升级响应提升25.6–59.2个百分点[10]。\n\n生命科学方面，生成式基础模型持续扩展。EVA基于逾1.14亿条全长RNA序列训练，采用混合专家架构和8192 token上下文[2]。ProDiT基于1.28亿蛋白的序列、结构与注释训练，可按463个GO术语条件生成蛋白，并设计多功能状态蛋白[11][13]。另一项研究拟合2000余个模型，发现细胞表征学习的性能随测量噪声呈对数缩放[7]。FeNetDP整合多组学与临床生存数据，筛选胰腺导管腺癌中靶向铁死亡抑制程序的可重定位药物组合，并进行了前瞻性实验验证[14]。\n\n其余两项研究涉及长期监测。BrainGate试验评估了14名参与者、20个阵列、2289次记录的皮层微电极长期性能与解码稳定性[8]。南非2024–2025年麻疹疫情中，临床与污水全基因组扩增子测序相结合，发现基因型占比变化及此前未报告的省际传播[9]。",
+ "items": [
+  {
+   "title": "内侧颞叶癫痫术后复发与停用抗癫痫药风险的序贯预测框架",
+   "link": "https://www.nature.com/articles/s41746-026-03502-8",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "EVA：用于多样化RNA设计的长上下文生成式基础模型",
+   "link": "https://www.nature.com/articles/s42256-026-01321-w",
+   "source": "Nature Machine Intelligence"
+  },
+  {
+   "title": "基于AI的肿瘤多学科会诊病例总结与建议的挑战",
+   "link": "https://www.nature.com/articles/s41746-026-03442-3",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "CT-病理多模态深度学习用于I期肺腺癌术后风险分层",
+   "link": "https://www.nature.com/articles/s41746-026-03467-8",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "纵向临床记录中的健康状态不稳定性揭示异质性衰老轨迹",
+   "link": "https://www.nature.com/articles/s41746-026-03482-9",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "autoPET3挑战赛：全身PET/CT病灶自动分割的多示踪剂多中心泛化",
+   "link": "https://www.sciencedirect.com/science/article/pii/S136184152600469X?dgcid=rss_sd_all",
+   "source": "Medical Image Analysis"
+  },
+  {
+   "title": "细胞表征学习的测量噪声缩放定律",
+   "link": "https://www.nature.com/articles/s42256-026-01332-7",
+   "source": "Nature Machine Intelligence"
+  },
+  {
+   "title": "植入式脑机接口皮层微电极阵列20年性能评估",
+   "link": "https://www.nature.com/articles/s41591-026-04530-3",
+   "source": "Nature Medicine"
+  },
+  {
+   "title": "污水测序实现可扩展的麻疹监测",
+   "link": "https://www.nature.com/articles/s41591-026-04761-4",
+   "source": "Nature Medicine"
+  },
+  {
+   "title": "生成式AI心理健康支持的多轮安全风险治理架构",
+   "link": "https://www.nature.com/articles/s41746-026-03510-8",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "ProDiT：多模态扩散生成具预测功能与多状态的蛋白质",
+   "link": "https://www.nature.com/articles/s42256-026-01329-2",
+   "source": "Nature Machine Intelligence"
+  },
+  {
+   "title": "临床大语言模型在不同部署条件下安全性与准确性出现分歧",
+   "link": "https://www.nature.com/articles/s41746-026-03455-y",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "生成具有复杂功能的蛋白质",
+   "link": "https://www.nature.com/articles/s42256-026-01330-9",
+   "source": "Nature Machine Intelligence"
+  },
+  {
+   "title": "多模态AI用于胰腺癌铁死亡靶向联合用药的重定位与优先排序",
+   "link": "https://www.nature.com/articles/s41746-026-03476-7",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "InfantAngio：用错位手持图像生成眼底血管造影",
+   "link": "https://www.nature.com/articles/s41746-026-03462-z",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "胰腺囊性病变患者胰腺癌风险预测AI模型",
+   "link": "https://www.nature.com/articles/s41746-026-03441-4",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "AI整合与标准乳腺钼靶筛查路径诊断准确性的网络荟萃分析",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43102378/",
+   "source": "PubMed · Radiology. Imaging cancer"
+  },
+  {
+   "title": "超声深度学习模型GAUGE估测孕周以检测胎儿生长受限",
+   "link": "https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(26)00607-3/fulltext?rss=yes",
+   "source": "eClinicalMedicine"
+  },
+  {
+   "title": "咽部图像与临床元数据多模态AI鉴别细菌性与病毒性上呼吸道感染",
+   "link": "https://www.nature.com/articles/s41746-026-03492-7",
+   "source": "npj Digital Medicine"
+  },
+  {
+   "title": "急诊早期脓毒症可解释机器学习评分的开发与外部验证",
+   "link": "https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(26)00599-7/fulltext?rss=yes",
+   "source": "eClinicalMedicine"
+  }
+ ]
+}
