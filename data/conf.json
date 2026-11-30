@@ -34153,7 +34153,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-04978-0_60",
-"cites": 9,
+"cites": 10,
 "zh_title": "TEGDA：医学图像分割的测试时动态自适应",
 "summary": "MICCAI 2025 提出 TEGDA，以测试时评估引导的动态自适应用于医学图像分割。",
 "key_points": [
@@ -40037,7 +40037,7 @@
 "year": 2025,
 "date": "2025-08-24",
 "link": "https://doi.org/10.48550/arXiv.2508.17213",
-"cites": 3,
+"cites": 4,
 "zh_title": "多模态知识分解在线蒸馏预测乳腺癌病理生物标志物",
 "summary": "用基于多模态知识分解的在线蒸馏，在H&E病理图像上提升IHC生物标志物预测。",
 "key_points": [
@@ -42812,7 +42812,7 @@
 "year": 2025,
 "date": "2025-03-28",
 "link": "https://doi.org/10.48550/arXiv.2503.22177",
-"cites": 0,
+"cites": 1,
 "zh_title": "基于SRVF弹性配准与形变图的髋臼三维表面重建",
 "summary": "融合多视角二维术前骨盆X光与半球面模型，重建髋臼三维关节面以辅助髋臼杯选型。",
 "key_points": [
@@ -42985,7 +42985,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-05162-2_46",
-"cites": 0,
+"cites": 1,
 "zh_title": "MMBNA：掩码多视角脑网络解耦分析用于fMRI阿尔茨海默早期诊断",
 "summary": "MICCAI 2025 论文提出 MMBNA，基于掩码多视角脑网络解耦分析，用 fMRI 进行阿尔茨海默病早期诊断。",
 "key_points": [
@@ -44483,7 +44483,7 @@
 "year": 2025,
 "date": "2025-06-25",
 "link": "https://doi.org/10.48550/arXiv.2506.20741",
-"cites": 14,
+"cites": 15,
 "zh_title": "OTSurv：异质性感知最优传输的生存预测MIL框架",
 "summary": "MICCAI 2025提出OTSurv，用异质性感知最优传输建模全切片图像，改进生存预测。",
 "key_points": [
@@ -46248,7 +46248,7 @@
 "year": 2025,
 "date": "2025-03-04",
 "link": "https://doi.org/10.48550/arXiv.2503.02685",
-"cites": 3,
+"cites": 4,
 "zh_title": "TReND：划分新生儿脑功能网络的新框架",
 "summary": "提出自监督 Transformer 自编码器结合正则化 NMF 的 TReND 框架，全自动划分新生儿脑功能网络。",
 "key_points": [
@@ -92401,7 +92401,7 @@
 "year": 2026,
 "date": "2026-06-17",
 "link": "https://doi.org/10.48550/arXiv.2606.19140",
-"cites": 0,
+"cites": 1,
 "zh_title": "ChronoSurv：临床路径引导的多模态生存分析图框架",
 "summary": "针对头颈癌，提出异质分层有向图框架，按诊断步骤构建临床轨迹，并支持模态缺失下的多模态生存预测。",
 "key_points": [
@@ -110977,5 +110977,26 @@
 "link": "https://doi.org/10.18653/2026.findings-emnlp.1862",
 "cites": 0,
 "skip": true
+},
+"6d00495826f9bd598cb01e97d4e7b82456165adf": {
+"pid": "6d00495826f9bd598cb01e97d4e7b82456165adf",
+"title": "3D Cerebrovascular Shape Completion from Biplane Angiography and CTA Prior",
+"abstract": "",
+"conf": "MICCAI",
+"rank": "CCF-B",
+"conf_label": "MICCAI 2026",
+"year": 2026,
+"date": "2026-01-01",
+"link": "https://doi.org/10.1007/978-3-032-38186-6_39",
+"cites": 0,
+"zh_title": "基于双平面血管造影与CTA先验的三维脑血管形状补全",
+"summary": "标题显示该研究利用双平面血管造影和CTA先验，对三维脑血管形状进行补全；仅有标题，细节未知。",
+"key_points": [],
+"tags": [
+"医学影像"
+],
+"reason": "仅有标题，信息不足，按增量档并受标题上限约束",
+"section": "影像与病理",
+"score": 4
 }
 }

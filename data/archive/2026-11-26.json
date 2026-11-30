@@ -2674,7 +2674,13 @@
 "abstract": "[Recent patents on nanotechnology] Drug research, formulation development, manufacturing, quality control, and pharmacovigilance are just a few areas of the pharmaceutical industry that have undergone a paradigm shift with the introduction of artificial intelligence (AI). The numerous ways that AI-driven technologies impact each stage of the pharmaceutical life cycle are examined in this comprehensive analysis. One subfield of machine learning (ML) and artificial intelligence (AI) that stands out is deep learning (DL), which uses artificial neural networks (ANNs) to find intricate patterns and relationships in massive datasets by simulating the structure of the human brain. These methods have produced state-of-the-art results in fields such as speech detection, natural language understanding, image recognition, pharmacophore selection, and protein targeting. The manuscript discusses how data analytics, machine learning algorithms, and predictive modelling can be used to improve Pharmaceutical formulation development throughout its life cycle. This critical review provides important insights into the changing dynamics of drug development through AI-driven innovation by outlining the latest developments and patents.",
 "day": "2026-11-26",
 "rank": 6.99,
-"zh_abstract": "[Recent patents on nanotechnology] 药物研究、制剂开发、生产制造、质量控制和药物警戒等制药行业的多个领域，随着人工智能（AI）的引入发生了范式转变。本综合性分析探讨了由AI驱动的技术在药物生命周期各个阶段产生影响的多种方式。机器学习（ML）和人工智能的一个突出分支是深度学习（DL），它利用人工神经网络（ANNs）模拟人脑结构，在海量数据集中发现复杂的模式和关系。这些方法已在语音检测、自然语言理解、图像识别、药效团选择和蛋白质靶向等领域取得了最先进的成果。本文讨论了如何利用数据分析、机器学习算法和预测建模，在整个生命周期中改进药物制剂的开发。这篇批判性综述通过概述最新进展和专利，为AI驱动的创新所带来的药物开发动态变化提供了重要见解。"
+"zh_abstract": "[Recent patents on nanotechnology] 药物研究、制剂开发、生产制造、质量控制和药物警戒等制药行业的多个领域，随着人工智能（AI）的引入发生了范式转变。本综合性分析探讨了由AI驱动的技术在药物生命周期各个阶段产生影响的多种方式。机器学习（ML）和人工智能的一个突出分支是深度学习（DL），它利用人工神经网络（ANNs）模拟人脑结构，在海量数据集中发现复杂的模式和关系。这些方法已在语音检测、自然语言理解、图像识别、药效团选择和蛋白质靶向等领域取得了最先进的成果。本文讨论了如何利用数据分析、机器学习算法和预测建模，在整个生命周期中改进药物制剂的开发。这篇批判性综述通过概述最新进展和专利，为AI驱动的创新所带来的药物开发动态变化提供了重要见解。",
+"also": [
+{
+"source": "PubMed · The journal of hand surgery Asian-Pacific volume",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43104750/"
+}
+]
 },
 {
 "title": "Artificial intelligence in influenza prevention and control: translational pathways, supporting evidence, and system-level challenges.",
