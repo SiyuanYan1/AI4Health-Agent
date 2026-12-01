@@ -1236,7 +1236,13 @@
 "reason": "主题性综述，纳入研究数量一般，综述封顶",
 "abstract": "[Brain and behavior] Artificial intelligence (AI) is increasingly being investigated for depression screening, diagnosis, treatment prediction, and digital intervention. This review aimed to synthesize current evidence on AI-assisted applications in depression care and to examine their clinical value, limitations, and future directions. PubMed and APA PsycNet were searched for peer-reviewed English-language publications through May 2026. Eligible studies examined machine learning, deep learning, large language models (LLMs), chatbots, digital therapeutics, virtual reality, or other AI-supported tools for depression screening, diagnosis, prediction, treatment, or management. Fifty-three studies were included and thematically synthesized. AI models using behavioral, voice, text, neuroimaging, electroencephalographic, biomarker, and clinical data showed potential for depression risk stratification and auxiliary diagnosis. AI-enabled chatbots and digital therapeutics may support symptom monitoring and low-intensity intervention, whereas conventional digital interventions such as online cognitive behavioral therapy, virtual reality, and serious games are feasible and acceptable but derive their effects from therapeutic content and delivery format rather than from AI, and no included study isolated an AI-specific contribution. However, current evidence is limited by small samples, retrospective designs, insufficient external validation, limited interpretability, privacy and ethical concerns, and poor integration into routine clinical workflows, and heterogeneity of designs and outcome measures that precluded pooled estimates. AI-supported tools may complement clinician-guided depression care but should not replace professional clinical judgment. Future research should prioritize multicenter prospective validation, explainable models, culturally adaptive datasets, robust data governance, and integration into routine care.",
 "day": "2026-12-01",
-"rank": 7.85
+"rank": 7.85,
+"also": [
+{
+"source": "PubMed · Acta cytologica",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43111841/"
+}
+]
 },
 {
 "title": "Alpha-Mod: Structure Prediction of Chemically Modified Peptides Using Machine Learning Force Fields",
@@ -2549,7 +2555,13 @@
 "score": 3,
 "reason": "仅标题的厂商产品动态，信息有限",
 "day": "2026-12-01",
-"rank": 5.31
+"rank": 5.31,
+"also": [
+{
+"source": "BioSpace",
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSXdvMEpEbXFKM1BfVTZhQ3BEMWI2d2xVbkVOWWtTekk2ZVNhS0hrb1RSZDZfc1E4QVZUMXd5eXo0QWNKTkVEcVZBRk1OczU4bkdyWURyNzFXQTRWZTk1Nm5fQzkxLTE3dXFrNEVGRW1YUWJFdmh1em1uejZzak5abG0yMUE0bnNwUVZfZVFBRjE0VVUzTk1XeEhRb3FUY3d6NjdZekp5ZXpUWVl6UGl6YzhpVHNWX0oxLWRjU1YxYm1qdy1iSVJ2NVA3aDZlMGhsTTYwTDFVZTZxZUFLSVpwQmhCNnVSUQ?oc=5"
+}
+]
 },
 {
 "title": "[RSNA 2026] Korean firms push AI into autonomous reading and report drafting at RSNA 2026",
