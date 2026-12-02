@@ -199,7 +199,8 @@
 "abstract_days": [
 "2026-11-30",
 "2026-12-01",
-"2026-12-02"
+"2026-12-02",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -370,7 +371,13 @@
 "abstract": "[Cancers] Convolutional neural networks (CNNs) are increasingly applied to haematoxylin and eosin (H&E)-stained colorectal cancer (CRC) histopathology, but it remains unclear how far reported performance reflects readiness for clinical use. Following PRISMA 2020, PubMed and Scopus were searched to 30 August 2026, and two reviewers independently selected studies; 102 studies were included. Each was classified by principal task, level of analysis, and validation strategy, and risk of bias was assessed with an adapted QUADAS-2 tool. Most studies addressed binary tumour-versus-benign classification (53.9%) or multiclass tissue classification (26.5%); dysplasia grading, segmentation, and molecular prediction were less common. Over half evaluated isolated patches, 62.7% relied on public datasets, and only 21.6% tested a fixed model on an independent external cohort. Only 6 (5.9%) studies were at low risk of bias. Near-perfect accuracies came mainly from randomly partitioned benchmarks, performance declined on independent cohorts, and no study reported a prospective trial. This systematic review provides a task- and validation-stratified appraisal of CNNs in CRC histopathology, showing that the main barrier to clinical adoption is no longer algorithmic accuracy but the quality of validation evidence. Patient-level data separation, multicentre external validation, slide-level evaluation, and prospective evaluation of pathologist-AI collaboration are priorities.",
 "day": "2026-11-30",
 "rank": 8.95,
-"zh_abstract": "[Cancers] 卷积神经网络（CNN）越来越多地应用于苏木精-伊红（H&E）染色的结直肠癌（CRC）组织病理学，但已报道的性能在多大程度上反映其临床应用的就绪程度仍不明确。依据 PRISMA 2020，检索了 PubMed 和 Scopus 至 2026 年 8 月 30 日，由两名评审员独立筛选研究；共纳入 102 项研究。按主要任务、分析层级和验证策略对每项研究进行分类，并使用改编的 QUADAS-2 工具评估偏倚风险。大多数研究针对二分类的肿瘤与良性组织分类（53.9%）或多分类组织分类（26.5%）；异型增生分级、分割和分子预测较少见。超过一半的研究评估的是孤立的图像块，62.7% 依赖公共数据集，仅 21.6% 在独立外部队列中测试了固定模型。仅 6 项（5.9%）研究为低偏倚风险。接近完美的准确率主要来自随机划分的基准数据集，在独立队列中性能下降，且没有研究报告前瞻性试验。本系统综述对 CRC 组织病理学中的 CNN 按任务和验证方式进行了分层评价，表明临床应用的主要障碍已不再是算法准确率，而是验证证据的质量。患者层面的数据分离、多中心外部验证、玻片层面评估，以及对病理医师与 AI 协作的前瞻性评估是优先方向。"
+"zh_abstract": "[Cancers] 卷积神经网络（CNN）越来越多地应用于苏木精-伊红（H&E）染色的结直肠癌（CRC）组织病理学，但已报道的性能在多大程度上反映其临床应用的就绪程度仍不明确。依据 PRISMA 2020，检索了 PubMed 和 Scopus 至 2026 年 8 月 30 日，由两名评审员独立筛选研究；共纳入 102 项研究。按主要任务、分析层级和验证策略对每项研究进行分类，并使用改编的 QUADAS-2 工具评估偏倚风险。大多数研究针对二分类的肿瘤与良性组织分类（53.9%）或多分类组织分类（26.5%）；异型增生分级、分割和分子预测较少见。超过一半的研究评估的是孤立的图像块，62.7% 依赖公共数据集，仅 21.6% 在独立外部队列中测试了固定模型。仅 6 项（5.9%）研究为低偏倚风险。接近完美的准确率主要来自随机划分的基准数据集，在独立队列中性能下降，且没有研究报告前瞻性试验。本系统综述对 CRC 组织病理学中的 CNN 按任务和验证方式进行了分层评价，表明临床应用的主要障碍已不再是算法准确率，而是验证证据的质量。患者层面的数据分离、多中心外部验证、玻片层面评估，以及对病理医师与 AI 协作的前瞻性评估是优先方向。",
+"also": [
+{
+"source": "PubMed · Frontiers in artificial intelligence",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43121611/"
+}
+]
 },
 {
 "title": "How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?",
@@ -506,7 +513,13 @@
 "abstract": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of the anatomy and radiology a clinician describes in words. We present RadContour, a training-free pipeline that turns a frozen MLLM into a text-prompted 3D segmenter of CT, MRI, and PET volumes, drawing outlines on slices, much as radiologists contour a lesion. The MLLM is the only vision component. It plans the target from a free-text prompt, localizes it in 3D from coarse to fine, and traces closed outlines on a few keyframes. Deterministic geometry then assembles the outlines into a 3D mask. We evaluate RadContour zero-shot on 17 public CT, MRI, and PET benchmarks spanning 923 volumes. On nine tumor and lesion benchmarks, RadContour matches the mean Dice of the trained state of the art on identical cases (58.7 vs. 58.4) and more than doubles that of every other trained text-promptable model. On soft-tissue sarcoma, it nearly doubles the Dice of the best trained model (76.5 vs. 39.3). Across 25 backbone MLLMs, accuracy follows backbone strength with an unchanged pipeline.",
 "day": "2026-11-30",
 "rank": 8.55,
-"zh_abstract": "对3D医学图像中的解剖结构和病变进行分割，是诊断、治疗规划和疾病监测的基础。然而，密集的3D标注是医学领域最稀缺的数据之一，基于这些标注训练的分割模型在训练分布之外泛化能力较差。通用多模态大语言模型（MLLM）并未经过体数据分割训练，但它们已经掌握了临床医生用文字描述的大量解剖学和放射学知识。我们提出RadContour，这是一种无需训练的流程，可将冻结的MLLM转变为针对CT、MRI和PET体数据的文本提示式3D分割器，在切片上勾画轮廓，类似于放射科医生勾画病灶。MLLM是其中唯一的视觉组件：它根据自由文本提示规划目标，由粗到细地在3D中定位目标，并在少数关键帧上描绘闭合轮廓；随后由确定性几何方法将这些轮廓组装为3D掩膜。我们在涵盖923个体数据的17个公开CT、MRI和PET基准上对RadContour进行了零样本评估。在九个肿瘤和病变基准上，RadContour在相同病例上的平均Dice与经过训练的最先进方法相当（58.7 对 58.4），并且是所有其他经训练的文本提示模型的两倍以上。在软组织肉瘤上，其Dice几乎是最佳训练模型的两倍（76.5 对 39.3）。在25种骨干MLLM上，在流程不变的情况下，准确率随骨干模型能力而提升。"
+"zh_abstract": "对3D医学图像中的解剖结构和病变进行分割，是诊断、治疗规划和疾病监测的基础。然而，密集的3D标注是医学领域最稀缺的数据之一，基于这些标注训练的分割模型在训练分布之外泛化能力较差。通用多模态大语言模型（MLLM）并未经过体数据分割训练，但它们已经掌握了临床医生用文字描述的大量解剖学和放射学知识。我们提出RadContour，这是一种无需训练的流程，可将冻结的MLLM转变为针对CT、MRI和PET体数据的文本提示式3D分割器，在切片上勾画轮廓，类似于放射科医生勾画病灶。MLLM是其中唯一的视觉组件：它根据自由文本提示规划目标，由粗到细地在3D中定位目标，并在少数关键帧上描绘闭合轮廓；随后由确定性几何方法将这些轮廓组装为3D掩膜。我们在涵盖923个体数据的17个公开CT、MRI和PET基准上对RadContour进行了零样本评估。在九个肿瘤和病变基准上，RadContour在相同病例上的平均Dice与经过训练的最先进方法相当（58.7 对 58.4），并且是所有其他经训练的文本提示模型的两倍以上。在软组织肉瘤上，其Dice几乎是最佳训练模型的两倍（76.5 对 39.3）。在25种骨干MLLM上，在流程不变的情况下，准确率随骨干模型能力而提升。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2611.36109"
+}
+]
 },
 {
 "title": "An agentic system for automated evidence-grounded echocardiography interpretation",

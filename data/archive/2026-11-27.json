@@ -102,7 +102,8 @@
 "2026-11-29",
 "2026-11-30",
 "2026-12-01",
-"2026-12-02"
+"2026-12-02",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -206,9 +207,10 @@
 "2026-11-29",
 "2026-11-30",
 "2026-12-01",
-"2026-12-02"
+"2026-12-02",
+"2026-12-03"
 ],
-"abstract_err": "page: HTTP Error 403: Forbidden; europepmc: empty; openalex: empty"
+"abstract_err": "page: HTTP Error 403: Forbidden; europepmc: The read operation timed out; openalex: empty"
 },
 {
 "title": "Generative AI-Driven Interpolation of Cross-Family Kinase Space: Discovery of Dual-Targeting Degraders of IRAK4 and TYK2.",
@@ -279,7 +281,8 @@
 "2026-11-29",
 "2026-11-30",
 "2026-12-01",
-"2026-12-02"
+"2026-12-02",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -320,7 +323,8 @@
 "2026-11-29",
 "2026-11-30",
 "2026-12-01",
-"2026-12-02"
+"2026-12-02",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -357,7 +361,8 @@
 "2026-11-29",
 "2026-11-30",
 "2026-12-01",
-"2026-12-02"
+"2026-12-02",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -398,7 +403,8 @@
 "2026-11-29",
 "2026-11-30",
 "2026-12-01",
-"2026-12-02"
+"2026-12-02",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -438,7 +444,8 @@
 "2026-11-29",
 "2026-11-30",
 "2026-12-01",
-"2026-12-02"
+"2026-12-02",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -1418,7 +1425,8 @@
 "2026-11-29",
 "2026-11-30",
 "2026-12-01",
-"2026-12-02"
+"2026-12-02",
+"2026-12-03"
 ],
 "abstract_err": "page: skipped; pubmed: empty; europepmc: empty; openalex: empty"
 },

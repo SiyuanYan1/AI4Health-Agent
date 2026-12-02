@@ -365,7 +365,8 @@
 "rank": 10.0,
 "abstract_days": [
 "2026-12-01",
-"2026-12-02"
+"2026-12-02",
+"2026-12-03"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -499,9 +500,10 @@
 "rank": 9.81,
 "abstract_days": [
 "2026-12-01",
-"2026-12-02"
+"2026-12-02",
+"2026-12-03"
 ],
-"abstract_err": "springer: empty; page: no abstract in meta (238507 bytes; title: What 580,000 ChatGPT messages reveal about how scientists us; text: What 580,000 ChatGPT messages reveal about how scientists use AI | Nature Skip to main content Thank); europepmc: empty; openalex: empty"
+"abstract_err": "springer: empty; page: no abstract in meta (237721 bytes; title: What 580,000 ChatGPT messages reveal about how scientists us; text: What 580,000 ChatGPT messages reveal about how scientists use AI | Nature Skip to main content Thank); europepmc: empty; openalex: empty"
 },
 {
 "title": "Mediwhale nabs FDA clearance for AI-powered cardiovascular risk assessment tool",
@@ -1115,6 +1117,10 @@
 {
 "source": "Radiology Business",
 "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUHhrcENFQy1Pd1pkV08wMDIyaERCMGc0VzVIbjFoUkh6SHppNmpUaC11bGFvSnFUaWFKNUx6blE0R1RDOERRNWVxck5GR0xULVdELUFLTEo2SVktNXJNRDlYbkE1QS1zbFc0cDJjOUJQOUw5VFhmdGRYalRHT01XVlJxOGJVbDBURDVMeHRyWEFhU01qbWJqR3Q2c3MyVENYSk02aGhxMDYxSWstZXpQdUxSaENvSWx1UXZDMk5yT2UzRGp3cmtrZGNnS2lxWnBuOXM3eDFPTmxTbHNqcUFNdWxtUzJwVVNY?oc=5"
+},
+{
+"source": "Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdGM3WGhuUlVRZi1HY2NORS1oeDluNTRjSnVnNUZvTWtHOG1kVlR3Q1ppQng5ckNjY1R3eGJhNTBsTXMtUXVTOWN0OUhYdWtnLUdjcGN6MnJjanlZQ3R5X0NGc1lEMF9wcWJsdmJNSFFYMUJHU1FvQU5Mb1lfRFFhSkN0TGU0NUtTVkRPTUJUOGlYUklhNXRBcnJPcWZMMjg?oc=5"
 }
 ]
 },
@@ -1249,6 +1255,10 @@
 {
 "source": "PubMed · Acta cytologica",
 "link": "https://pubmed.ncbi.nlm.nih.gov/43111841/"
+},
+{
+"source": "PubMed · Future microbiology",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43122735/"
 }
 ]
 },
