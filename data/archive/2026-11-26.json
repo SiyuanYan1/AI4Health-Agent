@@ -1740,7 +1740,13 @@
 "abstract": "[JCO clinical cancer informatics] Transitions of care from hospital to outpatient settings represent a vulnerable period for patients with cancer, who often face complex treatment regimens, multiple comorbidities, and fragmented coordination across care settings. These challenges contribute to communication breakdowns and unplanned hospital readmissions. Advances in artificial intelligence (AI) and digital health technologies offer new opportunities to improve the transitional phases before, during, and after hospital discharge, and strengthen care continuity. This review examines emerging approaches enabled by AI and digital health across the inpatient-to-outpatient care spectrum for hospitalized patients with cancer. We discuss how predictive analytics and clinical decision support can identify patients at elevated risk of complications and guide discharge planning before hospitalization ends. We also review existing AI and digital health solutions tailored to the discharge process, including tools that enhance patient and caregiver education, medication reconciliation, follow-up coordination, discharge documentation, and management of pending test results. Finally, we explore post-discharge technologies, such as remote monitoring, symptom tracking systems, and AI-assisted communication platforms, that empower earlier detection of clinical deterioration and facilitate integration with outpatient and community-based resources. Overall, we highlight, as well as describe the limitations of, innovations that seek to improve coordination, reduce administrative burden, and support safer, more proactive transitions of care for patients undergoing cancer treatment.",
 "day": "2026-11-26",
 "rank": 7.99,
-"zh_abstract": "[JCO clinical cancer informatics] 从医院到门诊环境的照护过渡，对癌症患者而言是一个脆弱时期，他们常面临复杂的治疗方案、多种合并症以及跨照护场所的碎片化协调。这些挑战会导致沟通中断和非计划再入院。人工智能（AI）和数字健康技术的进步为改善出院前、出院期间及出院后的过渡阶段并加强照护连续性提供了新机遇。本综述探讨了 AI 和数字健康在住院癌症患者从住院到门诊全程照护中的新兴方法。我们讨论了预测分析和临床决策支持如何在住院结束前识别并发症风险升高的患者并指导出院计划。我们还回顾了针对出院流程的现有 AI 和数字健康解决方案，包括加强患者及照护者教育、药物重整、随访协调、出院文书以及待回报检查结果管理的工具。最后，我们探讨了出院后技术，如远程监测、症状追踪系统和 AI 辅助沟通平台，这些技术有助于更早发现临床恶化，并促进与门诊及社区资源的整合。总体而言，我们强调并描述了这些旨在改善协调、减轻行政负担、支持癌症治疗患者更安全、更主动照护过渡的创新及其局限性。"
+"zh_abstract": "[JCO clinical cancer informatics] 从医院到门诊环境的照护过渡，对癌症患者而言是一个脆弱时期，他们常面临复杂的治疗方案、多种合并症以及跨照护场所的碎片化协调。这些挑战会导致沟通中断和非计划再入院。人工智能（AI）和数字健康技术的进步为改善出院前、出院期间及出院后的过渡阶段并加强照护连续性提供了新机遇。本综述探讨了 AI 和数字健康在住院癌症患者从住院到门诊全程照护中的新兴方法。我们讨论了预测分析和临床决策支持如何在住院结束前识别并发症风险升高的患者并指导出院计划。我们还回顾了针对出院流程的现有 AI 和数字健康解决方案，包括加强患者及照护者教育、药物重整、随访协调、出院文书以及待回报检查结果管理的工具。最后，我们探讨了出院后技术，如远程监测、症状追踪系统和 AI 辅助沟通平台，这些技术有助于更早发现临床恶化，并促进与门诊及社区资源的整合。总体而言，我们强调并描述了这些旨在改善协调、减轻行政负担、支持癌症治疗患者更安全、更主动照护过渡的创新及其局限性。",
+"also": [
+{
+"source": "PubMed · Frontiers in pediatrics",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43115588/"
+}
+]
 },
 {
 "title": "Beyond Calcium: CT Phenotyping of Fibrocalcific Aortic Stenosis.",

@@ -364,7 +364,8 @@
 "day": "2026-12-01",
 "rank": 10.0,
 "abstract_days": [
-"2026-12-01"
+"2026-12-01",
+"2026-12-02"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -497,9 +498,10 @@
 "day": "2026-12-01",
 "rank": 9.81,
 "abstract_days": [
-"2026-12-01"
+"2026-12-01",
+"2026-12-02"
 ],
-"abstract_err": "springer: empty; page: no abstract in meta (238017 bytes; title: What 580,000 ChatGPT messages reveal about how scientists us; text: What 580,000 ChatGPT messages reveal about how scientists use AI | Nature Skip to main content Thank); europepmc: empty; openalex: HTTP Error 404: Not Found"
+"abstract_err": "springer: empty; page: no abstract in meta (238507 bytes; title: What 580,000 ChatGPT messages reveal about how scientists us; text: What 580,000 ChatGPT messages reveal about how scientists use AI | Nature Skip to main content Thank); europepmc: empty; openalex: empty"
 },
 {
 "title": "Mediwhale nabs FDA clearance for AI-powered cardiovascular risk assessment tool",
@@ -1108,7 +1110,13 @@
 "score": 6,
 "reason": "仅标题，突破性认定非批准，上限6分",
 "day": "2026-12-01",
-"rank": 8.31
+"rank": 8.31,
+"also": [
+{
+"source": "Radiology Business",
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUHhrcENFQy1Pd1pkV08wMDIyaERCMGc0VzVIbjFoUkh6SHppNmpUaC11bGFvSnFUaWFKNUx6blE0R1RDOERRNWVxck5GR0xULVdELUFLTEo2SVktNXJNRDlYbkE1QS1zbFc0cDJjOUJQOUw5VFhmdGRYalRHT01XVlJxOGJVbDBURDVMeHRyWEFhU01qbWJqR3Q2c3MyVENYSk02aGhxMDYxSWstZXpQdUxSaENvSWx1UXZDMk5yT2UzRGp3cmtrZGNnS2lxWnBuOXM3eDFPTmxTbHNqcUFNdWxtUzJwVVNY?oc=5"
+}
+]
 },
 {
 "title": "Evaluating Google Artificial Intelligence Clinical Accuracy Against Contemporary Literature in Pain Management Interventions.",

@@ -410,7 +410,13 @@
 "abstract": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training data? We study this question as one of missing probability mass and develop a theoretical account in which monofacts-the facts observed once during training-set the discovery capacity. In materials science and regulatory genomics, we directly manipulate monofact rates in training sets and find that more monofacts consistently yield more discoveries across two open-weight model families, sampling strategies, and reasoning budgets. Further experiments show the relationship cannot be explained by training-set diversity alone and can transfer across scientific domains when paired with in-domain data. Together, our results identify monofact rate in training data as a key factor governing discoveries in language models.",
 "day": "2026-11-04",
 "rank": 9.01,
-"zh_abstract": "大语言模型（LLM）在科学发现方面展现出越来越大的前景，但关于是什么使可靠的发现成为可能，仍有一些基本问题尚未解决。我们如何将LLM的科学发现能力追溯到其训练数据？我们将这一问题作为缺失概率质量的问题来研究，并提出一个理论解释：单事实（monofacts，即训练中仅出现一次的事实）决定发现能力。在材料科学和调控基因组学中，我们直接操控训练集中的单事实比率，发现在两个开放权重模型家族、不同采样策略和推理预算下，单事实越多，发现持续越多。进一步实验表明，这一关系不能仅由训练集多样性来解释，并且在与领域内数据配合时可以跨科学领域迁移。总之，我们的结果表明，训练数据中的单事实比率是决定语言模型发现能力的关键因素。"
+"zh_abstract": "大语言模型（LLM）在科学发现方面展现出越来越大的前景，但关于是什么使可靠的发现成为可能，仍有一些基本问题尚未解决。我们如何将LLM的科学发现能力追溯到其训练数据？我们将这一问题作为缺失概率质量的问题来研究，并提出一个理论解释：单事实（monofacts，即训练中仅出现一次的事实）决定发现能力。在材料科学和调控基因组学中，我们直接操控训练集中的单事实比率，发现在两个开放权重模型家族、不同采样策略和推理预算下，单事实越多，发现持续越多。进一步实验表明，这一关系不能仅由训练集多样性来解释，并且在与领域内数据配合时可以跨科学领域迁移。总之，我们的结果表明，训练数据中的单事实比率是决定语言模型发现能力的关键因素。",
+"also": [
+{
+"source": "Hugging Face Daily Papers",
+"link": "https://huggingface.co/papers/2611.03617"
+}
+]
 },
 {
 "title": "MIMIC-Note-Extract: A Large-Scale Structured Dataset Extracted from MIMIC-IV-Note Discharge Summaries",
