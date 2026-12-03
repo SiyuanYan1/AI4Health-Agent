@@ -1900,7 +1900,13 @@
 "abstract": "Pulmonary embolism (PE) is a pulmonary vascular disease associated with high morbidity and mortality, where delayed diagnosis can be fatal. While computed tomography pulmonary angiography (CTPA) is the clinical gold standard for PE detection, interpreting these scans manually is time-consuming and error-prone. In this work, we propose a semi-supervised segmentation method, employing generative adversarial networks (GANs) to leverage large pools of unlabeled CTPA scans. The proposed method addresses more effectively the challenges of CTPA image segmentation than previous methods by employing the dice loss and the cross-entropy loss to tackle the highly imbalanced nature of CTPA scans, the feature matching loss to encourage the generator to produce anatomically plausible segmentation maps that are indistinguishable from ground truth, as well as the self-training loss to reinforce learning from highly-confident pseudo-labeled samples. The experimental evaluation on a publicly available dataset shows that the proposed method maintains accurate segmentation, despite a limited number of labeled CTPA scans. with a Dice coefficient of 88.75% and a 95th percentile Hausdorff distance (HD95) of 1.74, outperforming fully supervised baselines.",
 "day": "2026-11-19",
 "rank": 7.01,
-"zh_abstract": "肺栓塞（PE）是一种肺血管疾病，发病率和死亡率较高，诊断延误可能致命。虽然CT肺动脉造影（CTPA）是检测PE的临床金标准，但人工解读这些扫描既耗时又容易出错。在本研究中，我们提出一种半监督分割方法，利用生成对抗网络（GAN）来充分利用大量未标注的CTPA扫描。与既往方法相比，所提方法能更有效地应对CTPA图像分割的挑战：采用Dice损失和交叉熵损失处理CTPA扫描高度不平衡的特点；采用特征匹配损失促使生成器产生在解剖学上合理、与真实标注难以区分的分割图；并采用自训练损失，从高置信度的伪标签样本中强化学习。在一个公开数据集上的实验评估表明，尽管带标注的CTPA扫描数量有限，所提方法仍能保持准确的分割，Dice系数为88.75%，95百分位豪斯多夫距离（HD95）为1.74，优于全监督基线方法。"
+"zh_abstract": "肺栓塞（PE）是一种肺血管疾病，发病率和死亡率较高，诊断延误可能致命。虽然CT肺动脉造影（CTPA）是检测PE的临床金标准，但人工解读这些扫描既耗时又容易出错。在本研究中，我们提出一种半监督分割方法，利用生成对抗网络（GAN）来充分利用大量未标注的CTPA扫描。与既往方法相比，所提方法能更有效地应对CTPA图像分割的挑战：采用Dice损失和交叉熵损失处理CTPA扫描高度不平衡的特点；采用特征匹配损失促使生成器产生在解剖学上合理、与真实标注难以区分的分割图；并采用自训练损失，从高置信度的伪标签样本中强化学习。在一个公开数据集上的实验评估表明，尽管带标注的CTPA扫描数量有限，所提方法仍能保持准确的分割，Dice系数为88.75%，95百分位豪斯多夫距离（HD95）为1.74，优于全监督基线方法。",
+"also": [
+{
+"source": "arXiv",
+"link": "https://arxiv.org/abs/2612.02171"
+}
+]
 },
 {
 "title": "LusoClin: A Synthetic Clinical Note Dataset for Medical Information Retrieval in European Portuguese",
