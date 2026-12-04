@@ -2607,7 +2607,13 @@
 "abstract": "Prokaryotic gene prediction is often considered solved, yet widely used tools still disagree on many genes, chiefly short genes and translation starts. We present deeprok, an ab initio prokaryotic gene prediction method that combines a base-level neural network with an overlap-aware decoder, and refines start-site predictions with a self-trained neural ranker. On four curated genomes distant from its training data, deeprok made 10-18% fewer exact-match errors than Prodigal and GeneMarkS-2, and on 2,925 experimentally verified starts it made 21-41% fewer start errors. Furthermore, deeprok's base-level architecture reveals lineage-specific translation initiation signals. These results show that per-base deep learning combined with overlap-aware decoding can improve prokaryotic gene prediction, especially for resolving translation starts.",
 "day": "2026-11-24",
 "rank": 7.81,
-"zh_abstract": "原核生物基因预测常被认为已经解决，但广泛使用的工具在许多基因上仍存在分歧，主要是短基因和翻译起始位点。我们提出 deeprok，一种从头（ab initio）原核基因预测方法，它将碱基水平神经网络与重叠感知解码器相结合，并通过自训练的神经排序器优化起始位点预测。在四个与其训练数据差异较大的已整理基因组上，deeprok 的完全匹配错误比 Prodigal 和 GeneMarkS-2 少 10%–18%；在 2,925 个经实验验证的起始位点上，其起始位点错误减少 21%–41%。此外，deeprok 的碱基水平架构揭示了谱系特异性的翻译起始信号。这些结果表明，逐碱基深度学习与重叠感知解码相结合可以改进原核基因预测，尤其有助于解析翻译起始位点。"
+"zh_abstract": "原核生物基因预测常被认为已经解决，但广泛使用的工具在许多基因上仍存在分歧，主要是短基因和翻译起始位点。我们提出 deeprok，一种从头（ab initio）原核基因预测方法，它将碱基水平神经网络与重叠感知解码器相结合，并通过自训练的神经排序器优化起始位点预测。在四个与其训练数据差异较大的已整理基因组上，deeprok 的完全匹配错误比 Prodigal 和 GeneMarkS-2 少 10%–18%；在 2,925 个经实验验证的起始位点上，其起始位点错误减少 21%–41%。此外，deeprok 的碱基水平架构揭示了谱系特异性的翻译起始信号。这些结果表明，逐碱基深度学习与重叠感知解码相结合可以改进原核基因预测，尤其有助于解析翻译起始位点。",
+"also": [
+{
+"source": "PubMed · bioRxiv : the preprint server for biology",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43134368/"
+}
+]
 },
 {
 "title": "Multiwave’s portable brain MRI receives FDA clearance",
@@ -5310,7 +5316,13 @@
 "score": 3,
 "reason": "仅标题，信息不足，增量档",
 "day": "2026-11-24",
-"rank": 5.5
+"rank": 5.5,
+"also": [
+{
+"source": "Technology Org",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlR1M2dXOHl1ZkwzX3ZBQk5JZEFHQjJMRlotRWdXMGk0OXVib2tmcm9wVWpvY2VCMWtQT24yWmMwUnNVZEdlT25IWHlTQnM5Wnk2VjRlWi1TOXZXT3UwS0xQbWVoZDllMXNvdS1vSDV2MGVjU3pmVVgtRGxDSEFraFJ5VzNBcE1zMDFtRGNCajZNNk5GcXlQbkY3RFY2bXMzR3FRbg?oc=5"
+}
+]
 },
 {
 "title": "AHN Taps Ferrum Health for Imaging AI Across 16 Hospitals",

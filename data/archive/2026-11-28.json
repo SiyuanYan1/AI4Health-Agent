@@ -1108,7 +1108,13 @@
 "reason": "预印本，LLM用于生物医学发现有新意，但验证信息有限",
 "abstract": "We developed a large language model-based tool that captures expert reasoning in bile acid structure elucidation, drawing on hand written notebooks, scientific literature, and recorded voice-to-text analytical sessions. It generates human-readable reports detailing evidence for and against candidate structures, tracing each inference to its source and identifying ambiguities. When applied to data, the tool proposes bile acid conjugates lacking reference spectra.",
 "day": "2026-11-28",
-"rank": 7.81
+"rank": 7.81,
+"also": [
+{
+"source": "PubMed · bioRxiv : the preprint server for biology",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43134780/"
+}
+]
 },
 {
 "title": "RBAi Scholar: Semantic and Hybrid biomedical literature Search for Researchers and AI assistants",

@@ -367,7 +367,8 @@
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -503,9 +504,10 @@
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
-  "abstract_err": "springer: empty; page: no abstract in meta (238126 bytes; title: What 580,000 ChatGPT messages reveal about how scientists us; text: What 580,000 ChatGPT messages reveal about how scientists use AI | Nature Skip to main content Thank); europepmc: empty; openalex: empty"
+  "abstract_err": "springer: empty; page: no abstract in meta (238343 bytes; title: What 580,000 ChatGPT messages reveal about how scientists us; text: What 580,000 ChatGPT messages reveal about how scientists use AI | Nature Skip to main content Thank); europepmc: empty; openalex: empty"
  },
  {
   "title": "Mediwhale nabs FDA clearance for AI-powered cardiovascular risk assessment tool",
@@ -1123,6 +1125,10 @@
    {
     "source": "Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdGM3WGhuUlVRZi1HY2NORS1oeDluNTRjSnVnNUZvTWtHOG1kVlR3Q1ppQng5ckNjY1R3eGJhNTBsTXMtUXVTOWN0OUhYdWtnLUdjcGN6MnJjanlZQ3R5X0NGc1lEMF9wcWJsdmJNSFFYMUJHU1FvQU5Mb1lfRFFhSkN0TGU0NUtTVkRPTUJUOGlYUklhNXRBcnJPcWZMMjg?oc=5"
+   },
+   {
+    "source": "KarloBag.eu",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUzZQN0R5enhMSHRVZmsxS2NuQ1FHNHNlSEI3UkFQNkw0UnpMMWVKb1lUN0JmMHlRSnlFdEgxS3JudGhCSzQ3M2hXSktzWVFxeHR3QlpzM2lLdU5wZDQwMG55V0Jib0tvc0lROEF3ZjBZUVVtRXNGV1pHQnRmeThhOUlKM3hWY0t6YUgySlBVYWgtLTZIaUNqLWxOY19NM0ZQQ0ZGMmQ5RzJmQVd1TEQtS0VnbVZRa016MzhXQXhB?oc=5"
    }
   ]
  },
@@ -1261,6 +1267,10 @@
    {
     "source": "PubMed · Future microbiology",
     "link": "https://pubmed.ncbi.nlm.nih.gov/43122735/"
+   },
+   {
+    "source": "PubMed · Frontiers in oncology",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43135546/"
    }
   ]
  },
@@ -2870,7 +2880,8 @@
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
  },
@@ -6148,7 +6159,13 @@
   "abstract": "Spatially resolved transcriptomics enables the mapping of gene expression within tissue architecture, transforming our understanding of cellular organization and function. However, its interpretation critically depends on accurate cell type annotation. As recent technologies now achieve single-cell resolution, annotation has become essential for linking molecular profiles to tissue architecture and disease mechanisms. However, reference-based annotation methods rely on the assumption that all cell types in the target tissue are present in the reference, which is frequently violated in complex or pathological contexts, causing systematic misclassification and masking novel or context-specific cell populations. Here we introduce NovAST (Novel cell type discovery and Annotation in Spatial Transcriptomics), a fully automated deep learning framework that jointly performs reference-guided annotation and novel cell type discovery. NovAST learns a cluster-aware latent space that preserves cell-type structure, supports graph-based label propagation, and explicitly quantifies assignment uncertainty. This model design enables NovAST to automatically infer whether novel cell populations are absent, singular, or multiple, a question that cannot be specified a priori, thereby avoiding the incorrect assumption of user-defined novel cell types required by existing approaches. Applied to eleven spatial transcriptomics reference-target pairs spanning MERFISH, CosMx SMI, and 10x Xenium platforms, NovAST consistently recovers known cell types while uncovering previously unannotated, disease-associated novel cell types, including immune-associated cell states in idiopathic pulmonary fibrosis and inflammatory cell populations in human colon tissue.",
   "day": "2026-11-29",
   "rank": 6.81,
-  "zh_abstract": "空间转录组学能够在组织结构中绘制基因表达图谱，改变了我们对细胞组织与功能的认识。然而，其解读严重依赖准确的细胞类型注释。随着近期技术已达到单细胞分辨率，注释对于将分子特征与组织结构和疾病机制联系起来变得至关重要。然而，基于参考的注释方法依赖于目标组织中所有细胞类型均存在于参考数据中的假设，这一假设在复杂或病理情境中经常不成立，导致系统性误分类，并掩盖新的或情境特异性的细胞群体。在此，我们提出NovAST（Novel cell type discovery and Annotation in Spatial Transcriptomics），一种全自动深度学习框架，可同时进行参考引导的注释和新细胞类型发现。NovAST学习一个保留细胞类型结构的聚类感知潜在空间，支持基于图的标签传播，并明确量化分配的不确定性。这一模型设计使NovAST能够自动推断新细胞群体是不存在、单一还是多个——这是一个无法事先指定的问题——从而避免了现有方法所需的用户自定义新细胞类型数量这一不正确的假设。NovAST应用于涵盖MERFISH、CosMx SMI和10x Xenium平台的11个空间转录组学参考-目标对，能够稳定地识别已知细胞类型，同时发现此前未注释的、与疾病相关的新细胞类型，包括特发性肺纤维化中与免疫相关的细胞状态以及人结肠组织中的炎症细胞群体。"
+  "zh_abstract": "空间转录组学能够在组织结构中绘制基因表达图谱，改变了我们对细胞组织与功能的认识。然而，其解读严重依赖准确的细胞类型注释。随着近期技术已达到单细胞分辨率，注释对于将分子特征与组织结构和疾病机制联系起来变得至关重要。然而，基于参考的注释方法依赖于目标组织中所有细胞类型均存在于参考数据中的假设，这一假设在复杂或病理情境中经常不成立，导致系统性误分类，并掩盖新的或情境特异性的细胞群体。在此，我们提出NovAST（Novel cell type discovery and Annotation in Spatial Transcriptomics），一种全自动深度学习框架，可同时进行参考引导的注释和新细胞类型发现。NovAST学习一个保留细胞类型结构的聚类感知潜在空间，支持基于图的标签传播，并明确量化分配的不确定性。这一模型设计使NovAST能够自动推断新细胞群体是不存在、单一还是多个——这是一个无法事先指定的问题——从而避免了现有方法所需的用户自定义新细胞类型数量这一不正确的假设。NovAST应用于涵盖MERFISH、CosMx SMI和10x Xenium平台的11个空间转录组学参考-目标对，能够稳定地识别已知细胞类型，同时发现此前未注释的、与疾病相关的新细胞类型，包括特发性肺纤维化中与免疫相关的细胞状态以及人结肠组织中的炎症细胞群体。",
+  "also": [
+   {
+    "source": "PubMed · bioRxiv : the preprint server for biology",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43134190/"
+   }
+  ]
  },
  {
   "title": "A Reproducible, Leakage-Aware Machine Learning Pipeline for Antimicrobial Peptide Activity Prediction",
@@ -7599,7 +7616,13 @@
   "reason": "预印本，LLM用于生物医学发现有新意，但验证信息有限",
   "abstract": "We developed a large language model-based tool that captures expert reasoning in bile acid structure elucidation, drawing on hand written notebooks, scientific literature, and recorded voice-to-text analytical sessions. It generates human-readable reports detailing evidence for and against candidate structures, tracing each inference to its source and identifying ambiguities. When applied to data, the tool proposes bile acid conjugates lacking reference spectra.",
   "day": "2026-11-28",
-  "rank": 7.81
+  "rank": 7.81,
+  "also": [
+   {
+    "source": "PubMed · bioRxiv : the preprint server for biology",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43134780/"
+   }
+  ]
  },
  {
   "title": "RBAi Scholar: Semantic and Hybrid biomedical literature Search for Researchers and AI assistants",
@@ -20640,7 +20663,13 @@
   "abstract": "Prokaryotic gene prediction is often considered solved, yet widely used tools still disagree on many genes, chiefly short genes and translation starts. We present deeprok, an ab initio prokaryotic gene prediction method that combines a base-level neural network with an overlap-aware decoder, and refines start-site predictions with a self-trained neural ranker. On four curated genomes distant from its training data, deeprok made 10-18% fewer exact-match errors than Prodigal and GeneMarkS-2, and on 2,925 experimentally verified starts it made 21-41% fewer start errors. Furthermore, deeprok's base-level architecture reveals lineage-specific translation initiation signals. These results show that per-base deep learning combined with overlap-aware decoding can improve prokaryotic gene prediction, especially for resolving translation starts.",
   "day": "2026-11-24",
   "rank": 7.81,
-  "zh_abstract": "原核生物基因预测常被认为已经解决，但广泛使用的工具在许多基因上仍存在分歧，主要是短基因和翻译起始位点。我们提出 deeprok，一种从头（ab initio）原核基因预测方法，它将碱基水平神经网络与重叠感知解码器相结合，并通过自训练的神经排序器优化起始位点预测。在四个与其训练数据差异较大的已整理基因组上，deeprok 的完全匹配错误比 Prodigal 和 GeneMarkS-2 少 10%–18%；在 2,925 个经实验验证的起始位点上，其起始位点错误减少 21%–41%。此外，deeprok 的碱基水平架构揭示了谱系特异性的翻译起始信号。这些结果表明，逐碱基深度学习与重叠感知解码相结合可以改进原核基因预测，尤其有助于解析翻译起始位点。"
+  "zh_abstract": "原核生物基因预测常被认为已经解决，但广泛使用的工具在许多基因上仍存在分歧，主要是短基因和翻译起始位点。我们提出 deeprok，一种从头（ab initio）原核基因预测方法，它将碱基水平神经网络与重叠感知解码器相结合，并通过自训练的神经排序器优化起始位点预测。在四个与其训练数据差异较大的已整理基因组上，deeprok 的完全匹配错误比 Prodigal 和 GeneMarkS-2 少 10%–18%；在 2,925 个经实验验证的起始位点上，其起始位点错误减少 21%–41%。此外，deeprok 的碱基水平架构揭示了谱系特异性的翻译起始信号。这些结果表明，逐碱基深度学习与重叠感知解码相结合可以改进原核基因预测，尤其有助于解析翻译起始位点。",
+  "also": [
+   {
+    "source": "PubMed · bioRxiv : the preprint server for biology",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43134368/"
+   }
+  ]
  },
  {
   "title": "Multiwave’s portable brain MRI receives FDA clearance",
@@ -23343,7 +23372,13 @@
   "score": 3,
   "reason": "仅标题，信息不足，增量档",
   "day": "2026-11-24",
-  "rank": 5.5
+  "rank": 5.5,
+  "also": [
+   {
+    "source": "Technology Org",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlR1M2dXOHl1ZkwzX3ZBQk5JZEFHQjJMRlotRWdXMGk0OXVib2tmcm9wVWpvY2VCMWtQT24yWmMwUnNVZEdlT25IWHlTQnM5Wnk2VjRlWi1TOXZXT3UwS0xQbWVoZDllMXNvdS1vSDV2MGVjU3pmVVgtRGxDSEFraFJ5VzNBcE1zMDFtRGNCajZNNk5GcXlQbkY3RFY2bXMzR3FRbg?oc=5"
+   }
+  ]
  },
  {
   "title": "AHN Taps Ferrum Health for Imaging AI Across 16 Hospitals",
@@ -26609,7 +26644,13 @@
   "abstract": "Patient portal messaging carries a substantial share of outpatient communication, and rising message volume has slowed clinical response to urgent concerns embedded in routine traffic. Whether large language models (LLMs) can triage these messages, and whether locally hosted open-weight models can match cloud-hosted ones, remains unclear. We evaluated six LLMs (GPT-4o, GPT-5, GPT-5 Mini, Llama 4 Scout, GPT-OSS 20B, Gemma 3 27B) against a physician reference standard in three cohorts: 500 primary care messages enriched for urgent cases, 503 epilepsy clinic messages from the same health system, and 300 patient-authored messages from public platforms outside it. Under Majority adjudication in primary care, GPT-5 missed no urgent message, and four of six models, including one deployable on-premises, reached sensitivity 0.97 or higher and negative predictive value 0.98 or higher. Rank ordering held across cohorts. Both cloud-hosted and on-premise LLMs can rule out urgent messages with high sensitivity, though specificity remained limited.",
   "day": "2026-11-21",
   "rank": 11.81,
-  "zh_abstract": "患者门户消息承载了相当大比例的门诊沟通，而不断增加的消息量延缓了对夹杂在常规消息中的紧急问题的临床响应。大语言模型（LLM）能否对这些消息进行分诊，以及本地部署的开放权重模型能否与云端部署的模型相媲美，目前仍不明确。我们以医师参考标准，在三个队列中评估了六个LLM（GPT-4o、GPT-5、GPT-5 Mini、Llama 4 Scout、GPT-OSS 20B、Gemma 3 27B）：500条富集紧急病例的基层医疗消息、来自同一卫生系统的503条癫痫门诊消息，以及来自该系统之外公共平台的300条患者撰写的消息。在基层医疗中采用多数裁定时，GPT-5没有漏掉任何紧急消息，六个模型中有四个（包括一个可本地部署的模型）的敏感度达到0.97或更高，阴性预测值达到0.98或更高。各队列间的排序保持一致。云端部署和本地部署的LLM均能以高敏感度排除紧急消息，但特异度仍然有限。"
+  "zh_abstract": "患者门户消息承载了相当大比例的门诊沟通，而不断增加的消息量延缓了对夹杂在常规消息中的紧急问题的临床响应。大语言模型（LLM）能否对这些消息进行分诊，以及本地部署的开放权重模型能否与云端部署的模型相媲美，目前仍不明确。我们以医师参考标准，在三个队列中评估了六个LLM（GPT-4o、GPT-5、GPT-5 Mini、Llama 4 Scout、GPT-OSS 20B、Gemma 3 27B）：500条富集紧急病例的基层医疗消息、来自同一卫生系统的503条癫痫门诊消息，以及来自该系统之外公共平台的300条患者撰写的消息。在基层医疗中采用多数裁定时，GPT-5没有漏掉任何紧急消息，六个模型中有四个（包括一个可本地部署的模型）的敏感度达到0.97或更高，阴性预测值达到0.98或更高。各队列间的排序保持一致。云端部署和本地部署的LLM均能以高敏感度排除紧急消息，但特异度仍然有限。",
+  "also": [
+   {
+    "source": "PubMed · JMIR medical informatics",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43138608/"
+   }
+  ]
  },
  {
   "title": "FDA-Authorized AI/ML Tool for Sepsis Prediction: Development and Validation",
@@ -48266,7 +48307,13 @@
   "abstract": "[Healthcare (Basel, Switzerland)] Saudi Health consumers increasingly rely on generative Artificial Intelligence (AI) to access health information from a growing number of health-related resources. Little is known about the frequency and patterns of generative AI tool use for seeking health information among consumers, its reported impact, and health consumers' perceptions of these tools. This study aims to investigate the use of and perspectives on generative AI tools among health consumers in Saudi Arabia (SA). It also aims to assess the impact of their use on health-seeking behaviours. An exploratory, cross-sectional, self-administered online survey was distributed to adults (≥18 years) residing in SA during two data collection rounds in 2026 (March-April and July-August). All adults who used generative AI tools to seek online health information in the past year were included. Bivariate and multivariate analyses were conducted to examine relationships among variables. A total of 403 eligible health consumers (58% male) participated. Among respondents who had used generative AI for health purposes, approximately 49% reported using it more than five times per month. Younger age, higher income, and more frequent pre-use were associated with higher odds of frequent seeking health information behaviour. Headache, abdominal pain, and musculoskeletal pain were the most common claims. ChatGPT was the main platform (84%) used for seeking information. Age was significantly negatively associated with frequency, whereas income and pre-visit use were positively associated. The primary reasons for seeking health information via generative AI were quick information retrieval (71%), time saving (34%), and curiosity (30.5%). The high frequency of use suggests that generative AI can serve as a source of health information and may lead users to withhold health information from healthcare providers. It may influence subsequent health-seeking behaviours, such as requesting urgent care or postponing physician visits. These self-reported findings do not establish diagnostic accuracy, clinical effectiveness, or patient safety, and the clinical risk and appropriateness of self-management actions were not assessed. Many respondents reported concerns about inaccurate information, missed serious illness, and increased health anxiety.",
   "day": "2026-11-15",
   "rank": 5.69,
-  "zh_abstract": "沙特的健康消费者越来越依赖生成式人工智能（AI），从日益增多的健康相关资源中获取健康信息。目前对于消费者使用生成式AI工具查找健康信息的频率和模式、其报告的影响以及健康消费者对这些工具的看法所知甚少。本研究旨在调查沙特阿拉伯（SA）健康消费者对生成式AI工具的使用情况和看法，并评估其使用对健康求助行为的影响。在2026年的两轮数据收集（3–4月和7–8月）期间，向居住在沙特阿拉伯的成年人（≥18岁）发放了一项探索性、横断面、自填式在线调查。纳入所有在过去一年中使用生成式AI工具查找在线健康信息的成年人。采用双变量和多变量分析检验变量之间的关系。共有403名符合条件的健康消费者（58%为男性）参与。在曾将生成式AI用于健康目的的受访者中，约49%报告每月使用超过五次。较年轻的年龄、较高的收入以及就诊前更频繁的使用与更频繁的健康信息查找行为的较高几率相关。头痛、腹痛和肌肉骨骼疼痛是最常见的诉求。ChatGPT是用于查找信息的主要平台（84%）。年龄与频率呈显著负相关，而收入和就诊前使用呈正相关。通过生成式AI查找健康信息的主要原因是快速检索信息（71%）、节省时间（34%）和好奇心（30.5%）。较高的使用频率表明，生成式AI可作为健康信息来源，并可能导致使用者向医疗服务提供者隐瞒健康信息。它可能影响随后的健康求助行为，例如要求紧急就医或推迟就诊。这些自我报告的结果并不能确立诊断准确性、临床有效性或患者安全性，且未评估临床风险以及自我管理行为的适当性。许多受访者报告了对信息不准确、漏诊严重疾病以及健康焦虑加重的担忧。"
+  "zh_abstract": "沙特的健康消费者越来越依赖生成式人工智能（AI），从日益增多的健康相关资源中获取健康信息。目前对于消费者使用生成式AI工具查找健康信息的频率和模式、其报告的影响以及健康消费者对这些工具的看法所知甚少。本研究旨在调查沙特阿拉伯（SA）健康消费者对生成式AI工具的使用情况和看法，并评估其使用对健康求助行为的影响。在2026年的两轮数据收集（3–4月和7–8月）期间，向居住在沙特阿拉伯的成年人（≥18岁）发放了一项探索性、横断面、自填式在线调查。纳入所有在过去一年中使用生成式AI工具查找在线健康信息的成年人。采用双变量和多变量分析检验变量之间的关系。共有403名符合条件的健康消费者（58%为男性）参与。在曾将生成式AI用于健康目的的受访者中，约49%报告每月使用超过五次。较年轻的年龄、较高的收入以及就诊前更频繁的使用与更频繁的健康信息查找行为的较高几率相关。头痛、腹痛和肌肉骨骼疼痛是最常见的诉求。ChatGPT是用于查找信息的主要平台（84%）。年龄与频率呈显著负相关，而收入和就诊前使用呈正相关。通过生成式AI查找健康信息的主要原因是快速检索信息（71%）、节省时间（34%）和好奇心（30.5%）。较高的使用频率表明，生成式AI可作为健康信息来源，并可能导致使用者向医疗服务提供者隐瞒健康信息。它可能影响随后的健康求助行为，例如要求紧急就医或推迟就诊。这些自我报告的结果并不能确立诊断准确性、临床有效性或患者安全性，且未评估临床风险以及自我管理行为的适当性。许多受访者报告了对信息不准确、漏诊严重疾病以及健康焦虑加重的担忧。",
+  "also": [
+   {
+    "source": "PubMed · PloS one",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43138231/"
+   }
+  ]
  },
  {
   "title": "Workflow Design, Editor Expertise and case Typology for AI-Generated OSCE Scripts.",

@@ -32,7 +32,13 @@
 "abstract": "Patient portal messaging carries a substantial share of outpatient communication, and rising message volume has slowed clinical response to urgent concerns embedded in routine traffic. Whether large language models (LLMs) can triage these messages, and whether locally hosted open-weight models can match cloud-hosted ones, remains unclear. We evaluated six LLMs (GPT-4o, GPT-5, GPT-5 Mini, Llama 4 Scout, GPT-OSS 20B, Gemma 3 27B) against a physician reference standard in three cohorts: 500 primary care messages enriched for urgent cases, 503 epilepsy clinic messages from the same health system, and 300 patient-authored messages from public platforms outside it. Under Majority adjudication in primary care, GPT-5 missed no urgent message, and four of six models, including one deployable on-premises, reached sensitivity 0.97 or higher and negative predictive value 0.98 or higher. Rank ordering held across cohorts. Both cloud-hosted and on-premise LLMs can rule out urgent messages with high sensitivity, though specificity remained limited.",
 "day": "2026-11-21",
 "rank": 11.81,
-"zh_abstract": "患者门户消息承载了相当大比例的门诊沟通，而不断增加的消息量延缓了对夹杂在常规消息中的紧急问题的临床响应。大语言模型（LLM）能否对这些消息进行分诊，以及本地部署的开放权重模型能否与云端部署的模型相媲美，目前仍不明确。我们以医师参考标准，在三个队列中评估了六个LLM（GPT-4o、GPT-5、GPT-5 Mini、Llama 4 Scout、GPT-OSS 20B、Gemma 3 27B）：500条富集紧急病例的基层医疗消息、来自同一卫生系统的503条癫痫门诊消息，以及来自该系统之外公共平台的300条患者撰写的消息。在基层医疗中采用多数裁定时，GPT-5没有漏掉任何紧急消息，六个模型中有四个（包括一个可本地部署的模型）的敏感度达到0.97或更高，阴性预测值达到0.98或更高。各队列间的排序保持一致。云端部署和本地部署的LLM均能以高敏感度排除紧急消息，但特异度仍然有限。"
+"zh_abstract": "患者门户消息承载了相当大比例的门诊沟通，而不断增加的消息量延缓了对夹杂在常规消息中的紧急问题的临床响应。大语言模型（LLM）能否对这些消息进行分诊，以及本地部署的开放权重模型能否与云端部署的模型相媲美，目前仍不明确。我们以医师参考标准，在三个队列中评估了六个LLM（GPT-4o、GPT-5、GPT-5 Mini、Llama 4 Scout、GPT-OSS 20B、Gemma 3 27B）：500条富集紧急病例的基层医疗消息、来自同一卫生系统的503条癫痫门诊消息，以及来自该系统之外公共平台的300条患者撰写的消息。在基层医疗中采用多数裁定时，GPT-5没有漏掉任何紧急消息，六个模型中有四个（包括一个可本地部署的模型）的敏感度达到0.97或更高，阴性预测值达到0.98或更高。各队列间的排序保持一致。云端部署和本地部署的LLM均能以高敏感度排除紧急消息，但特异度仍然有限。",
+"also": [
+{
+"source": "PubMed · JMIR medical informatics",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43138608/"
+}
+]
 },
 {
 "title": "FDA-Authorized AI/ML Tool for Sepsis Prediction: Development and Validation",
