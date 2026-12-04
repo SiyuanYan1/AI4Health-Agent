@@ -27800,7 +27800,7 @@
 "year": 2025,
 "date": "2025-03-13",
 "link": "https://doi.org/10.1145/3711896.3737393",
-"cites": 74,
+"cites": 76,
 "zh_title": "MentalChat16K：心理健康对话基准数据集",
 "summary": "发布英文心理健康对话基准数据集MentalChat16K，用于大模型心理健康辅助的开发与评估。",
 "key_points": [
@@ -27955,7 +27955,7 @@
 "year": 2025,
 "date": "2025-08-03",
 "link": "https://doi.org/10.1145/3711896.3736944",
-"cites": 12,
+"cites": 13,
 "zh_title": "面向半监督医学图像分割的证据原型学习",
 "summary": "KDD 2025 论文提出证据原型学习（EPL），以扩展概率框架融合不同体素级证据预测，应对无标注数据与模型预测中的不确定性。",
 "key_points": [
@@ -28167,7 +28167,7 @@
 "year": 2025,
 "date": "2025-08-03",
 "link": "https://doi.org/10.1145/3711896.3736984",
-"cites": 5,
+"cites": 6,
 "zh_title": "GNN-SKAN：以SwallowKAN改进分子表征学习",
 "summary": "提出GNN-SKAN，借助SwallowKAN缓解图神经网络在分子表征学习中的过挤压等架构局限。",
 "key_points": [
@@ -28369,7 +28369,7 @@
 "year": 2025,
 "date": "2025-06-26",
 "link": "https://doi.org/10.1145/3711896.3736896",
-"cites": 2,
+"cites": 3,
 "zh_title": "CovDocker：共价药物设计基准、数据集与方案",
 "summary": "提出共价药物设计的综合基准，涵盖任务、数据集与解决方案，弥补现有方法忽略共价键的不足。",
 "key_points": [
@@ -86478,7 +86478,7 @@
 "year": 2025,
 "date": "2025-11-03",
 "link": "https://doi.org/10.1145/3770855.3818911",
-"cites": 29,
+"cites": 30,
 "zh_title": "AnyPPG：基于超10万小时记录的ECG引导PPG基础模型",
 "summary": "提出AnyPPG，用ECG引导在六个大型数据源、逾10万小时PPG-ECG同步记录上预训练，探索PPG在心血管之外的整体健康画像潜力。",
 "key_points": [
@@ -86701,7 +86701,7 @@
 "year": 2026,
 "date": "2026-05-28",
 "link": "https://doi.org/10.1145/3770855.3817571",
-"cites": 4,
+"cites": 5,
 "zh_title": "EHRBench：基于电子病历的LLM临床决策自动化可靠基准",
 "summary": "提出EHRBench，通过自动化且可靠的流程基于真实电子病历构建基准，评估大语言模型在临床决策任务（诊断、治疗选择、预后预测）上的表现。",
 "key_points": [
@@ -87018,7 +87018,7 @@
 "year": 2026,
 "date": "2026-05-25",
 "link": "https://doi.org/10.1145/3770855.3819057",
-"cites": 2,
+"cites": 3,
 "zh_title": "ViroBench：病毒基因组核苷酸基础模型基准",
 "summary": "提出面向病毒基因组的核苷酸基础模型基准，覆盖生物学理解与潜在生物安全风险两个维度，共18个场景、4类任务，评测了66个模型。",
 "key_points": [
