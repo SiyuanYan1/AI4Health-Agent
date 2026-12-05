@@ -368,7 +368,8 @@
 "2026-12-02",
 "2026-12-03",
 "2026-12-04",
-"2026-12-05"
+"2026-12-05",
+"2026-12-06"
 ],
 "abstract_err": "page: HTTP Error 403: Forbidden; no DOI / PMID"
 },
@@ -505,9 +506,10 @@
 "2026-12-02",
 "2026-12-03",
 "2026-12-04",
-"2026-12-05"
+"2026-12-05",
+"2026-12-06"
 ],
-"abstract_err": "springer: empty; page: no abstract in meta (238343 bytes; title: What 580,000 ChatGPT messages reveal about how scientists us; text: What 580,000 ChatGPT messages reveal about how scientists use AI | Nature Skip to main content Thank); europepmc: empty; openalex: empty"
+"abstract_err": "springer: empty; page: no abstract in meta (238221 bytes; title: What 580,000 ChatGPT messages reveal about how scientists us; text: What 580,000 ChatGPT messages reveal about how scientists use AI | Nature Skip to main content Thank); europepmc: empty; openalex: empty"
 },
 {
 "title": "Mediwhale nabs FDA clearance for AI-powered cardiovascular risk assessment tool",
