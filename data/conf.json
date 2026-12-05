@@ -239,7 +239,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.acl-long.1049",
-"cites": 40,
+"cites": 41,
 "zh_title": "PsyDial：大规模长期心理健康支持对话数据集",
 "summary": "提出隐私保护方法构建大规模长期心理咨询对话数据集PsyDial，用于心理健康支持系统开发。",
 "key_points": [
@@ -394,7 +394,7 @@
 "year": 2025,
 "date": "2025-05-20",
 "link": "https://doi.org/10.48550/arXiv.2505.14107",
-"cites": 31,
+"cites": 32,
 "zh_title": "DiagnosisArena：大型语言模型诊断推理基准",
 "summary": "提出DiagnosisArena，系统评测大型语言模型在临床场景中的诊断推理能力。",
 "key_points": [
@@ -1356,7 +1356,7 @@
 "year": 2025,
 "date": "2025-09-27",
 "link": "https://doi.org/10.48550/arXiv.2509.23379",
-"cites": 6,
+"cites": 7,
 "zh_title": "CCD：临床对比解码缓解放射科MLLM幻觉",
 "summary": "实证分析发现放射科多模态大模型中提示诱导幻觉普遍存在，提出临床对比解码（CCD）方法加以缓解。",
 "key_points": [
@@ -7196,7 +7196,7 @@
 "year": 2025,
 "date": "2025-06-04",
 "link": "https://doi.org/10.48550/arXiv.2506.04293",
-"cites": 14,
+"cites": 15,
 "zh_title": "AUTOCT：用LLM智能体自动化可解释临床试验预测",
 "summary": "提出AUTOCT，以LLM智能体实现可解释的临床试验结果预测，针对深度模型黑箱与标签泄漏的实践局限。",
 "key_points": [
@@ -7550,7 +7550,7 @@
 "year": 2025,
 "date": "2025-09-09",
 "link": "https://doi.org/10.48550/arXiv.2509.07755",
-"cites": 8,
+"cites": 9,
 "zh_title": "超越连贯性：医学文本大模型水印方法的事实性评估",
 "summary": "EMNLP 2025 论文评估大模型水印在医学文本中的可靠性，指出既有基准忽视事实风险。",
 "key_points": [
@@ -10164,7 +10164,7 @@
 "year": 2025,
 "date": "2025-05-16",
 "link": "https://doi.org/10.48550/arXiv.2505.11404",
-"cites": 62,
+"cites": 63,
 "zh_title": "Patho-R1：多模态强化学习的病理专家推理器",
 "summary": "针对病理视觉语言模型诊断准确性与推理合理性不足，提出基于多模态强化学习的病理专家推理器。",
 "key_points": [
@@ -19182,7 +19182,7 @@
 "year": 2025,
 "date": "2025-05-16",
 "link": "https://doi.org/10.48550/arXiv.2505.11413",
-"cites": 41,
+"cites": 42,
 "zh_title": "CARES：医学大模型安全与对抗鲁棒性评估",
 "summary": "提出CARES基准，从临床特异性、分级危害程度与越狱式攻击等方面评估医学大模型的安全性与对抗鲁棒性。",
 "key_points": [
@@ -19646,7 +19646,7 @@
 "year": 2025,
 "date": "2025-05-21",
 "link": "https://doi.org/10.48550/arXiv.2505.15093",
-"cites": 16,
+"cites": 17,
 "zh_title": "以实验数据引导生成模型优化蛋白质适应度",
 "summary": "研究用标注数据引导蛋白质生成模型，在巨大序列空间中优化目标性质。",
 "key_points": [
@@ -20055,7 +20055,7 @@
 "year": 2025,
 "date": "2025-07-01",
 "link": "https://doi.org/10.48550/arXiv.2507.01152",
-"cites": 14,
+"cites": 15,
 "zh_title": "SonoGym：机器人超声复杂手术任务高性能仿真",
 "summary": "提出SonoGym仿真平台，支持机器人超声在解剖重建与手术引导等复杂任务中的学习研究。",
 "key_points": [
@@ -22947,7 +22947,7 @@
 "year": 2025,
 "date": "2025-01-30",
 "link": "https://doi.org/10.48550/arXiv.2501.18362",
-"cites": 314,
+"cites": 315,
 "zh_title": "MedXpertQA：专家级医学推理与理解基准",
 "summary": "ICML 2025提出MedXpertQA基准，含4460道题，覆盖17个专科与11个身体系统，分文本与多模态子集。",
 "key_points": [
@@ -23358,7 +23358,7 @@
 "year": 2025,
 "date": "2025-07-07",
 "link": "https://doi.org/10.48550/arXiv.2507.05502",
-"cites": 19,
+"cites": 20,
 "zh_title": "由折叠能预测突变对蛋白结合的影响",
 "summary": "提出迁移学习方法，结合蛋白序列建模与折叠稳定性，预测突变对蛋白结合能的影响。",
 "key_points": [
@@ -24549,7 +24549,7 @@
 "year": 2025,
 "date": "2025-01-24",
 "link": "https://doi.org/10.48550/arXiv.2501.14548",
-"cites": 87,
+"cites": 88,
 "zh_title": "大规模细粒度视觉-语言预训练提升CT图像理解",
 "summary": "提出利用放射报告监督的大规模细粒度视觉-语言预训练方法，增强CT图像理解。",
 "key_points": [
@@ -25643,7 +25643,7 @@
 "year": 2025,
 "date": "2025-03-02",
 "link": "https://doi.org/10.1109/CVPR52734.2025.02769",
-"cites": 27,
+"cites": 28,
 "zh_title": "MedUnifier：以离散视觉表示统一医学视觉语言预训练与生成",
 "summary": "提出医学视觉语言预训练框架 MedUnifier，通过离散视觉表示引入视觉生成任务。",
 "key_points": [
@@ -26649,7 +26649,7 @@
 "year": 2025,
 "date": "2025-03-19",
 "link": "https://doi.org/10.1109/ICCV51701.2025.01178",
-"cites": 47,
+"cites": 49,
 "zh_title": "Derm1M：百万级皮肤科视觉-语言数据集",
 "summary": "构建百万规模并对齐临床本体知识的皮肤科图文数据集，弥补现有数据在规模与标注深度上的不足。",
 "key_points": [
@@ -27826,7 +27826,7 @@
 "year": 2025,
 "date": "2025-08-01",
 "link": "https://doi.org/10.1145/3711896.3736556",
-"cites": 33,
+"cites": 34,
 "zh_title": "统一大语言模型与知识图谱用于生物医学与医疗：综述",
 "summary": "综述统一大语言模型与知识图谱用于生物医学和医疗健康领域的研究。",
 "key_points": [
@@ -30083,7 +30083,7 @@
 "year": 2025,
 "date": "2025-02-26",
 "link": "https://doi.org/10.1145/3726302.3730313",
-"cites": 8,
+"cites": 9,
 "zh_title": "MultiConAD：多语言对话数据集用于早期阿尔茨海默检测",
 "summary": "构建多语言对话数据集 MultiConAD，将阿尔茨海默病检测扩展至轻度认知障碍阶段。",
 "key_points": [
@@ -30569,7 +30569,7 @@
 "year": 2025,
 "date": "2025-08-01",
 "link": "https://doi.org/10.1145/3746027.3755076",
-"cites": 53,
+"cites": 55,
 "zh_title": "Mobile U-ViT：高效医学图像分割轻量模型",
 "summary": "提出Mobile U-ViT，结合大卷积核与U形ViT，面向移动端医学图像分割。",
 "key_points": [
@@ -31545,7 +31545,7 @@
 "year": 2025,
 "date": "2025-07-25",
 "link": "https://doi.org/10.1145/3746027.3755641",
-"cites": 5,
+"cites": 6,
 "zh_title": "SP-Mamba：无监督医学异常检测空间感知模型",
 "summary": "基于Mamba的状态空间模型，利用空间感知实现无监督医学异常检测，兼顾长程建模与计算效率。",
 "key_points": [
@@ -32514,7 +32514,7 @@
 "year": 2025,
 "date": "2025-02-26",
 "link": "https://doi.org/10.48550/arXiv.2502.19634",
-"cites": 255,
+"cites": 256,
 "zh_title": "MedVLM-R1：强化学习激励医学VLM推理",
 "summary": "MICCAI 2025提出MedVLM-R1，让医学视觉语言模型显式生成自然语言推理，提升透明度与可信度。",
 "key_points": [
@@ -32896,7 +32896,7 @@
 "year": 2025,
 "date": "2025-06-24",
 "link": "https://doi.org/10.48550/arXiv.2506.19552",
-"cites": 20,
+"cites": 21,
 "zh_title": "通用方法可造领域基础模型：胎儿超声案例研究",
 "summary": "MICCAI 2025 以200万张胎儿超声图像为案例，探讨医学领域自建基础模型与通用模型迁移的取舍。",
 "key_points": [
@@ -33431,7 +33431,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-05127-1_59",
-"cites": 17,
+"cites": 18,
 "zh_title": "UWT-Net：挖掘低频特征信息的医学图像分割",
 "summary": "提出UWT-Net，通过挖掘低频特征信息提升医学图像分割性能。",
 "key_points": [
@@ -36502,7 +36502,7 @@
 "year": 2025,
 "date": "2025-06-27",
 "link": "https://doi.org/10.48550/arXiv.2506.22149",
-"cites": 6,
+"cites": 7,
 "zh_title": "RetFiner：视网膜基础模型的视觉-语言精调方案",
 "summary": "MICCAI 2025提出RetFiner，利用视觉-语言精调提升视网膜OCT基础模型在下游任务的表现。",
 "key_points": [
@@ -44375,7 +44375,7 @@
 "year": 2025,
 "date": "2025-10-05",
 "link": "https://doi.org/10.1007/978-3-032-04947-6_19",
-"cites": 17,
+"cites": 18,
 "zh_title": "MetaSeg：元学习隐式网络用于医学图像分割",
 "summary": "提出元学习框架训练隐式神经表示做分割，在2D/3D脑MRI上Dice与常用U-Net相当。",
 "key_points": [
@@ -72062,7 +72062,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://www.semanticscholar.org/paper/ead0ed2ecc38775d6557753d51069a18f2d5f21c",
-"cites": 11,
+"cites": 12,
 "zh_title": "MedMod：电子病历与胸片多模态医学预测基准",
 "summary": "CHIL 2025发布MedMod，一个结合电子病历与胸部X光片的多模态医学预测任务基准。",
 "key_points": [],
@@ -85576,7 +85576,7 @@
 "year": 2026,
 "date": "2026-03-16",
 "link": "https://doi.org/10.48550/arXiv.2603.15483",
-"cites": 6,
+"cites": 7,
 "zh_title": "TED：感知用户的智能体评估与自动错误分析",
 "summary": "提出TED框架，利用专家与非专家用户persona模板进行智能体交互评估，并自动诊断错误；为通用智能体评估而非医疗专用。",
 "key_points": [
@@ -89978,7 +89978,7 @@
 "year": 2026,
 "date": "2026-03-09",
 "link": "https://doi.org/10.48550/arXiv.2603.08305",
-"cites": 4,
+"cites": 5,
 "zh_title": "检索增强解剖引导的文本到CT生成",
 "summary": "提出检索增强方法：依据放射报告检索相似病例，以其解剖标注作结构代理，通过ControlNet注入文本条件潜扩散模型生成CT。",
 "key_points": [
@@ -91127,7 +91127,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.1007/978-3-032-38189-7_29",
-"cites": 0,
+"cites": 1,
 "zh_title": "面向鲁棒医学图像转换的多智能体测试时自适应",
 "summary": "MICCAI 2026论文，标题显示提出多智能体测试时自适应方法，用于医学图像到图像的转换。",
 "key_points": [],
@@ -94706,7 +94706,7 @@
 "year": 2026,
 "date": "2026-08-11",
 "link": "https://doi.org/10.1007/978-3-032-38059-3_7",
-"cites": 0,
+"cites": 1,
 "zh_title": "CARE：面向可靠医学VQA的置信度感知推理",
 "summary": "针对医学多模态大模型置信度失准，提出SFT加带置信度奖励的GRPO两阶段框架，在三个医学VQA基准上表现领先。",
 "key_points": [
@@ -98157,7 +98157,7 @@
 "year": 2026,
 "date": "2026-06-02",
 "link": "https://doi.org/10.48550/arXiv.2606.03203",
-"cites": 7,
+"cites": 8,
 "zh_title": "MedCUA-Bench：临床计算机使用智能体的纯截图基准",
 "summary": "提出交互式基准MedCUA-Bench，覆盖10个医学领域18个临床场景，用于评估智能体在医疗图形界面中的可靠性与安全性。",
 "key_points": [
@@ -98241,7 +98241,7 @@
 "year": 2026,
 "date": "2026-08-13",
 "link": "https://doi.org/10.48550/arXiv.2608.12750",
-"cites": 4,
+"cites": 5,
 "zh_title": "PatientAct：基于临床理论的心理健康来访者模拟",
 "summary": "提出基于5Ps个案概念化与信任阈值记忆层的来访者模拟框架，旨在解决现有模拟来访者过于配合的问题。",
 "key_points": [
@@ -98594,7 +98594,7 @@
 "year": 2026,
 "date": "2026-01-22",
 "link": "https://doi.org/10.48550/arXiv.2601.15891",
-"cites": 1,
+"cites": 2,
 "zh_title": "RadJEPA：基于JEPA的胸片放射学编码器",
 "summary": "在约84万张无标注胸片上用I-JEPA式无语言预训练，冻结编码器用于报告生成，在MIMIC-CXR和IU-Xray上与基线相当或更优。",
 "key_points": [
@@ -101421,7 +101421,7 @@
 "year": 2025,
 "date": "2025-12-02",
 "link": "https://doi.org/10.48550/arXiv.2512.02787",
-"cites": 39,
+"cites": 40,
 "skip": true
 },
 "f4478fc12ac2309493c1f7da71ed840a4f9d5bbe": {
@@ -101490,7 +101490,7 @@
 "year": 2025,
 "date": "2025-11-30",
 "link": "https://doi.org/10.48550/arXiv.2512.00818",
-"cites": 18,
+"cites": 19,
 "zh_title": "Med-CMR：融合视觉证据与临床逻辑的医学复杂多模态推理基准",
 "summary": "提出细粒度医学多模态推理基准Med-CMR，含20,653个VQA对，覆盖11个器官系统，分解视觉理解与多步推理能力。",
 "key_points": [
@@ -103706,7 +103706,7 @@
 "year": 2026,
 "date": "2026-01-28",
 "link": "https://doi.org/10.48550/arXiv.2601.20447",
-"cites": 5,
+"cites": 6,
 "zh_title": "拼合思维马赛克：EEG语义意图解码",
 "summary": "提出语义意图解码框架SID及BrainMosaic架构，从EEG/SEEG解码语义单元并重构为连贯句子。",
 "key_points": [
@@ -104961,7 +104961,7 @@
 "year": 2025,
 "date": "2025-11-18",
 "link": "https://doi.org/10.48550/arXiv.2511.14918",
-"cites": 6,
+"cites": 8,
 "zh_title": "X-WIN：通过预测式感知构建胸片世界模型",
 "summary": "提出胸片世界模型X-WIN，通过在潜空间预测胸部CT的2D投影，将3D解剖知识蒸馏到CXR表征学习中。",
 "key_points": [
@@ -108654,7 +108654,7 @@
 "year": 2026,
 "date": "2026-06-07",
 "link": "https://doi.org/10.1007/978-3-032-38072-2_1",
-"cites": 0,
+"cites": 1,
 "zh_title": "开放集医学图像分割的主动无源域自适应",
 "summary": "提出主动无源开放集域自适应方法，利用分解不确定性与原型差异，在无源数据条件下适应含新类别的目标域。",
 "key_points": [
