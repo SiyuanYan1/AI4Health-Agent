@@ -9,7 +9,7 @@
 "year": 2025,
 "date": "2025-02-16",
 "link": "https://doi.org/10.48550/arXiv.2502.11211",
-"cites": 169,
+"cites": 170,
 "zh_title": "LLM医疗智能体综述：离Baymax还有多远？",
 "summary": "ACL 2025综述梳理LLM医疗智能体的架构、应用与挑战，涵盖规划、推理与外部能力增强。",
 "key_points": [
@@ -445,7 +445,7 @@
 "year": 2025,
 "date": "2025-05-28",
 "link": "https://doi.org/10.48550/arXiv.2505.22240",
-"cites": 21,
+"cites": 22,
 "zh_title": "BioHopR：生物医学多跳多答案推理基准",
 "summary": "ACL 2025 发布 BioHopR 基准，用于评估大模型在生物医学多跳、一对多与多对多关系上的推理能力。",
 "key_points": [
@@ -2849,7 +2849,7 @@
 "year": 2026,
 "date": "2026-02-03",
 "link": "https://doi.org/10.48550/arXiv.2602.03340",
-"cites": 3,
+"cites": 4,
 "zh_title": "MentalSeek-Dx：精神病学诊断推理",
 "summary": "ACL 2026提出MentalDx Bench基准与MentalSeek-Dx，面向真实临床场景的逐级精神病学诊断推理。",
 "key_points": [
@@ -3555,7 +3555,7 @@
 "year": 2026,
 "date": "2026-01-27",
 "link": "https://doi.org/10.48550/arXiv.2601.19773",
-"cites": 7,
+"cites": 8,
 "zh_title": "强推理还不够：交互式诊断中的证据获取评估",
 "summary": "ACL 2026提出交互式评估框架，以模拟患者和信息覆盖率指标考察诊断中的证据获取过程。",
 "key_points": [
@@ -4329,7 +4329,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.18653/v1/2026.acl-long.121",
-"cites": 4,
+"cites": 5,
 "zh_title": "PUPPET：心理健康神经符号标准化病人",
 "summary": "提出首个面向心理健康的神经符号虚拟标准化病人PUPPET，可对临床错误作出忠实反应并提供可解释反馈。",
 "key_points": [
@@ -9789,7 +9789,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.findings-naacl.259",
-"cites": 6,
+"cites": 7,
 "zh_title": "SFMSS：服务流程感知的医疗场景模拟与对话数据生成",
 "summary": "提出SFMSS方法，感知服务流程进行医疗场景模拟，以生成对话数据。",
 "key_points": [
@@ -9890,7 +9890,7 @@
 "year": 2025,
 "date": "2025-01-25",
 "link": "https://doi.org/10.48550/arXiv.2501.15260",
-"cites": 4,
+"cites": 5,
 "zh_title": "打破污名！在抑郁症诊断对话中无侵扰探查症状",
 "summary": "提出无侵扰症状探查方法，用于抑郁症诊断对话，以应对污名化阻碍患者开放交流的问题。",
 "key_points": [
@@ -11306,7 +11306,7 @@
 "year": 2025,
 "date": "2025-11-26",
 "link": "https://doi.org/10.48550/arXiv.2511.21042",
-"cites": 9,
+"cites": 10,
 "zh_title": "LungNoduleAgent：肺结节精准诊断多智能体系统",
 "summary": "AAAI 2025 提出协作式多智能体系统 LungNoduleAgent，面向CT肺结节生成更可靠的诊断报告。",
 "key_points": [
@@ -19052,7 +19052,7 @@
 "year": 2025,
 "date": "2025-06-28",
 "link": "https://doi.org/10.48550/arXiv.2506.23075",
-"cites": 95,
+"cites": 96,
 "zh_title": "CSBrain：跨尺度时空脑基础模型用于EEG解码",
 "summary": "提出跨尺度时空脑基础模型CSBrain，用于EEG解码，强调神经活动的跨尺度特性。",
 "key_points": [
@@ -19156,7 +19156,7 @@
 "year": 2025,
 "date": "2025-05-23",
 "link": "https://doi.org/10.48550/arXiv.2505.17818",
-"cites": 50,
+"cites": 51,
 "zh_title": "PatientSim：角色驱动的医患交互模拟器",
 "summary": "提出PatientSim患者模拟器，基于医学知识生成多样化的患者人设，用于训练或评估医生LLM。",
 "key_points": [
@@ -19233,7 +19233,7 @@
 "year": 2025,
 "date": "2025-06-09",
 "link": "https://doi.org/10.48550/arXiv.2506.07584",
-"cites": 40,
+"cites": 41,
 "zh_title": "MIRA：面向真实世界健康数据的医学时间序列基础模型",
 "summary": "提出医学时间序列基础模型MIRA，在合规医学语料预训练，提升跨机构跨任务迁移能力。",
 "key_points": [
@@ -19284,7 +19284,7 @@
 "year": 2025,
 "date": "2025-06-05",
 "link": "https://doi.org/10.48550/arXiv.2506.04614",
-"cites": 27,
+"cites": 28,
 "skip": true
 },
 "b17d087a5e4c535ece5d4f299a559129d7fd00fd": {
@@ -19426,7 +19426,7 @@
 "year": 2025,
 "date": "2025-07-05",
 "link": "https://doi.org/10.48550/arXiv.2507.04103",
-"cites": 23,
+"cites": 24,
 "skip": true
 },
 "cb9fbddab8e8e8ff03623ff8b0985d72e4c15874": {
@@ -19465,7 +19465,7 @@
 "year": 2025,
 "date": "2025-05-29",
 "link": "https://doi.org/10.52202/085713-0076",
-"cites": 23,
+"cites": 22,
 "zh_title": "EndoBench：内镜分析多模态大模型综合评测",
 "summary": "NeurIPS 2025提出EndoBench，针对内镜分析的多模态大语言模型综合基准，覆盖多场景与多临床任务。",
 "key_points": [
@@ -24777,7 +24777,7 @@
 "year": 2025,
 "date": "2025-02-18",
 "link": "https://doi.org/10.48550/arXiv.2502.12453",
-"cites": 12,
+"cites": 13,
 "zh_title": "UniMatch：少样本药物发现通用匹配",
 "summary": "提出双匹配框架整合层次化分子表示，解决药物发现中标注稀缺的少样本学习问题。",
 "key_points": [
@@ -25043,7 +25043,7 @@
 "year": 2025,
 "date": "2025-04-13",
 "link": "https://doi.org/10.48550/arXiv.2504.09481",
-"cites": 6,
+"cites": 7,
 "zh_title": "重新思考药物靶点亲和力预测的泛化性：相似性感知评估",
 "summary": "指出常规随机划分测试集导致高相似样本主导，药物靶点亲和力预测结果可能无法泛化到真实场景。",
 "key_points": [
@@ -25899,7 +25899,7 @@
 "year": 2025,
 "date": "2025-06-06",
 "link": "https://doi.org/10.1109/CVPR52734.2025.02877",
-"cites": 17,
+"cites": 18,
 "zh_title": "DeformCL：3D医学图像血管提取的可变形中心线表征",
 "summary": "提出基于可变形中心线的连续表征DeformCL，用于3D医学图像中的血管提取。",
 "key_points": [
@@ -26598,7 +26598,7 @@
 "year": 2025,
 "date": "2025-02-13",
 "link": "https://doi.org/10.1109/ICCV51701.2025.02175",
-"cites": 64,
+"cites": 65,
 "zh_title": "PathFinder：病理诊断多模态多智能体系统",
 "summary": "提出面向组织病理全切片图像的多模态多智能体诊断系统PathFinder，模拟病理医生的迭代诊断流程。",
 "key_points": [
@@ -30671,7 +30671,7 @@
 "year": 2025,
 "date": "2025-08-05",
 "link": "https://doi.org/10.1145/3746027.3755418",
-"cites": 18,
+"cites": 19,
 "zh_title": "Tree-of-Reasoning：多智能体证据树辅助复杂诊断",
 "summary": "MM 2025 提出多智能体框架 Tree-of-Reasoning，以证据树提升复杂医学诊断的推理深度。",
 "key_points": [
@@ -35749,7 +35749,7 @@
 "year": 2025,
 "date": "2025-07-15",
 "link": "https://doi.org/10.48550/arXiv.2507.10881",
-"cites": 7,
+"cites": 8,
 "zh_title": "Trexplorer Super：CT管状结构拓扑正确的中心线树追踪",
 "summary": "提出Trexplorer Super递归模型，在CT中拓扑正确地追踪血管与气道中心线树。",
 "key_points": [
@@ -39156,7 +39156,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-05114-1_50",
-"cites": 2,
+"cites": 3,
 "zh_title": "面向手术视频的 smarter 自蒸馏",
 "summary": "提出优化教师模型的自蒸馏方法，用于手术视频应用。",
 "key_points": [
@@ -51706,7 +51706,7 @@
 "year": 2025,
 "date": "2025-04-14",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980719",
-"cites": 2,
+"cites": 3,
 "zh_title": "混合Mamba-LSTM展开网络加速心脏MRI重建",
 "summary": "提出深度展开式动态重建方法，用混合Mamba-LSTM模块捕捉长程时空关系以加速心脏MRI。",
 "key_points": [
@@ -84976,7 +84976,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://doi.org/10.48550/arXiv.2506.09110",
-"cites": 43,
+"cites": 44,
 "zh_title": "CodeBrain：解耦分词器与多尺度架构的脑电基础模型",
 "summary": "提出两阶段脑电基础模型CodeBrain，通过时频双分词器解耦时间与频率信号，并用多尺度架构捕捉全局依赖与局部神经事件。",
 "key_points": [
@@ -92812,7 +92812,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.1007/978-3-032-38059-3_37",
-"cites": 0,
+"cites": 1,
 "zh_title": "MedXEdit-GRPO：面向反事实医学图像生成的推理感知在线强化学习",
 "summary": "MICCAI 2026 论文，仅有标题：提出MedXEdit-GRPO，用推理感知在线强化学习进行反事实医学图像生成。",
 "key_points": [],
@@ -105210,7 +105210,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://www.semanticscholar.org/paper/1272a21206e57825bb28bfae7a46c2eee9748219",
-"cites": 2,
+"cites": 3,
 "zh_title": "BiOTPrompt：面向疾病演化的双向最优传输提示放射报告生成",
 "summary": "CVPR 2026 论文，标题显示以双向最优传输引导提示，实现考虑疾病演化的放射报告生成；无正文。",
 "key_points": [],
