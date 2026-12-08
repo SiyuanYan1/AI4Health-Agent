@@ -166,7 +166,13 @@
 "abstract": "[Cell systems] Large language models trained on protein sequences learn general coevolutionary relationships at scale, which contain useful structural and functional information. We show that attention maps, matrices of learned pairwise relationships between residues, include information about allostery. This enables prediction of allosteric relationships with no task-specific training, requiring a single input sequence and specified active-site residues, without structural information. Attention maps outperform established structure-based and sequence coevolution-based models across a benchmark of 109 allosteric proteins. In the beta-2 adrenergic receptor, a G-protein coupled receptor, attention maps correlate more strongly with experimental alanine-scanning measurements of allosteric effects on signaling than these comparators. Language model attention also guides efficient, low-throughput experimental discovery of putative allosteric residues in the protease DPP4 and residues coupled to the known allosteric pathway in ACE2. These results enable and demonstrate allosteric relationship prediction in a zero-shot, single-sequence, structure-free manner. We provide this method in the AlloGator web interface.",
 "day": "2026-11-26",
 "rank": 10.31,
-"zh_abstract": "[Cell systems] 在蛋白质序列上训练的大语言模型可大规模学习一般性的协同进化关系，这些关系包含有用的结构和功能信息。我们表明，注意力图（即残基之间习得的成对关系矩阵）包含有关变构（allostery）的信息。这使得无需任务特异性训练即可预测变构关系，仅需一条输入序列和指定的活性位点残基，无需结构信息。在包含109个变构蛋白的基准测试中，注意力图的表现优于已有的基于结构和基于序列协同进化的模型。在G蛋白偶联受体β2肾上腺素受体中，与这些对比方法相比，注意力图与变构效应对信号传导影响的实验丙氨酸扫描测量结果相关性更强。语言模型注意力还可指导在蛋白酶DPP4中高效、低通量地通过实验发现推定的变构残基，以及在ACE2中发现与已知变构通路相耦合的残基。这些结果实现并证明了以零样本、单序列、无需结构的方式预测变构关系。我们通过AlloGator网页界面提供该方法。"
+"zh_abstract": "[Cell systems] 在蛋白质序列上训练的大语言模型可大规模学习一般性的协同进化关系，这些关系包含有用的结构和功能信息。我们表明，注意力图（即残基之间习得的成对关系矩阵）包含有关变构（allostery）的信息。这使得无需任务特异性训练即可预测变构关系，仅需一条输入序列和指定的活性位点残基，无需结构信息。在包含109个变构蛋白的基准测试中，注意力图的表现优于已有的基于结构和基于序列协同进化的模型。在G蛋白偶联受体β2肾上腺素受体中，与这些对比方法相比，注意力图与变构效应对信号传导影响的实验丙氨酸扫描测量结果相关性更强。语言模型注意力还可指导在蛋白酶DPP4中高效、低通量地通过实验发现推定的变构残基，以及在ACE2中发现与已知变构通路相耦合的残基。这些结果实现并证明了以零样本、单序列、无需结构的方式预测变构关系。我们通过AlloGator网页界面提供该方法。",
+"also": [
+{
+"source": "bioRxiv",
+"link": "https://www.biorxiv.org/content/10.64898/2026.12.04.771313v1?rss=1"
+}
+]
 },
 {
 "title": "A gene informed benchmark for BioScoring of pathology foundation models",

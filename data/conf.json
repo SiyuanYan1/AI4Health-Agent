@@ -110,7 +110,7 @@
 "year": 2025,
 "date": "2025-01-02",
 "link": "https://doi.org/10.18653/v1/2025.acl-long.636",
-"cites": 77,
+"cites": 78,
 "zh_title": "异常感知反馈改进医学大型视觉语言模型",
 "summary": "研究提出UMed-LVLM，并构建MAU数据集与两阶段方法，以提升医学图像异常定位与解读。",
 "key_points": [
@@ -161,7 +161,7 @@
 "year": 2025,
 "date": "2025-05-15",
 "link": "https://doi.org/10.18653/v1/2025.acl-long.950",
-"cites": 43,
+"cites": 44,
 "zh_title": "临床小语言模型的模块化合成数据适配方法",
 "summary": "提出模块化框架，用合成数据、预指令微调、模型合并与临床任务对齐适配临床小语言模型。",
 "key_points": [
@@ -639,7 +639,7 @@
 "year": 2025,
 "date": "2025-05-31",
 "link": "https://doi.org/10.48550/arXiv.2506.00386",
-"cites": 19,
+"cites": 20,
 "zh_title": "Adaptive-VP：自适应学员对话的LLM虚拟病人框架",
 "summary": "提出LLM虚拟病人框架Adaptive-VP，能根据学员沟通能力调整互动，用于护士沟通培训。",
 "key_points": [
@@ -1827,7 +1827,7 @@
 "year": 2026,
 "date": "2026-01-20",
 "link": "https://doi.org/10.48550/arXiv.2602.00065",
-"cites": 9,
+"cites": 10,
 "zh_title": "面向心理健康的AI负责任评估",
 "summary": "主张重新思考心理健康AI评估，提出整合临床可靠性、社会背景与公平性的跨学科框架。",
 "key_points": [
@@ -2800,7 +2800,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.18653/v1/2026.acl-long.2123",
-"cites": 3,
+"cites": 4,
 "zh_title": "AI医院：临床工作流的LLM多智能体系统综述",
 "summary": "ACL 2026 综述 LLM 多智能体系统在诊断、分诊、问诊等临床工作流中的应用，并提出 AI 医院概念。",
 "key_points": [
@@ -4227,7 +4227,7 @@
 "year": 2026,
 "date": "2026-04-27",
 "link": "https://doi.org/10.48550/arXiv.2604.24001",
-"cites": 5,
+"cites": 6,
 "zh_title": "CT-FineBench：CT报告生成的细粒度诊断保真度基准",
 "summary": "提出CT报告生成诊断保真度基准，细粒度评估疾病相关属性的诊断准确性。",
 "key_points": [
@@ -6345,7 +6345,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.18653/v1/2026.acl-demo.67",
-"cites": 2,
+"cites": 3,
 "zh_title": "AnnoHID：低资源医学文本的LLM辅助标注框架",
 "summary": "提出面向低资源医学文本的LLM辅助标注框架AnnoHID，用于缓解医学文本标注困难。",
 "key_points": [
@@ -22973,7 +22973,7 @@
 "year": 2025,
 "date": "2025-02-14",
 "link": "https://doi.org/10.48550/arXiv.2502.09838",
-"cites": 165,
+"cites": 166,
 "zh_title": "HealthGPT：统一医学视觉理解与生成的LVLM",
 "summary": "提出医学大视觉语言模型HealthGPT，以异构低秩适配H-LoRA在统一自回归范式中整合医学视觉理解与生成。",
 "key_points": [
@@ -22998,7 +22998,7 @@
 "year": 2025,
 "date": "2025-03-05",
 "link": "https://doi.org/10.48550/arXiv.2503.03965",
-"cites": 132,
+"cites": 133,
 "zh_title": "全原子扩散Transformer：分子与材料的统一生成建模",
 "summary": "提出统一的潜在扩散框架ADiT，用同一模型联合生成周期性材料与非周期性分子体系，涵盖全原子建模。",
 "key_points": [
@@ -23024,7 +23024,7 @@
 "year": 2025,
 "date": "2025-02-04",
 "link": "https://doi.org/10.48550/arXiv.2502.02673",
-"cites": 103,
+"cites": 104,
 "zh_title": "MedRAX：胸部X光医学推理智能体",
 "summary": "MedRAX将先进胸片分析工具与多模态大语言模型整合为统一框架，动态调用工具完成胸片解读。",
 "key_points": [
@@ -23075,7 +23075,7 @@
 "year": 2025,
 "date": "2025-03-12",
 "link": "https://doi.org/10.48550/arXiv.2503.10694",
-"cites": 65,
+"cites": 66,
 "zh_title": "医学大模型基准应优先考虑构念效度",
 "summary": "ICML 2025论文指出医学LLM基准多基于执照考试题构建，主张优先考虑构念效度以衡量真实进展。",
 "key_points": [
@@ -23256,7 +23256,7 @@
 "year": 2025,
 "date": "2025-02-28",
 "link": "https://doi.org/10.48550/arXiv.2503.00089",
-"cites": 22,
+"cites": 23,
 "zh_title": "蛋白质结构Token化：基准评测与新方案",
 "summary": "系统评测现有蛋白质结构Token化方法的能力与局限，并提出新的结构Token化方案。",
 "key_points": [
@@ -23709,7 +23709,7 @@
 "year": 2025,
 "date": "2025-05-12",
 "link": "https://doi.org/10.48550/arXiv.2505.07286",
-"cites": 9,
+"cites": 10,
 "zh_title": "模态特定最优调度推进基于结构的药物设计",
 "summary": "ICML 2025 提出 VLB 最优调度方法，改进基于结构的药物设计中连续3D与离散2D的联合几何建模。",
 "key_points": [
@@ -28825,7 +28825,7 @@
 "year": 2025,
 "date": "2025-01-21",
 "link": "https://doi.org/10.1145/3774904.3792076",
-"cites": 9,
+"cites": 10,
 "zh_title": "Med-R2：基于循证检索与推理的可信LLM医生",
 "summary": "提出Med-R2，通过检索与推理循证医学证据，提升LLM在临床场景的可信度。",
 "key_points": [
@@ -47960,7 +47960,7 @@
 "year": 2025,
 "date": "2025-01-22",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980985",
-"cites": 17,
+"cites": 18,
 "zh_title": "AMM-Diff：自适应多模态扩散缺失模态补全",
 "summary": "提出自适应多模态扩散网络，可接受任意数量输入模态并生成缺失的MRI模态，用于脑肿瘤分割。",
 "key_points": [
@@ -48205,7 +48205,7 @@
 "year": 2025,
 "date": "2025-01-27",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980770",
-"cites": 8,
+"cites": 9,
 "zh_title": "Brain-Adapter：适配器微调多模态大模型分析神经系统疾病",
 "summary": "提出 Brain-Adapter，用轻量瓶颈层适配预训练多模态大模型，结合 CLIP 策略处理 3D 脑影像与多模态临床信息。",
 "key_points": [
@@ -49215,7 +49215,7 @@
 "year": 2025,
 "date": "2025-04-14",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980939",
-"cites": 4,
+"cites": 5,
 "zh_title": "频率分离扩散模型的MR到CT转换",
 "summary": "ISBI 2025 提出频率分离扩散模型，在傅里叶域分离频率成分以保留骨骼结构细节。",
 "key_points": [
