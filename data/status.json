@@ -1,6 +1,171 @@
 {
  "runs": [
   {
+   "time": "2026-12-08T23:53:48.106523+00:00",
+   "sources": {
+    "arXiv": {
+     "fetched": 86,
+     "error": null
+    },
+    "medRxiv": {
+     "fetched": 30,
+     "error": null
+    },
+    "bioRxiv": {
+     "fetched": 12,
+     "error": null
+    },
+    "PubMed": {
+     "fetched": 60,
+     "error": null
+    },
+    "Nature Medicine": {
+     "fetched": 8,
+     "error": null
+    },
+    "npj Digital Medicine": {
+     "fetched": 8,
+     "error": null
+    },
+    "Lancet Digital Health": {
+     "fetched": 14,
+     "error": null
+    },
+    "NEJM AI": {
+     "fetched": 8,
+     "error": null
+    },
+    "Hugging Face": {
+     "fetched": 10,
+     "error": null
+    },
+    "GitHub": {
+     "fetched": 15,
+     "error": null
+    },
+    "STAT News": {
+     "fetched": 1,
+     "error": null
+    },
+    "Google News · FDA AI": {
+     "fetched": 15,
+     "error": null
+    },
+    "Google News · NMPA AI": {
+     "fetched": 10,
+     "error": null
+    },
+    "PubMed · 重点期刊": {
+     "fetched": 10,
+     "error": null
+    },
+    "Nature Biomedical Engineering": {
+     "fetched": 2,
+     "error": null
+    },
+    "Nature Machine Intelligence": {
+     "fetched": 8,
+     "error": null
+    },
+    "Nature": {
+     "fetched": 6,
+     "error": null
+    },
+    "Nature Communications": {
+     "fetched": 0,
+     "error": null
+    },
+    "Nature Biotechnology": {
+     "fetched": 1,
+     "error": null
+    },
+    "Nature Cancer": {
+     "fetched": 0,
+     "error": null
+    },
+    "Nature Mental Health": {
+     "fetched": 1,
+     "error": null
+    },
+    "Nature Aging": {
+     "fetched": 0,
+     "error": null
+    },
+    "npj Precision Oncology": {
+     "fetched": 1,
+     "error": null
+    },
+    "eClinicalMedicine": {
+     "fetched": 6,
+     "error": null
+    },
+    "Cell Reports Medicine": {
+     "fetched": 0,
+     "error": null
+    },
+    "Medical Image Analysis": {
+     "fetched": 40,
+     "error": null
+    },
+    "Hugging Face Daily Papers": {
+     "fetched": 5,
+     "error": null
+    },
+    "Google Research": {
+     "fetched": 6,
+     "error": null
+    },
+    "Google DeepMind": {
+     "fetched": 5,
+     "error": null
+    },
+    "Microsoft Research": {
+     "fetched": 1,
+     "error": null
+    },
+    "OpenAI": {
+     "fetched": 2,
+     "error": null
+    },
+    "NVIDIA Blog": {
+     "fetched": 2,
+     "error": null
+    },
+    "Google News · AI 公司动态": {
+     "fetched": 2,
+     "error": null
+    },
+    "FDA 新闻稿": {
+     "fetched": 0,
+     "error": null
+    },
+    "FDA AI 器械清单": {
+     "fetched": 1,
+     "error": null
+    },
+    "EMA": {
+     "fetched": 0,
+     "error": null
+    },
+    "MHRA": {
+     "fetched": 0,
+     "error": null
+    },
+    "WHO": {
+     "fetched": 0,
+     "error": null
+    },
+    "Google News · 中文医疗AI": {
+     "fetched": 17,
+     "error": null
+    },
+    "Hugging Face 数据集": {
+     "fetched": 1,
+     "error": null
+    }
+   }
+  },
+  {
    "time": "2026-12-08T08:29:03.870468+00:00",
    "sources": {
     "arXiv": {
@@ -2144,171 +2309,6 @@
      "error": null
     }
    }
-  },
-  {
-   "time": "2026-12-01T12:02:17.140193+00:00",
-   "sources": {
-    "arXiv": {
-     "fetched": 86,
-     "error": null
-    },
-    "medRxiv": {
-     "fetched": 30,
-     "error": null
-    },
-    "bioRxiv": {
-     "fetched": 7,
-     "error": null
-    },
-    "PubMed": {
-     "fetched": 60,
-     "error": null
-    },
-    "Nature Medicine": {
-     "fetched": 8,
-     "error": null
-    },
-    "npj Digital Medicine": {
-     "fetched": 8,
-     "error": null
-    },
-    "Lancet Digital Health": {
-     "fetched": 14,
-     "error": null
-    },
-    "NEJM AI": {
-     "fetched": 8,
-     "error": null
-    },
-    "Hugging Face": {
-     "fetched": 1,
-     "error": null
-    },
-    "GitHub": {
-     "fetched": 15,
-     "error": null
-    },
-    "STAT News": {
-     "fetched": 6,
-     "error": null
-    },
-    "Google News · FDA AI": {
-     "fetched": 15,
-     "error": null
-    },
-    "Google News · NMPA AI": {
-     "fetched": 10,
-     "error": null
-    },
-    "PubMed · 重点期刊": {
-     "fetched": 8,
-     "error": null
-    },
-    "Nature Biomedical Engineering": {
-     "fetched": 2,
-     "error": null
-    },
-    "Nature Machine Intelligence": {
-     "fetched": 8,
-     "error": null
-    },
-    "Nature": {
-     "fetched": 10,
-     "error": null
-    },
-    "Nature Communications": {
-     "fetched": 1,
-     "error": null
-    },
-    "Nature Biotechnology": {
-     "fetched": 1,
-     "error": null
-    },
-    "Nature Cancer": {
-     "fetched": 3,
-     "error": null
-    },
-    "Nature Mental Health": {
-     "fetched": 0,
-     "error": null
-    },
-    "Nature Aging": {
-     "fetched": 0,
-     "error": null
-    },
-    "npj Precision Oncology": {
-     "fetched": 1,
-     "error": null
-    },
-    "eClinicalMedicine": {
-     "fetched": 5,
-     "error": null
-    },
-    "Cell Reports Medicine": {
-     "fetched": 0,
-     "error": null
-    },
-    "Medical Image Analysis": {
-     "fetched": 40,
-     "error": null
-    },
-    "Hugging Face Daily Papers": {
-     "fetched": 5,
-     "error": null
-    },
-    "Google Research": {
-     "fetched": 6,
-     "error": null
-    },
-    "Google DeepMind": {
-     "fetched": 4,
-     "error": null
-    },
-    "Microsoft Research": {
-     "fetched": 1,
-     "error": null
-    },
-    "OpenAI": {
-     "fetched": 4,
-     "error": null
-    },
-    "NVIDIA Blog": {
-     "fetched": 1,
-     "error": null
-    },
-    "Google News · AI 公司动态": {
-     "fetched": 0,
-     "error": null
-    },
-    "FDA 新闻稿": {
-     "fetched": 0,
-     "error": null
-    },
-    "FDA AI 器械清单": {
-     "fetched": 1,
-     "error": null
-    },
-    "EMA": {
-     "fetched": 0,
-     "error": null
-    },
-    "MHRA": {
-     "fetched": 2,
-     "error": null
-    },
-    "WHO": {
-     "fetched": 0,
-     "error": null
-    },
-    "Google News · 中文医疗AI": {
-     "fetched": 11,
-     "error": null
-    },
-    "Hugging Face 数据集": {
-     "fetched": 1,
-     "error": null
-    }
-   }
   }
  ],
  "streak": {
@@ -2330,7 +2330,7 @@
   "Nature Biomedical Engineering": 0,
   "Nature Machine Intelligence": 0,
   "eClinicalMedicine": 0,
-  "Cell Reports Medicine": 42,
+  "Cell Reports Medicine": 43,
   "Medical Image Analysis": 0,
   "Hugging Face Daily Papers": 0,
   "Google Research": 0,
@@ -2339,11 +2339,11 @@
   "OpenAI": 0,
   "NVIDIA Blog": 0,
   "Google News · AI 公司动态": 0,
-  "FDA 新闻稿": 99,
+  "FDA 新闻稿": 100,
   "FDA AI 器械清单": 0,
-  "EMA": 99,
-  "MHRA": 8,
-  "WHO": 99,
+  "EMA": 100,
+  "MHRA": 9,
+  "WHO": 100,
   "Google News · 中文医疗AI": 0,
   "Google News · 中文医疗AI融资": 0,
   "Google News · 行业媒体": 0,
@@ -2352,11 +2352,11 @@
   "ClinicalTrials.gov": 0,
   "Hugging Face 数据集": 0,
   "Nature": 0,
-  "Nature Communications": 4,
+  "Nature Communications": 5,
   "Nature Biotechnology": 0,
-  "Nature Cancer": 2,
+  "Nature Cancer": 3,
   "npj Precision Oncology": 0,
   "Nature Mental Health": 0,
-  "Nature Aging": 52
+  "Nature Aging": 53
  }
 }
