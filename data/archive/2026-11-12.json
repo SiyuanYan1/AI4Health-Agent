@@ -1868,7 +1868,13 @@
 "abstract": "[Breathe (Sheffield, England)] Automated detection of pulmonary nodules on computed tomography has evolved from rule-based image processing algorithms to sophisticated artificial intelligence (AI) systems capable of nodule localisation, volumetric measurement and malignancy risk stratification. Four landmark papers published between 1994 and 1999 established the computational foundations of this field, introducing grey-level thresholding, morphological feature extraction, neural networks and three-dimensional analysis as core detection principles. We provide an overview of these foundational studies and trace the subsequent evolution of AI-based nodule detection, from early computer-aided detection systems to modern deep learning frameworks evaluated in the context of lung cancer screening programmes.",
 "day": "2026-11-12",
 "rank": 7.14,
-"zh_abstract": "[Breathe (Sheffield, England)] 计算机断层扫描上肺结节的自动检测已从基于规则的图像处理算法，发展为能够进行结节定位、体积测量和恶性风险分层的复杂人工智能（AI）系统。1994 年至 1999 年间发表的四篇里程碑式论文奠定了该领域的计算基础，将灰度阈值法、形态学特征提取、神经网络和三维分析引入为核心检测原理。我们概述了这些奠基性研究，并追溯了基于 AI 的结节检测随后的演变，从早期的计算机辅助检测系统到在肺癌筛查项目背景下评估的现代深度学习框架。"
+"zh_abstract": "[Breathe (Sheffield, England)] 计算机断层扫描上肺结节的自动检测已从基于规则的图像处理算法，发展为能够进行结节定位、体积测量和恶性风险分层的复杂人工智能（AI）系统。1994 年至 1999 年间发表的四篇里程碑式论文奠定了该领域的计算基础，将灰度阈值法、形态学特征提取、神经网络和三维分析引入为核心检测原理。我们概述了这些奠基性研究，并追溯了基于 AI 的结节检测随后的演变，从早期的计算机辅助检测系统到在肺癌筛查项目背景下评估的现代深度学习框架。",
+"also": [
+{
+"source": "PubMed · Quantitative imaging in medicine and surgery",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43146149/"
+}
+]
 },
 {
 "title": "CLADE: Category-Level Answering from Deficient Evidence in Retrieval-Augmented Language Models",
