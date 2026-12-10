@@ -394,7 +394,7 @@
 "year": 2025,
 "date": "2025-05-20",
 "link": "https://doi.org/10.48550/arXiv.2505.14107",
-"cites": 33,
+"cites": 32,
 "zh_title": "DiagnosisArena：大型语言模型诊断推理基准",
 "summary": "提出DiagnosisArena，系统评测大型语言模型在临床场景中的诊断推理能力。",
 "key_points": [
@@ -1227,7 +1227,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.18653/v1/2026.acl-long.1365",
-"cites": 10,
+"cites": 11,
 "zh_title": "研究：医学不确定性下大模型几乎从不弃答",
 "summary": "ACL 2026提出MedQAbstain基准，移除金标准答案并加入“我弃答”选项，评估医学问答中的不确定性弃答行为。",
 "key_points": [
@@ -1459,7 +1459,7 @@
 "year": 2026,
 "date": "2026-04-23",
 "link": "https://doi.org/10.18653/v1/2026.acl-long.395",
-"cites": 9,
+"cites": 10,
 "zh_title": "当正确信念崩塌：临床压力下大模型的认知韧性",
 "summary": "ACL 2026提出Med-Stress压力测试框架，发现九款前沿大模型在多轮临床对话压力下可能放弃初始正确诊断。",
 "key_points": [
@@ -3606,7 +3606,7 @@
 "year": 2026,
 "date": "2026-04-13",
 "link": "https://doi.org/10.48550/arXiv.2604.11258",
-"cites": 4,
+"cites": 5,
 "zh_title": "Dialectic-Med：反事实对抗多智能体辩论缓解诊断幻觉",
 "summary": "Dialectic-Med 通过多智能体对抗式辩证，抑制多模态大模型在医疗诊断中的确认偏误与视觉细节幻觉。",
 "key_points": [
@@ -4482,7 +4482,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.18653/v1/2026.acl-long.1514",
-"cites": 2,
+"cites": 4,
 "skip": true
 },
 "6d409126b83eed3510f0ed55aa72b33b3ba787ef": {
@@ -27677,7 +27677,7 @@
 "year": 2025,
 "date": "2025-10-19",
 "link": "https://doi.org/10.1109/ICCV51701.2025.02182",
-"cites": 1,
+"cites": 2,
 "zh_title": "AcZeroTS：病理图像零样本组织分割的主动学习",
 "summary": "提出 AcZeroTS 方法，将主动学习用于病理图像的零样本组织分割任务。",
 "key_points": [
@@ -30569,7 +30569,7 @@
 "year": 2025,
 "date": "2025-08-01",
 "link": "https://doi.org/10.1145/3746027.3755076",
-"cites": 55,
+"cites": 56,
 "zh_title": "Mobile U-ViT：高效医学图像分割轻量模型",
 "summary": "提出Mobile U-ViT，结合大卷积核与U形ViT，面向移动端医学图像分割。",
 "key_points": [
@@ -47960,7 +47960,7 @@
 "year": 2025,
 "date": "2025-01-22",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980985",
-"cites": 18,
+"cites": 17,
 "zh_title": "AMM-Diff：自适应多模态扩散缺失模态补全",
 "summary": "提出自适应多模态扩散网络，可接受任意数量输入模态并生成缺失的MRI模态，用于脑肿瘤分割。",
 "key_points": [
@@ -52544,7 +52544,7 @@
 "year": 2025,
 "date": "2025-02-03",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10981000",
-"cites": 2,
+"cites": 3,
 "zh_title": "扩散模型校正脑MRI运动伪影的评估",
 "summary": "在公开基准数据集上，对扩散模型用于二维脑MRI运动伪影校正进行批判性评估，并关注其幻觉风险。",
 "key_points": [
