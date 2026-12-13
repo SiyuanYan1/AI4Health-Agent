@@ -894,7 +894,7 @@
 "year": 2025,
 "date": "2025-05-21",
 "link": "https://doi.org/10.18653/v1/2025.acl-industry.99",
-"cites": 14,
+"cites": 15,
 "zh_title": "大模型生成临床笔记的可靠性评估",
 "summary": "评估大语言模型在临床笔记生成中的可靠性，关注其输出变异性对临床流程整合的挑战。",
 "key_points": [
@@ -8489,7 +8489,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.findings-emnlp.427",
-"cites": 4,
+"cites": 5,
 "zh_title": "ASD-iLLM：基于真实临床对话干预数据集的孤独症儿童干预大模型",
 "summary": "提出面向孤独症儿童的干预大语言模型ASD-iLLM，并构建基于真实临床对话干预的数据集。",
 "key_points": [
@@ -21404,7 +21404,7 @@
 "year": 2025,
 "date": "2025-09-24",
 "link": "https://doi.org/10.48550/arXiv.2509.19980",
-"cites": 4,
+"cites": 5,
 "zh_title": "RAD：可信检索增强的多模态临床诊断",
 "summary": "提出检索增强方法RAD，为多模态临床诊断引入任务相关知识，弥补仅依赖模型参数隐式编码知识的不足。",
 "key_points": [
@@ -35322,7 +35322,7 @@
 "year": 2025,
 "date": "2025-07-15",
 "link": "https://doi.org/10.48550/arXiv.2507.11415",
-"cites": 9,
+"cites": 10,
 "zh_title": "U-RWKV：方向自适应RWKV的轻量医学图像分割",
 "summary": "提出U-RWKV框架，利用RWKV架构实现高效长程建模，面向资源受限场景的轻量医学图像分割。",
 "key_points": [
@@ -44620,7 +44620,7 @@
 "year": 2025,
 "date": "2025-04-12",
 "link": "https://doi.org/10.48550/arXiv.2504.16096",
-"cites": 12,
+"cites": 13,
 "zh_title": "BrainPrompt：多层次脑提示增强的神经疾病识别",
 "summary": "提出结合图神经网络与大语言模型知识驱动提示的框架，融入脑区与受试者层面信息以识别神经系统疾病。",
 "key_points": [
@@ -84038,7 +84038,7 @@
 "year": 2026,
 "date": "2026-04-08",
 "link": "https://doi.org/10.48550/arXiv.2604.07329",
-"cites": 1,
+"cites": 2,
 "zh_title": "通过临床验证的退化建模将光子计数CT蒸馏至常规胸部CT",
 "summary": "提出SUMI方法，以光子计数CT为参照模拟真实退化并学习逆过程，增强常规胸部CT图像质量，退化模拟经放射科医师验证。",
 "key_points": [
@@ -84976,7 +84976,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://doi.org/10.48550/arXiv.2506.09110",
-"cites": 47,
+"cites": 48,
 "zh_title": "CodeBrain：解耦分词器与多尺度架构的脑电基础模型",
 "summary": "提出两阶段脑电基础模型CodeBrain，通过时频双分词器解耦时间与频率信号，并用多尺度架构捕捉全局依赖与局部神经事件。",
 "key_points": [
@@ -95812,7 +95812,7 @@
 "year": 2025,
 "date": "2025-05-27",
 "link": "https://doi.org/10.1007/978-3-032-38470-6_12",
-"cites": 0,
+"cites": 1,
 "zh_title": "足够好吗？大规模医学数据集标签质量的影响",
 "summary": "研究分割标签质量对模型性能的影响，首次隔离预训练数据集标签质量，发现严格标签质量对预训练效果并非关键，下游目标数据仍需高质量。",
 "key_points": [
@@ -104175,7 +104175,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://www.semanticscholar.org/paper/4cfa8fcbbb20941756af2fdabc70a529de45286b",
-"cites": 3,
+"cites": 4,
 "zh_title": "基于概念的多模态协同适配：连接放射与病理基础模型",
 "summary": "ICLR 2026 论文，提出以概念为基础的多模态协同适配，桥接放射学与病理学基础模型（仅有标题信息）。",
 "key_points": [],
