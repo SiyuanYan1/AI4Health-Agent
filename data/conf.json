@@ -6905,7 +6905,7 @@
 "year": 2025,
 "date": "2025-02-18",
 "link": "https://doi.org/10.18653/v1/2025.findings-emnlp.679",
-"cites": 35,
+"cites": 36,
 "zh_title": "智能体医学知识图谱增强医学问答",
 "summary": "提出AMG-RAG框架，自动构建并持续更新医学知识图谱以增强大模型医学问答。",
 "key_points": [
@@ -9541,7 +9541,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.findings-naacl.47",
-"cites": 18,
+"cites": 19,
 "zh_title": "OpenBioNER：轻量级开放域生物医学命名实体识别",
 "summary": "提出 OpenBioNER，通过实体类型描述实现轻量级开放域生物医学命名实体识别。",
 "key_points": [
@@ -20184,7 +20184,7 @@
 "year": 2025,
 "date": "2025-10-11",
 "link": "https://doi.org/10.48550/arXiv.2510.10278",
-"cites": 13,
+"cites": 14,
 "zh_title": "以模拟口试评估大语言模型的临床推理能力",
 "summary": "提出多轮基准VivaBench，通过模拟临床口试、逐轮追问评估大语言模型的序贯临床推理。",
 "key_points": [
@@ -32591,7 +32591,7 @@
 "year": 2025,
 "date": "2025-04-07",
 "link": "https://doi.org/10.48550/arXiv.2504.05186",
-"cites": 54,
+"cites": 55,
 "zh_title": "用更少数据训练先进病理基础模型",
 "summary": "该工作借鉴近期改进，用远少于常规的数据训练先进病理基础模型。",
 "key_points": [
@@ -48153,7 +48153,7 @@
 "year": 2025,
 "date": "2025-12-12",
 "link": "https://doi.org/10.1109/ISBI61048.2026.11515730",
-"cites": 10,
+"cites": 11,
 "zh_title": "FreqDINO：频率引导的超声图像分割",
 "summary": "提出频率引导的DINOv3适配框架，分离低频结构与多尺度高频边界并对齐，提升超声分割的边界感知与结构一致性。",
 "key_points": [
@@ -48287,7 +48287,7 @@
 "year": 2025,
 "date": "2025-11-15",
 "link": "https://doi.org/10.1109/ISBI61048.2026.11515341",
-"cites": 14,
+"cites": 15,
 "zh_title": "TM-UNet：令牌记忆增强的高效医学图像分割",
 "summary": "提出轻量分割框架TM-UNet，用多尺度令牌记忆模块以线性复杂度建模长程依赖，降低医学图像分割的计算开销。",
 "key_points": [
@@ -92248,7 +92248,7 @@
 "year": 2026,
 "date": "2026-06-28",
 "link": "https://doi.org/10.48550/arXiv.2606.29247",
-"cites": 2,
+"cites": 3,
 "zh_title": "SurgVLA-Bench：腹腔镜手术机器人视觉-语言-动作模型评测基准",
 "summary": "基于SurRoL构建首个腹腔镜手术VLA基准，含层级任务分类，评测OpenVLA、π0、π0.5和SmolVLA等模型。",
 "key_points": [
@@ -103541,7 +103541,7 @@
 "year": 2025,
 "date": "2025-10-12",
 "link": "https://doi.org/10.48550/arXiv.2510.11750",
-"cites": 6,
+"cites": 7,
 "zh_title": "PRISM：基于结构-序列多模态表示细粒度检索的蛋白质逆折叠",
 "summary": "提出检索增强生成框架PRISM，检索已知蛋白的细粒度结构-序列模体表示，并用混合自/交叉注意力解码器改进逆折叠。",
 "key_points": [

@@ -233,7 +233,13 @@
 "abstract": "[European urology focus] Artificial intelligence (AI) is transforming prostate cancer screening and early detection through the integration of clinical-risk calculators, magnetic resonance imaging (MRI), digital pathology, genomics, biomarkers, and liquid biopsies. AI-enhanced risk models may improve biopsy decisions, while AI-assisted MRI interpretation can increase the detection of clinically significant disease and reduce false positives, unnecessary biopsies, and overdiagnosis. Digital pathology algorithms may support more reproducible tumor identification, Gleason grading, and prognostic stratification. Genomic risk scores, kallikrein-based tests, and emerging circulating biomarkers further enable precision screening by identifying men at elevated risk and refining the selection for imaging or biopsy. However, most available systems address isolated components of the diagnostic pathway, and evidence from prospective, real-world screening populations remains limited. Clinical implementation therefore requires external validation, screening-specific calibration, implemented reference standards, and workflow integration. Ultimately, multimodal AI may enable a \"virtual biopsy\" that combines imaging, molecular, pathological, and clinical data to deliver personalized, noninvasive prostate cancer assessment.",
 "day": "2026-11-22",
 "rank": 8.14,
-"zh_abstract": "[European urology focus] 人工智能（AI）通过整合临床风险计算器、磁共振成像（MRI）、数字病理、基因组学、生物标志物和液体活检，正在改变前列腺癌的筛查和早期检出。AI增强的风险模型可能改善活检决策，而AI辅助的MRI判读可提高临床显著性疾病的检出率，并减少假阳性、不必要的活检和过度诊断。数字病理算法可能支持更具可重复性的肿瘤识别、Gleason分级和预后分层。基因组风险评分、基于激肽释放酶的检测以及新兴的循环生物标志物，通过识别高风险男性并优化影像学检查或活检的选择，进一步实现精准筛查。然而，现有大多数系统仅针对诊断路径中的孤立环节，来自前瞻性、真实世界筛查人群的证据仍然有限。因此，临床应用需要外部验证、针对筛查的校准、已实施的参考标准以及工作流程整合。最终，多模态AI有望实现“虚拟活检”，整合影像、分子、病理和临床数据，提供个体化、无创的前列腺癌评估。"
+"zh_abstract": "[European urology focus] 人工智能（AI）通过整合临床风险计算器、磁共振成像（MRI）、数字病理、基因组学、生物标志物和液体活检，正在改变前列腺癌的筛查和早期检出。AI增强的风险模型可能改善活检决策，而AI辅助的MRI判读可提高临床显著性疾病的检出率，并减少假阳性、不必要的活检和过度诊断。数字病理算法可能支持更具可重复性的肿瘤识别、Gleason分级和预后分层。基因组风险评分、基于激肽释放酶的检测以及新兴的循环生物标志物，通过识别高风险男性并优化影像学检查或活检的选择，进一步实现精准筛查。然而，现有大多数系统仅针对诊断路径中的孤立环节，来自前瞻性、真实世界筛查人群的证据仍然有限。因此，临床应用需要外部验证、针对筛查的校准、已实施的参考标准以及工作流程整合。最终，多模态AI有望实现“虚拟活检”，整合影像、分子、病理和临床数据，提供个体化、无创的前列腺癌评估。",
+"also": [
+{
+"source": "PubMed · Orvosi hetilap",
+"link": "https://pubmed.ncbi.nlm.nih.gov/43184537/"
+}
+]
 },
 {
 "title": "A Clinically Weighted Transformer-Based Deep Learning Model for Automated FLIP Panometry v2.0 Interpretation.",
