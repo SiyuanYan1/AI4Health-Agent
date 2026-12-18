@@ -1299,6 +1299,10 @@
    {
     "source": "PubMed · Annals of African medicine",
     "link": "https://pubmed.ncbi.nlm.nih.gov/43187512/"
+   },
+   {
+    "source": "PubMed · Journal of chest surgery",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43207548/"
    }
   ]
  },
@@ -13262,7 +13266,13 @@
   "abstract": "[Current topics in medicinal chemistry] Forty to fifty percent of patients have at least one copy of the APOE4 gene mutation, which is the major genetic risk factor for late-onset alzheimer's disease. Risk is increased three to seven times by carrying one copy (heterozygous) and up to twelve to fifteen times by carrying two copies (homozygous). This cognitive decline is linked to impairments in perception, vocabulary, social interaction, and visuospatial performance, as well as alterations in executive function, which affect the capacity to carry out daily tasks. The purpose of this study is to provide comprehensive information on the diagnosis and treatment of Alzheimer's disease. Various search engines like Pub Med, Scopus, Google Scholar, Web of Science, and Elsevier databasesare searched. Progressive loss of memory is the most common symptom of the disease. Advanced medical imaging technologies offer important insights into human anatomy and function. Compounds with mechanisms of action and clinical trials are also incorporated. This also compiles literature on nanocarriers for improved bioavailability. Altogether, 194 studies are included. Amyloid-β plaques are pathologically seeded within the nervous system by APOE, with APOE4 promoting earlier and more prevalent amyloid deposition. Furthermore, by identifying alterations in the brain, Convolutional Neural Networks, a type of deep learning and machine learning technology, have shown an elevated level of precision in diagnosing AD. The Present manuscript has promising therapeutic outcomes, integrating extensive evidence on phytocompounds, nanoparticle-based approaches, and clinical trials. It also highlights key diagnostic parameters and emphasizes the potential of these therapeutic strategies to improve treatment efficacy while minimizing systemic adverse effects.",
   "day": "2026-11-26",
   "rank": 6.99,
-  "zh_abstract": "[Current topics in medicinal chemistry] 40%至50%的患者至少携带一个APOE4基因突变拷贝，该突变是晚发型阿尔茨海默病的主要遗传危险因素。携带一个拷贝（杂合子）可使风险增加三至七倍，携带两个拷贝（纯合子）可使风险增加高达十二至十五倍。这种认知衰退与感知、词汇、社交互动和视空间能力的损害以及执行功能的改变有关，进而影响完成日常任务的能力。本研究旨在提供有关阿尔茨海默病诊断和治疗的全面信息。检索了PubMed、Scopus、Google Scholar、Web of Science和Elsevier等数据库。进行性记忆丧失是该病最常见的症状。先进的医学影像技术为了解人体解剖和功能提供了重要信息。文中还纳入了具有作用机制的化合物及临床试验，并汇总了关于提高生物利用度的纳米载体的文献。总计纳入194项研究。APOE在神经系统内可促使淀粉样蛋白-β斑块在病理上形成，其中APOE4促进更早、更广泛的淀粉样蛋白沉积。此外，卷积神经网络（一种深度学习和机器学习技术）通过识别脑部改变，在诊断AD方面已显示出较高的精确度。本文展现出有前景的治疗结果，整合了关于植物化合物、基于纳米颗粒的方法及临床试验的大量证据。文章还强调了关键的诊断参数，并强调这些治疗策略在提高治疗效果的同时减少全身不良反应的潜力。"
+  "zh_abstract": "[Current topics in medicinal chemistry] 40%至50%的患者至少携带一个APOE4基因突变拷贝，该突变是晚发型阿尔茨海默病的主要遗传危险因素。携带一个拷贝（杂合子）可使风险增加三至七倍，携带两个拷贝（纯合子）可使风险增加高达十二至十五倍。这种认知衰退与感知、词汇、社交互动和视空间能力的损害以及执行功能的改变有关，进而影响完成日常任务的能力。本研究旨在提供有关阿尔茨海默病诊断和治疗的全面信息。检索了PubMed、Scopus、Google Scholar、Web of Science和Elsevier等数据库。进行性记忆丧失是该病最常见的症状。先进的医学影像技术为了解人体解剖和功能提供了重要信息。文中还纳入了具有作用机制的化合物及临床试验，并汇总了关于提高生物利用度的纳米载体的文献。总计纳入194项研究。APOE在神经系统内可促使淀粉样蛋白-β斑块在病理上形成，其中APOE4促进更早、更广泛的淀粉样蛋白沉积。此外，卷积神经网络（一种深度学习和机器学习技术）通过识别脑部改变，在诊断AD方面已显示出较高的精确度。本文展现出有前景的治疗结果，整合了关于植物化合物、基于纳米颗粒的方法及临床试验的大量证据。文章还强调了关键的诊断参数，并强调这些治疗策略在提高治疗效果的同时减少全身不良反应的潜力。",
+  "also": [
+   {
+    "source": "PubMed · Alzheimer's & Dementia",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43183515/"
+   }
+  ]
  },
  {
   "title": "An Alert Is Not a Referral: Toward Evidence-Grounded Multimodal Reasoning in Gastric Cancer Screening.",

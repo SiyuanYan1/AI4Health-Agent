@@ -342,7 +342,7 @@
 "year": 2025,
 "date": "2025-02-19",
 "link": "https://doi.org/10.48550/arXiv.2502.13775",
-"cites": 27,
+"cites": 28,
 "zh_title": "VITAL：医疗场景多元价值对齐基准数据集",
 "summary": "ACL 2025 提出 VITAL 数据集，用于评测大模型在医疗场景中对多元文化、人群与价值取向的对齐能力。",
 "key_points": [
@@ -639,7 +639,7 @@
 "year": 2025,
 "date": "2025-05-31",
 "link": "https://doi.org/10.48550/arXiv.2506.00386",
-"cites": 20,
+"cites": 21,
 "zh_title": "Adaptive-VP：自适应学员对话的LLM虚拟病人框架",
 "summary": "提出LLM虚拟病人框架Adaptive-VP，能根据学员沟通能力调整互动，用于护士沟通培训。",
 "key_points": [
@@ -817,7 +817,7 @@
 "year": 2025,
 "date": "2025-03-23",
 "link": "https://doi.org/10.48550/arXiv.2503.17900",
-"cites": 26,
+"cites": 29,
 "zh_title": "MedPlan：两阶段RAG个性化医疗方案生成",
 "summary": "提出两阶段检索增强生成系统MedPlan，按临床推理顺序并融入患者历史背景生成个性化治疗方案。",
 "key_points": [
@@ -2582,7 +2582,7 @@
 "year": 2025,
 "date": "2025-11-12",
 "link": "https://doi.org/10.48550/arXiv.2511.14783",
-"cites": 5,
+"cites": 6,
 "zh_title": "人类还是LLM作为标准化病人？医学教育对比研究",
 "summary": "ACL 2025 提出多智能体虚拟标准化病人框架 EasyMED，并与人类标准化病人对比，指出LLM虚拟病人行为稳定性不足。",
 "key_points": [
@@ -8059,7 +8059,7 @@
 "year": 2025,
 "date": "2025-11-11",
 "link": "https://doi.org/10.18653/v1/2025.findings-emnlp.367",
-"cites": 7,
+"cites": 8,
 "zh_title": "MADD：多智能体药物发现协作系统",
 "summary": "面向早期药物发现中的苗头化合物识别，提出多智能体系统以降低虚拟筛选工具使用门槛。",
 "key_points": [
@@ -8289,7 +8289,7 @@
 "year": 2025,
 "date": "2025-09-12",
 "link": "https://doi.org/10.48550/arXiv.2509.10685",
-"cites": 7,
+"cites": 8,
 "zh_title": "面向医疗的多元对齐：角色驱动框架",
 "summary": "针对医疗领域价值观多元性，提出轻量、可泛化的角色驱动对齐框架。",
 "key_points": [
@@ -10570,7 +10570,7 @@
 "year": 2025,
 "date": "2025-04-11",
 "link": "https://doi.org/10.1609/aaai.v39i11.33301",
-"cites": 14,
+"cites": 15,
 "zh_title": "HI-DR：健康状态感知注意力与EHR图+的用药推荐",
 "summary": "HI-DR针对用药推荐，提出健康状态感知注意力与EHR图+，指出既有方法在利用健康状态相关药物及图建模上的局限。",
 "key_points": [
@@ -19027,7 +19027,7 @@
 "year": 2025,
 "date": "2025-10-24",
 "link": "https://doi.org/10.48550/arXiv.2510.21585",
-"cites": 196,
+"cites": 197,
 "zh_title": "REVE：可适配任意设置的EEG基础模型",
 "summary": "NeurIPS 2025提出REVE，在2.5万名受试者上大规模预训练，旨在适应不同EEG采集设置。",
 "key_points": [
@@ -20871,7 +20871,7 @@
 "year": 2025,
 "date": "2025-05-28",
 "link": "https://doi.org/10.48550/arXiv.2505.22494",
-"cites": 7,
+"cites": 8,
 "zh_title": "ProSpero：超越野生型邻域的主动学习蛋白质设计",
 "summary": "提出ProSpero主动学习框架，用冻结的预训练生成模型配合代理模型更新，设计高适应度且新颖的蛋白质序列。",
 "key_points": [
@@ -25617,7 +25617,7 @@
 "year": 2025,
 "date": "2025-03-25",
 "link": "https://doi.org/10.1109/CVPR52734.2025.01940",
-"cites": 36,
+"cites": 37,
 "zh_title": "Iris：基于上下文学习的通用医学图像分割框架",
 "summary": "CVPR 2025 提出 Iris 框架，通过参考示例的上下文学习适配新分割任务，无需微调。",
 "key_points": [
@@ -26151,7 +26151,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://doi.org/10.1109/CVPR52734.2025.02758",
-"cites": 13,
+"cites": 14,
 "zh_title": "医学VQA的表示对齐、难负样本挖掘与知识融合",
 "summary": "面向医学视觉问答，提出表示对齐、难负样本挖掘与选择性知识融合的统一方法。",
 "key_points": [
@@ -26623,7 +26623,7 @@
 "year": 2025,
 "date": "2025-01-08",
 "link": "https://doi.org/10.1109/ICCV51701.2025.02202",
-"cites": 64,
+"cites": 65,
 "zh_title": "RadGPT：构建三维图像-文本肿瘤数据集",
 "summary": "构建首个公开高质量腹部CT图像-文本数据集AbdomenAtlas 3.0，含专家审核报告与肿瘤掩码。",
 "key_points": [
@@ -27800,7 +27800,7 @@
 "year": 2025,
 "date": "2025-03-13",
 "link": "https://doi.org/10.1145/3711896.3737393",
-"cites": 76,
+"cites": 77,
 "zh_title": "MentalChat16K：心理健康对话基准数据集",
 "summary": "发布英文心理健康对话基准数据集MentalChat16K，用于大模型心理健康辅助的开发与评估。",
 "key_points": [
@@ -29055,7 +29055,7 @@
 "year": 2026,
 "date": "2026-03-24",
 "link": "https://doi.org/10.1145/3774904.3792631",
-"cites": 5,
+"cites": 6,
 "skip": true
 },
 "e43870345c7ec0dbbc4a63508f35125e55f09697": {
@@ -30135,7 +30135,7 @@
 "year": 2025,
 "date": "2025-07-13",
 "link": "https://doi.org/10.1145/3726302.3729898",
-"cites": 16,
+"cites": 17,
 "zh_title": "Ark框架：医学多轮对话中主动提问与知识检索",
 "summary": "SIGIR 2025提出Ark框架，让大模型自推理决定每轮“提问”或“告知”，并用检索知识增强该决策。",
 "key_points": [
@@ -55147,7 +55147,7 @@
 "year": 2026,
 "date": "2026-04-08",
 "link": "https://doi.org/10.1109/ISBI61048.2026.11515528",
-"cites": 1,
+"cites": 2,
 "zh_title": "语义引导的3D CT生成用于卒中病灶分割",
 "summary": "提出语义引导潜扩散模型SCTG，用DINOv2提取图像与标注语义特征，生成含指定卒中病灶的3D NCCT影像。",
 "key_points": [
@@ -85060,7 +85060,7 @@
 "year": 2025,
 "date": "2025-11-29",
 "link": "https://doi.org/10.48550/arXiv.2512.00306",
-"cites": 24,
+"cites": 25,
 "zh_title": "VCWorld：用于虚拟细胞模拟的生物世界模型",
 "summary": "提出白盒细胞级模拟器VCWorld，将结构化生物知识与大语言模型迭代推理结合，以数据高效方式预测细胞对扰动的响应。",
 "key_points": [
@@ -102306,7 +102306,7 @@
 "year": 2025,
 "date": "2025-11-23",
 "link": "https://doi.org/10.48550/arXiv.2511.18287",
-"cites": 1,
+"cites": 2,
 "zh_title": "TRIDENT：药物与RNA条件的细胞形态三模态级联生成",
 "summary": "提出级联生成框架，以扰动和基因表达为条件合成细胞形态，并构建配对L1000与Cell Painting的MorphoGene数据集（98种化合物）。",
 "key_points": [
@@ -111105,7 +111105,7 @@
 "year": 2026,
 "date": "2026-08-25",
 "link": "https://doi.org/10.48550/arXiv.2608.24790",
-"cites": 1
+"cites": 2
 },
 "4863d3904a248df416f1f250fcee95bed5239195": {
 "pid": "4863d3904a248df416f1f250fcee95bed5239195",
