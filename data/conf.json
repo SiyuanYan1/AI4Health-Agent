@@ -19027,7 +19027,7 @@
 "year": 2025,
 "date": "2025-10-24",
 "link": "https://doi.org/10.48550/arXiv.2510.21585",
-"cites": 200,
+"cites": 201,
 "zh_title": "REVE：可适配任意设置的EEG基础模型",
 "summary": "NeurIPS 2025提出REVE，在2.5万名受试者上大规模预训练，旨在适应不同EEG采集设置。",
 "key_points": [
@@ -19156,7 +19156,7 @@
 "year": 2025,
 "date": "2025-05-23",
 "link": "https://doi.org/10.48550/arXiv.2505.17818",
-"cites": 55,
+"cites": 56,
 "zh_title": "PatientSim：角色驱动的医患交互模拟器",
 "summary": "提出PatientSim患者模拟器，基于医学知识生成多样化的患者人设，用于训练或评估医生LLM。",
 "key_points": [
@@ -19233,7 +19233,7 @@
 "year": 2025,
 "date": "2025-06-09",
 "link": "https://doi.org/10.48550/arXiv.2506.07584",
-"cites": 48,
+"cites": 50,
 "zh_title": "MIRA：面向真实世界健康数据的医学时间序列基础模型",
 "summary": "提出医学时间序列基础模型MIRA，在合规医学语料预训练，提升跨机构跨任务迁移能力。",
 "key_points": [
@@ -19518,7 +19518,7 @@
 "year": 2025,
 "date": "2025-05-30",
 "link": "https://doi.org/10.48550/arXiv.2505.24287",
-"cites": 21,
+"cites": 22,
 "zh_title": "EgoExOR：第一/第三人称手术室活动理解数据集",
 "summary": "NeurIPS 2025发布EgoExOR，首个融合第一人称与第三人称视角的手术室数据集与配套基准。",
 "key_points": [
@@ -19671,7 +19671,7 @@
 "year": 2025,
 "date": "2025-10-05",
 "link": "https://doi.org/10.48550/arXiv.2510.04312",
-"cites": 19,
+"cites": 20,
 "zh_title": "CARE-PD：帕金森病步态评估多中心匿名临床数据集",
 "summary": "发布迄今最大的帕金森病3D网格步态公开数据集，覆盖8家临床中心9个队列，支持临床评分等基准。",
 "key_points": [
@@ -20055,7 +20055,7 @@
 "year": 2025,
 "date": "2025-07-01",
 "link": "https://doi.org/10.48550/arXiv.2507.01152",
-"cites": 17,
+"cites": 18,
 "zh_title": "SonoGym：机器人超声复杂手术任务高性能仿真",
 "summary": "提出SonoGym仿真平台，支持机器人超声在解剖重建与手术引导等复杂任务中的学习研究。",
 "key_points": [
@@ -20105,7 +20105,7 @@
 "year": 2025,
 "date": "2025-05-09",
 "link": "https://doi.org/10.48550/arXiv.2505.07865",
-"cites": 16,
+"cites": 17,
 "zh_title": "CellVerse：大语言模型真的理解细胞生物学吗",
 "summary": "研究提出以语言为中心的单细胞多组学问答基准CellVerse，用于系统评估大语言模型在细胞生物学任务上的表现。",
 "key_points": [
@@ -20997,7 +20997,7 @@
 "year": 2025,
 "date": "2025-10-21",
 "link": "https://doi.org/10.48550/arXiv.2510.18988",
-"cites": 6,
+"cites": 7,
 "zh_title": "ACTMED：通过主动检验选择实现及时临床诊断",
 "summary": "提出ACTMED框架，利用机器学习在资源受限场景下自适应选择临床检验项目以支持及时、低成本诊断。",
 "key_points": [
@@ -22211,7 +22211,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.52202/085713-1168",
-"cites": 1,
+"cites": 2,
 "zh_title": "轨迹诊断加速三维分子生成模型",
 "summary": "通过系统分析生成轨迹，将分子生成过程分解，以缓解几何分子生成模型的效率瓶颈。",
 "key_points": [
@@ -24523,7 +24523,7 @@
 "year": 2025,
 "date": "2025-03-02",
 "link": "https://doi.org/10.48550/arXiv.2503.00710",
-"cites": 123,
+"cites": 126,
 "zh_title": "Proteina：规模化流式蛋白质结构生成模型",
 "summary": "ICLR 2025提出Proteina，基于流的大规模蛋白质骨架生成器，用层级折叠类标签条件化。",
 "key_points": [
@@ -24549,7 +24549,7 @@
 "year": 2025,
 "date": "2025-01-24",
 "link": "https://doi.org/10.48550/arXiv.2501.14548",
-"cites": 99,
+"cites": 101,
 "zh_title": "大规模细粒度视觉-语言预训练提升CT图像理解",
 "summary": "提出利用放射报告监督的大规模细粒度视觉-语言预训练方法，增强CT图像理解。",
 "key_points": [
@@ -24727,7 +24727,7 @@
 "year": 2025,
 "date": "2025-03-06",
 "link": "https://arxiv.org/abs/2503.05025",
-"cites": 10,
+"cites": 11,
 "zh_title": "ProtComposer：基于3D椭球组合式蛋白质结构生成",
 "summary": "提出ProtComposer，以3D椭球指定空间布局，条件生成具有子结构形状与语义的蛋白质结构。",
 "key_points": [
@@ -24851,7 +24851,7 @@
 "year": 2025,
 "date": "2025-02-07",
 "link": "https://doi.org/10.48550/arXiv.2502.05107",
-"cites": 9,
+"cites": 10,
 "zh_title": "3DMolFormer：基于结构的药物发现双通道框架",
 "summary": "提出3DMolFormer双通道Transformer框架，统一处理蛋白-配体对接与口袋感知3D药物设计。",
 "key_points": [
@@ -25018,7 +25018,7 @@
 "year": 2025,
 "date": "2025-02-10",
 "link": "https://doi.org/10.48550/arXiv.2502.17462",
-"cites": 5,
+"cites": 6,
 "zh_title": "高保真神经压缩器实现iEEG到EEG的知识迁移",
 "summary": "ICLR 2025提出高保真神经压缩器，支持从较干净的颅内脑电迁移到噪声更大的头皮脑电。",
 "key_points": [
@@ -28395,7 +28395,7 @@
 "year": 2025,
 "date": "2025-08-03",
 "link": "https://doi.org/10.1145/3711896.3736942",
-"cites": 2,
+"cites": 3,
 "zh_title": "ESCFD：概率流扩散模型加速高质量 scRNA-seq 数据合成",
 "summary": "提出 ESCFD 概率流扩散模型，用于合成高质量单细胞 RNA 测序样本，解决样本不足与质量低问题。",
 "key_points": [
@@ -84892,7 +84892,7 @@
 "year": 2025,
 "date": "2025-07-13",
 "link": "https://doi.org/10.48550/arXiv.2507.09466",
-"cites": 73,
+"cites": 75,
 "zh_title": "La-Proteina：基于部分潜变量流匹配的全原子蛋白质生成",
 "summary": "提出部分潜变量表示：显式建模骨架，以逐残基潜变量刻画序列与全原子细节，用流匹配联合生成序列与全原子结构，在多项生成基准上报告领先表现。",
 "key_points": [
@@ -84920,7 +84920,7 @@
 "year": 2025,
 "date": "2025-05-31",
 "link": "https://doi.org/10.48550/arXiv.2506.00555",
-"cites": 61,
+"cites": 62,
 "zh_title": "MMedAgent-RL：优化多模态医学推理的多智能体协作",
 "summary": "提出基于强化学习的多智能体框架，以Qwen2.5-VL训练分诊医生与主治医生智能体，实现动态而非固定流程的多专科协作。",
 "key_points": [
@@ -84976,7 +84976,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://doi.org/10.48550/arXiv.2506.09110",
-"cites": 48,
+"cites": 49,
 "zh_title": "CodeBrain：解耦分词器与多尺度架构的脑电基础模型",
 "summary": "提出两阶段脑电基础模型CodeBrain，通过时频双分词器解耦时间与频率信号，并用多尺度架构捕捉全局依赖与局部神经事件。",
 "key_points": [
@@ -85004,7 +85004,7 @@
 "year": 2026,
 "date": "2026-02-06",
 "link": "https://doi.org/10.48550/arXiv.2602.07103",
-"cites": 30,
+"cites": 31,
 "zh_title": "scDFM：用于稳健单细胞扰动预测的分布流匹配模型",
 "summary": "提出基于条件流匹配的生成框架scDFM，结合MMD目标建模扰动后细胞群体分布，并引入PAD-Transformer以提升对稀疏噪声的鲁棒性。",
 "key_points": [
@@ -85060,7 +85060,7 @@
 "year": 2025,
 "date": "2025-11-29",
 "link": "https://doi.org/10.48550/arXiv.2512.00306",
-"cites": 25,
+"cites": 26,
 "zh_title": "VCWorld：用于虚拟细胞模拟的生物世界模型",
 "summary": "提出白盒细胞级模拟器VCWorld，将结构化生物知识与大语言模型迭代推理结合，以数据高效方式预测细胞对扰动的响应。",
 "key_points": [
@@ -85171,7 +85171,7 @@
 "year": 2025,
 "date": "2025-09-29",
 "link": "https://doi.org/10.48550/arXiv.2509.24779",
-"cites": 13,
+"cites": 14,
 "zh_title": "MarS-FM：基于马尔可夫状态模型的分子动力学生成建模",
 "summary": "提出MSM Emulator类生成模型及MarS-FM，在离散马尔可夫状态间采样转移，称采样比分子动力学模拟快两个数量级以上。",
 "key_points": [
@@ -85226,7 +85226,7 @@
 "year": 2025,
 "date": "2025-05-23",
 "link": "https://doi.org/10.48550/arXiv.2505.17779",
-"cites": 18,
+"cites": 19,
 "zh_title": "U2-BENCH：超声理解的大视觉语言模型基准",
 "summary": "提出首个面向超声理解的LVLM综合基准，含7,241例、15个解剖区域、8类临床任务，并评测23个主流LVLM。",
 "key_points": [
@@ -85282,7 +85282,7 @@
 "year": 2026,
 "date": "2026-02-04",
 "link": "https://doi.org/10.48550/arXiv.2602.04162",
-"cites": 11,
+"cites": 12,
 "zh_title": "以层间一致随机性改进用于3D医学影像的2D扩散模型",
 "summary": "针对2D扩散先验重建3D体积时层间不连续问题，提出层间一致随机性方法，避免沿z轴正则带来的超参敏感和过度平滑。",
 "key_points": [
@@ -85603,7 +85603,7 @@
 "year": 2025,
 "date": "2025-11-06",
 "link": "https://doi.org/10.48550/arXiv.2511.04854",
-"cites": 7,
+"cites": 8,
 "zh_title": "SigmaDock：基于片段的SE(3)扩散分子对接",
 "summary": "提出将配体分解为刚性片段，并用SE(3)黎曼扩散模型在结合口袋内重组以生成对接构象，旨在解决化学不合理输出与泛化差的问题。",
 "key_points": [
@@ -86673,7 +86673,7 @@
 "year": 2026,
 "date": "2026-01-28",
 "link": "https://doi.org/10.1145/3770855.3818910",
-"cites": 4,
+"cites": 5,
 "zh_title": "ECGFlowCMR：以ECG生成心脏电影CMR进行预训练",
 "summary": "提出ECG到CMR的生成框架，结合相位感知掩码自编码器与解剖-运动解耦流，用生成CMR预训练以改善心脏病分类与表型预测。",
 "key_points": [
@@ -86729,7 +86729,7 @@
 "year": 2026,
 "date": "2026-05-28",
 "link": "https://doi.org/10.1145/3770855.3818871",
-"cites": 3,
+"cites": 4,
 "zh_title": "OOD-GraphLLM：面向分布外泛化的图大模型药物协同预测",
 "summary": "针对新化合物导致的分子拓扑分布外偏移，首次用图大语言模型研究分布外泛化的药物协同预测。",
 "key_points": [
@@ -103293,7 +103293,7 @@
 "year": 2025,
 "date": "2025-10-05",
 "link": "https://doi.org/10.48550/arXiv.2510.04284",
-"cites": 20,
+"cites": 21,
 "zh_title": "Doctor-R1：经验式智能体强化学习掌握临床问诊",
 "summary": "提出 Doctor-R1 医生智能体，通过多智能体交互环境和双层奖励，同时优化临床决策与策略性、共情式多轮问诊能力。",
 "key_points": [
@@ -103376,7 +103376,7 @@
 "year": 2025,
 "date": "2025-11-20",
 "link": "https://doi.org/10.48550/arXiv.2511.15943",
-"cites": 11,
+"cites": 12,
 "zh_title": "多粒度语言学习提升医学视觉理解",
 "summary": "提出MGLL对比学习框架，利用多标签与跨粒度文本描述改进医学图文对齐。",
 "key_points": [
@@ -104491,7 +104491,7 @@
 "year": 2025,
 "date": "2025-12-25",
 "link": "https://doi.org/10.48550/arXiv.2512.22278",
-"cites": 1,
+"cites": 2,
 "zh_title": "FETAL-GAUGE：胎儿超声视觉语言模型评测基准",
 "summary": "提出首个且最大的胎儿超声视觉问答基准，用于评估视觉语言模型在多种胎儿超声任务上的表现。",
 "key_points": [
@@ -110864,7 +110864,7 @@
 "year": 2025,
 "date": "2025-11-13",
 "link": "https://doi.org/10.48550/arXiv.2511.09895",
-"cites": 17,
+"cites": 18,
 "zh_title": "融合模拟器与经验知识的扩散模型用于综合心电图生成",
 "summary": "提出SE-Di扩散模型，结合心脏生理模拟器知识与临床经验知识，从临床上下文生成逼真心电图，以缓解标注数据稀缺与隐私问题。",
 "key_points": [
