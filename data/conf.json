@@ -10772,7 +10772,7 @@
 "year": 2025,
 "date": "2025-04-11",
 "link": "https://doi.org/10.1609/aaai.v39i7.32824",
-"cites": 17,
+"cites": 18,
 "zh_title": "S³-Mamba：面向小病灶分割的小尺寸敏感Mamba模型",
 "summary": "提出S³-Mamba，从通道、空间与训练策略三方面提升对小病灶的敏感性，以改善小病灶分割。",
 "key_points": [
@@ -10948,7 +10948,7 @@
 "year": 2025,
 "date": "2025-04-11",
 "link": "https://doi.org/10.1609/aaai.v39i5.32526",
-"cites": 11,
+"cites": 13,
 "zh_title": "面向真实场景的半监督医学图像分类",
 "summary": "指出既有半监督学习依赖闭集假设，提出面向开集与类别不平衡的医学图像分类新方法。",
 "key_points": [
@@ -11837,7 +11837,7 @@
 "year": 2025,
 "date": "2025-11-12",
 "link": "https://doi.org/10.48550/arXiv.2511.09540",
-"cites": 7,
+"cites": 8,
 "zh_title": "vMFCoOp：统一超球流形上的生物医学提示学习",
 "summary": "提出vMFCoOp，在统一超球流形上寻求平衡，用于生物医学视觉语言模型的提示优化。",
 "key_points": [
@@ -12103,7 +12103,7 @@
 "year": 2025,
 "date": "2025-08-02",
 "link": "https://doi.org/10.1609/aaai.v40i11.37831",
-"cites": 10,
+"cites": 11,
 "zh_title": "CoCoLIT：由MRI合成淀粉样PET的潜在图像翻译",
 "summary": "以ControlNet条件潜在图像翻译从结构MRI合成淀粉样PET，探索低成本AD筛查路径。",
 "key_points": [
@@ -13435,7 +13435,7 @@
 "year": 2025,
 "date": "2025-11-10",
 "link": "https://doi.org/10.48550/arXiv.2511.06857",
-"cites": 4,
+"cites": 5,
 "zh_title": "歧义感知截断流匹配的医学图像分割",
 "summary": "提出歧义感知截断流匹配ATFM，兼顾模糊医学图像分割的准确性与多样性。",
 "key_points": [
@@ -13563,7 +13563,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i47.41435",
-"cites": 3,
+"cites": 4,
 "zh_title": "以AI排序缓解告警疲劳：已部署公共卫生数据监测系统",
 "summary": "针对公共卫生数据监测中的告警疲劳问题，介绍一套已部署的AI排序监测系统。",
 "key_points": [
@@ -13968,7 +13968,7 @@
 "year": 2025,
 "date": "2025-09-01",
 "link": "https://doi.org/10.48550/arXiv.2509.01813",
-"cites": 4,
+"cites": 5,
 "zh_title": "ShortageSim：信息不对称下的药品短缺仿真",
 "summary": "提出首个基于大模型智能体的仿真框架，评估信息不对称下监管干预对药品供应链竞争动态的影响。",
 "key_points": [
@@ -14033,7 +14033,7 @@
 "year": 2025,
 "date": "2025-11-10",
 "link": "https://doi.org/10.48550/arXiv.2511.06665",
-"cites": 3,
+"cites": 4,
 "zh_title": "Sim4Seg：区域感知视觉语言相似掩码的多疾病分割诊断",
 "summary": "提出医学诊断分割任务与Sim4Seg方法，通过区域感知视觉语言相似掩码联合实现分割与可解释诊断。",
 "key_points": [
@@ -16302,7 +16302,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i17.38446",
-"cites": 1,
+"cites": 2,
 "zh_title": "基于语法约束建模的受限分子生成",
 "summary": "提出约束规划模型，用语法约束表达有机分子的SMILES设计空间以生成候选分子。",
 "key_points": [
@@ -25411,7 +25411,7 @@
 "year": 2025,
 "date": "2025-02-27",
 "link": "https://doi.org/10.1109/CVPR52734.2025.00968",
-"cites": 99,
+"cites": 100,
 "zh_title": "多视角纵向数据增强对比学习生成胸片报告",
 "summary": "CVPR 2025提出方法，利用多视角纵向数据与增强对比学习生成胸部X光报告。",
 "key_points": [
@@ -25437,7 +25437,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://doi.org/10.1109/CVPR52734.2025.01942",
-"cites": 79,
+"cites": 80,
 "zh_title": "nnWNet：重新思考生物医学图像分割中的Transformer",
 "summary": "提出nnWNet重新思考Transformer在生物医学图像分割中的使用，并呼吁统一评估基准。",
 "key_points": [
@@ -25463,7 +25463,7 @@
 "year": 2025,
 "date": "2025-01-13",
 "link": "https://doi.org/10.1109/CVPR52734.2025.01837",
-"cites": 65,
+"cites": 66,
 "zh_title": "BIOMEDICA：开放生物医学图像-文本档案与模型",
 "summary": "BIOMEDICA 从科学文献中抽取并标注图像-文本数据，构建开放数据集并衍生视觉-语言模型。",
 "key_points": [
@@ -25567,7 +25567,7 @@
 "year": 2025,
 "date": "2025-03-02",
 "link": "https://doi.org/10.1109/CVPR52734.2025.00486",
-"cites": 32,
+"cites": 34,
 "zh_title": "患者级解剖与扫描级物理结合：大模型赋能个性化联邦低剂量CT去噪",
 "summary": "CVPR 2025 论文提出个性化联邦低剂量CT去噪方法，结合患者级解剖与扫描级物理信息，并由大语言模型赋能，以在多客户端数据不出本地的前提下应对噪声与伪影。",
 "key_points": [
@@ -25668,7 +25668,7 @@
 "year": 2025,
 "date": "2025-03-20",
 "link": "https://doi.org/10.1109/CVPR52734.2025.02410",
-"cites": 29,
+"cites": 30,
 "zh_title": "OpenMIBOOD：医学影像OOD检测基准",
 "summary": "提出医学影像分布外检测基准框架，包含三个基准，评估AI系统在异常输入下的可信度。",
 "key_points": [
@@ -25950,7 +25950,7 @@
 "year": 2025,
 "date": "2025-03-21",
 "link": "https://doi.org/10.1109/CVPR52734.2025.01459",
-"cites": 20,
+"cites": 21,
 "zh_title": "基于Mamba的跨模态交互感知网络用于PET-CT肺肿瘤分割",
 "summary": "提出跨模态交互感知网络，利用Mamba进行PET-CT肺肿瘤分割，并引入大规模数据集应对数据限制。",
 "key_points": [
@@ -25975,7 +25975,7 @@
 "year": 2025,
 "date": "2025-02-28",
 "link": "https://doi.org/10.1109/CVPR52734.2025.02870",
-"cites": 19,
+"cites": 20,
 "zh_title": "层次蒸馏多实例学习用于病理图像分类",
 "summary": "提出HD-MIL框架，通过剔除无关切片实现千兆像素病理图像快速准确分类。",
 "key_points": [
@@ -47960,7 +47960,7 @@
 "year": 2025,
 "date": "2025-01-22",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980985",
-"cites": 17,
+"cites": 18,
 "zh_title": "AMM-Diff：自适应多模态扩散缺失模态补全",
 "summary": "提出自适应多模态扩散网络，可接受任意数量输入模态并生成缺失的MRI模态，用于脑肿瘤分割。",
 "key_points": [
@@ -104851,7 +104851,7 @@
 "year": 2026,
 "date": "2026-04-22",
 "link": "https://doi.org/10.48550/arXiv.2604.20286",
-"cites": 7,
+"cites": 8,
 "zh_title": "MambaLiteUNet：用于皮肤病灶分割的跨门控自适应特征融合",
 "summary": "提出结合Mamba与U-Net的轻量分割框架，含三个模块，在ISIC2017、ISIC2018、HAM10000和PH2上平均IoU 87.12%、Dice 93.09%。",
 "key_points": [

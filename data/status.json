@@ -1,6 +1,171 @@
 {
  "runs": [
   {
+   "time": "2026-12-25T03:18:39.847200+00:00",
+   "sources": {
+    "arXiv": {
+     "fetched": 85,
+     "error": null
+    },
+    "medRxiv": {
+     "fetched": 30,
+     "error": null
+    },
+    "bioRxiv": {
+     "fetched": 8,
+     "error": null
+    },
+    "PubMed": {
+     "fetched": 60,
+     "error": null
+    },
+    "Nature Medicine": {
+     "fetched": 8,
+     "error": null
+    },
+    "npj Digital Medicine": {
+     "fetched": 0,
+     "error": "HTTP Error 503: Backend is unhealthy"
+    },
+    "Lancet Digital Health": {
+     "fetched": 16,
+     "error": null
+    },
+    "NEJM AI": {
+     "fetched": 9,
+     "error": null
+    },
+    "Hugging Face": {
+     "fetched": 11,
+     "error": null
+    },
+    "GitHub": {
+     "fetched": 15,
+     "error": null
+    },
+    "STAT News": {
+     "fetched": 2,
+     "error": null
+    },
+    "Google News · FDA AI": {
+     "fetched": 15,
+     "error": null
+    },
+    "Google News · NMPA AI": {
+     "fetched": 10,
+     "error": null
+    },
+    "PubMed · 重点期刊": {
+     "fetched": 2,
+     "error": null
+    },
+    "Nature Biomedical Engineering": {
+     "fetched": 0,
+     "error": "HTTP Error 503: Backend is unhealthy"
+    },
+    "Nature Machine Intelligence": {
+     "fetched": 8,
+     "error": null
+    },
+    "Nature": {
+     "fetched": 0,
+     "error": "HTTP Error 503: Backend is unhealthy"
+    },
+    "Nature Communications": {
+     "fetched": 0,
+     "error": null
+    },
+    "Nature Biotechnology": {
+     "fetched": 0,
+     "error": null
+    },
+    "Nature Cancer": {
+     "fetched": 1,
+     "error": null
+    },
+    "Nature Mental Health": {
+     "fetched": 1,
+     "error": null
+    },
+    "Nature Aging": {
+     "fetched": 0,
+     "error": "HTTP Error 503: Backend is unhealthy"
+    },
+    "npj Precision Oncology": {
+     "fetched": 0,
+     "error": "HTTP Error 503: Backend is unhealthy"
+    },
+    "eClinicalMedicine": {
+     "fetched": 1,
+     "error": null
+    },
+    "Cell Reports Medicine": {
+     "fetched": 0,
+     "error": null
+    },
+    "Medical Image Analysis": {
+     "fetched": 40,
+     "error": null
+    },
+    "Hugging Face Daily Papers": {
+     "fetched": 11,
+     "error": null
+    },
+    "Google Research": {
+     "fetched": 9,
+     "error": null
+    },
+    "Google DeepMind": {
+     "fetched": 5,
+     "error": null
+    },
+    "Microsoft Research": {
+     "fetched": 1,
+     "error": null
+    },
+    "OpenAI": {
+     "fetched": 1,
+     "error": null
+    },
+    "NVIDIA Blog": {
+     "fetched": 1,
+     "error": null
+    },
+    "Google News · AI 公司动态": {
+     "fetched": 1,
+     "error": null
+    },
+    "FDA 新闻稿": {
+     "fetched": 0,
+     "error": null
+    },
+    "FDA AI 器械清单": {
+     "fetched": 1,
+     "error": null
+    },
+    "EMA": {
+     "fetched": 0,
+     "error": null
+    },
+    "MHRA": {
+     "fetched": 0,
+     "error": null
+    },
+    "WHO": {
+     "fetched": 0,
+     "error": null
+    },
+    "Google News · 中文医疗AI": {
+     "fetched": 15,
+     "error": null
+    },
+    "Hugging Face 数据集": {
+     "fetched": 2,
+     "error": null
+    }
+   }
+  },
+  {
    "time": "2026-12-24T22:30:30.412856+00:00",
    "sources": {
     "arXiv": {
@@ -2144,171 +2309,6 @@
      "error": null
     }
    }
-  },
-  {
-   "time": "2026-12-18T02:37:18.459963+00:00",
-   "sources": {
-    "arXiv": {
-     "fetched": 86,
-     "error": null
-    },
-    "medRxiv": {
-     "fetched": 30,
-     "error": null
-    },
-    "bioRxiv": {
-     "fetched": 14,
-     "error": null
-    },
-    "PubMed": {
-     "fetched": 60,
-     "error": null
-    },
-    "Nature Medicine": {
-     "fetched": 8,
-     "error": null
-    },
-    "npj Digital Medicine": {
-     "fetched": 8,
-     "error": null
-    },
-    "Lancet Digital Health": {
-     "fetched": 13,
-     "error": null
-    },
-    "NEJM AI": {
-     "fetched": 12,
-     "error": null
-    },
-    "Hugging Face": {
-     "fetched": 11,
-     "error": null
-    },
-    "GitHub": {
-     "fetched": 15,
-     "error": null
-    },
-    "STAT News": {
-     "fetched": 6,
-     "error": null
-    },
-    "Google News · FDA AI": {
-     "fetched": 15,
-     "error": null
-    },
-    "Google News · NMPA AI": {
-     "fetched": 10,
-     "error": null
-    },
-    "PubMed · 重点期刊": {
-     "fetched": 5,
-     "error": null
-    },
-    "Nature Biomedical Engineering": {
-     "fetched": 2,
-     "error": null
-    },
-    "Nature Machine Intelligence": {
-     "fetched": 8,
-     "error": null
-    },
-    "Nature": {
-     "fetched": 5,
-     "error": null
-    },
-    "Nature Communications": {
-     "fetched": 0,
-     "error": null
-    },
-    "Nature Biotechnology": {
-     "fetched": 0,
-     "error": null
-    },
-    "Nature Cancer": {
-     "fetched": 1,
-     "error": null
-    },
-    "Nature Mental Health": {
-     "fetched": 1,
-     "error": null
-    },
-    "Nature Aging": {
-     "fetched": 0,
-     "error": null
-    },
-    "npj Precision Oncology": {
-     "fetched": 0,
-     "error": null
-    },
-    "eClinicalMedicine": {
-     "fetched": 0,
-     "error": null
-    },
-    "Cell Reports Medicine": {
-     "fetched": 0,
-     "error": null
-    },
-    "Medical Image Analysis": {
-     "fetched": 40,
-     "error": null
-    },
-    "Hugging Face Daily Papers": {
-     "fetched": 3,
-     "error": null
-    },
-    "Google Research": {
-     "fetched": 8,
-     "error": null
-    },
-    "Google DeepMind": {
-     "fetched": 5,
-     "error": null
-    },
-    "Microsoft Research": {
-     "fetched": 1,
-     "error": null
-    },
-    "OpenAI": {
-     "fetched": 1,
-     "error": null
-    },
-    "NVIDIA Blog": {
-     "fetched": 1,
-     "error": null
-    },
-    "Google News · AI 公司动态": {
-     "fetched": 2,
-     "error": null
-    },
-    "FDA 新闻稿": {
-     "fetched": 0,
-     "error": null
-    },
-    "FDA AI 器械清单": {
-     "fetched": 0,
-     "error": "HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently"
-    },
-    "EMA": {
-     "fetched": 0,
-     "error": null
-    },
-    "MHRA": {
-     "fetched": 0,
-     "error": null
-    },
-    "WHO": {
-     "fetched": 0,
-     "error": null
-    },
-    "Google News · 中文医疗AI": {
-     "fetched": 17,
-     "error": null
-    },
-    "Hugging Face 数据集": {
-     "fetched": 0,
-     "error": null
-    }
-   }
   }
  ],
  "streak": {
@@ -2316,8 +2316,8 @@
   "medRxiv": 0,
   "bioRxiv": 0,
   "PubMed": 0,
-  "Nature Medicine": 1,
-  "npj Digital Medicine": 0,
+  "Nature Medicine": 0,
+  "npj Digital Medicine": 1,
   "Lancet Digital Health": 0,
   "NEJM AI": 0,
   "Hugging Face": 0,
@@ -2327,10 +2327,10 @@
   "Google News · FDA AI": 0,
   "Google News · NMPA AI": 0,
   "PubMed · 重点期刊": 0,
-  "Nature Biomedical Engineering": 0,
-  "Nature Machine Intelligence": 1,
+  "Nature Biomedical Engineering": 1,
+  "Nature Machine Intelligence": 0,
   "eClinicalMedicine": 0,
-  "Cell Reports Medicine": 75,
+  "Cell Reports Medicine": 76,
   "Medical Image Analysis": 0,
   "Hugging Face Daily Papers": 0,
   "Google Research": 0,
@@ -2339,11 +2339,11 @@
   "OpenAI": 0,
   "NVIDIA Blog": 0,
   "Google News · AI 公司动态": 0,
-  "FDA 新闻稿": 132,
+  "FDA 新闻稿": 133,
   "FDA AI 器械清单": 0,
-  "EMA": 132,
-  "MHRA": 15,
-  "WHO": 132,
+  "EMA": 133,
+  "MHRA": 16,
+  "WHO": 133,
   "Google News · 中文医疗AI": 0,
   "Google News · 中文医疗AI融资": 0,
   "Google News · 行业媒体": 0,
@@ -2351,12 +2351,12 @@
   "Hacker News": 0,
   "ClinicalTrials.gov": 0,
   "Hugging Face 数据集": 0,
-  "Nature": 0,
-  "Nature Communications": 2,
-  "Nature Biotechnology": 31,
+  "Nature": 1,
+  "Nature Communications": 3,
+  "Nature Biotechnology": 32,
   "Nature Cancer": 0,
-  "npj Precision Oncology": 1,
-  "Nature Mental Health": 1,
-  "Nature Aging": 85
+  "npj Precision Oncology": 2,
+  "Nature Mental Health": 0,
+  "Nature Aging": 86
  }
 }
