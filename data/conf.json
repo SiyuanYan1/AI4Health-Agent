@@ -7170,7 +7170,7 @@
 "year": 2025,
 "date": "2025-06-04",
 "link": "https://doi.org/10.48550/arXiv.2506.03659",
-"cites": 18,
+"cites": 19,
 "zh_title": "可信医疗问答评估综述",
 "summary": "EMNLP 2025 综述聚焦医疗问答系统的可信性评估，关注大模型融入临床后回答可靠性对决策与患者安全的影响。",
 "key_points": [
@@ -7677,7 +7677,7 @@
 "year": 2025,
 "date": "2025-06-26",
 "link": "https://doi.org/10.48550/arXiv.2506.21532",
-"cites": 17,
+"cites": 18,
 "zh_title": "“怎么了，医生？”：分析用户在大规模对话AI中寻求健康信息",
 "summary": "该研究构建HealthChat-11K数据集，分析用户通过对话AI寻求健康信息的行为。",
 "key_points": [
@@ -8008,7 +8008,7 @@
 "year": 2026,
 "date": "2026-01-11",
 "link": "https://doi.org/10.18653/v1/2025.emnlp-demos.24",
-"cites": 10,
+"cites": 11,
 "zh_title": "MedTutor：面向病例教学的检索增强大模型系统",
 "summary": "提出检索增强的大模型系统 MedTutor，支持住院医师基于病例检索可靠的医学教育资料。",
 "key_points": [
@@ -9489,7 +9489,7 @@
 "year": 2025,
 "date": "2025-02-10",
 "link": "https://doi.org/10.48550/arXiv.2502.06666",
-"cites": 33,
+"cites": 32,
 "zh_title": "超越问答的医疗大模型自动评估",
 "summary": "聚焦封闭式与开放式问答评估的关系，探索问答形式之外的医疗大模型自动评估方式。",
 "key_points": [
@@ -9765,7 +9765,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.findings-naacl.154",
-"cites": 8,
+"cites": 7,
 "zh_title": "MedEureka：多粒度多数据类型医学检索基准",
 "summary": "提出医学领域面向多粒度、多数据类型嵌入检索的基准；来源仅提供标题。",
 "key_points": [
@@ -10190,7 +10190,7 @@
 "year": 2025,
 "date": "2025-11-27",
 "link": "https://doi.org/10.48550/arXiv.2511.22018",
-"cites": 59,
+"cites": 60,
 "zh_title": "MedEyes：面向医学渐进式诊断的动态视觉聚焦",
 "summary": "提出强化学习框架MedEyes，学习动态视觉聚焦与迭代推理，以支持医学渐进式诊断。",
 "key_points": [
@@ -10278,7 +10278,7 @@
 "year": 2025,
 "date": "2025-02-08",
 "link": "https://doi.org/10.48550/arXiv.2502.05556",
-"cites": 38,
+"cites": 39,
 "skip": true
 },
 "77466b3963b4d618fa6f4cb0b27d996304ce6ef3": {
@@ -10519,7 +10519,7 @@
 "year": 2025,
 "date": "2025-09-28",
 "link": "https://doi.org/10.48550/arXiv.2509.23725",
-"cites": 17,
+"cites": 18,
 "zh_title": "MedLA：逻辑驱动的多智能体医学推理框架",
 "summary": "AAAI 2025 提出基于大模型的逻辑驱动多智能体框架 MedLA，各智能体显式组织逻辑以处理复杂医学推理中的逻辑不一致。",
 "key_points": [
@@ -11178,7 +11178,7 @@
 "year": 2025,
 "date": "2025-07-30",
 "link": "https://doi.org/10.48550/arXiv.2507.22533",
-"cites": 9,
+"cites": 10,
 "zh_title": "CliCARE：以临床指南锚定大模型的癌症 EHR 决策支持",
 "summary": "将大语言模型锚定临床指南，处理纵向癌症电子健康记录以提供临床决策支持。",
 "key_points": [
@@ -11406,7 +11406,7 @@
 "year": 2025,
 "date": "2025-11-17",
 "link": "https://doi.org/10.48550/arXiv.2511.13124",
-"cites": 11,
+"cites": 12,
 "zh_title": "神经薛定谔桥实现单细胞扰动预测",
 "summary": "提出基于神经薛定谔桥的分布传输方法，应对单细胞测序数据非配对难题，预测扰动结果。",
 "key_points": [
@@ -11507,7 +11507,7 @@
 "year": 2025,
 "date": "2025-03-08",
 "link": "https://doi.org/10.48550/arXiv.2503.06204",
-"cites": 11,
+"cites": 12,
 "zh_title": "CUPCase：临床罕见病例与诊断数据集",
 "summary": "构建包含罕见病与非典型表现的临床患者病例数据集，弥补现有医学基准缺乏真实复杂性的不足。",
 "key_points": [
@@ -11633,7 +11633,7 @@
 "year": 2025,
 "date": "2025-04-11",
 "link": "https://doi.org/10.1609/aaai.v39i3.32323",
-"cites": 7,
+"cites": 8,
 "zh_title": "边界感知预训练实现域泛化医学标志点检测",
 "summary": "针对多中心数据受隐私与标注成本限制的难题，提出鲁棒边界感知预训练方法以提升医学标志点检测的跨域泛化能力。",
 "key_points": [
@@ -11977,7 +11977,7 @@
 "year": 2025,
 "date": "2025-11-11",
 "link": "https://doi.org/10.48550/arXiv.2511.07929",
-"cites": 10,
+"cites": 11,
 "zh_title": "面向异构医学影像的资源高效联邦CLIP分类",
 "summary": "针对数据异构与资源开销问题，提出资源高效的联邦CLIP用于异构医学影像分类。",
 "key_points": [
@@ -12203,7 +12203,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i14.38122",
-"cites": 7,
+"cites": 8,
 "zh_title": "CNM-UNet：面向医学图像分割的连续常微分方程",
 "summary": "针对现有ODE-U型网络在紧凑性、精度与效率间的取舍，提出连续ODE方案CNM-UNet以缓解计算成本与泛化问题。",
 "key_points": [
@@ -12375,7 +12375,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i30.39770",
-"cites": 5,
+"cites": 6,
 "skip": true
 },
 "b3b13107dd153f4de1ddfeec0a96998d70caf04b": {
@@ -12819,7 +12819,7 @@
 "year": 2025,
 "date": "2025-04-11",
 "link": "https://doi.org/10.1609/aaai.v39i12.33344",
-"cites": 3,
+"cites": 4,
 "skip": true
 },
 "c882eea42e01cd765a068fe60c07fa28ce9b0b29": {
@@ -13333,7 +13333,7 @@
 "year": 2025,
 "date": "2025-04-11",
 "link": "https://doi.org/10.1609/aaai.v39i10.33090",
-"cites": 3,
+"cites": 4,
 "zh_title": "SIGraph：显著性图像-图网络用于眼底疾病分类",
 "summary": "提出图像-图网络 SIGraph，挖掘细微病灶的空间分布模式，用于眼底图像中的视网膜疾病分类。",
 "key_points": [
@@ -13865,7 +13865,7 @@
 "year": 2026,
 "date": "2026-01-22",
 "link": "https://doi.org/10.48550/arXiv.2601.16073",
-"cites": 4,
+"cites": 5,
 "zh_title": "DSFedMed：双尺度联邦医学图像分割",
 "summary": "DSFedMed在集中式基础模型与轻量客户端模型间相互蒸馏，实现双尺度联邦医学图像分割。",
 "key_points": [
@@ -14197,7 +14197,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i24.39102",
-"cites": 5,
+"cites": 6,
 "skip": true
 },
 "0b9bcf4b1a5f68588f281b0670639f1d36fd97c5": {
@@ -14311,7 +14311,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i33.39981",
-"cites": 2,
+"cites": 3,
 "skip": true
 },
 "f39b6a47938105cb3f271eb9561c4d1a9e5f2002": {
@@ -14658,7 +14658,7 @@
 "year": 2025,
 "date": "2025-04-11",
 "link": "https://doi.org/10.1609/aaai.v39i1.32105",
-"cites": 2,
+"cites": 3,
 "skip": true
 },
 "abaa5a730ce15e5636a1a2b1366ed73112b58298": {
@@ -15027,7 +15027,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i19.38665",
-"cites": 2,
+"cites": 3,
 "skip": true
 },
 "7fff21e5e4379ba930d5442e2257fefe8c0283be": {
@@ -18434,7 +18434,7 @@
 "year": 2025,
 "date": "2025-09-01",
 "link": "https://doi.org/10.24963/ijcai.2025/648",
-"cites": 6,
+"cites": 7,
 "skip": true
 },
 "7044047a5e08826b90d7006432cad285edd12336": {
@@ -19182,7 +19182,7 @@
 "year": 2025,
 "date": "2025-05-16",
 "link": "https://doi.org/10.48550/arXiv.2505.11413",
-"cites": 44,
+"cites": 45,
 "zh_title": "CARES：医学大模型安全与对抗鲁棒性评估",
 "summary": "提出CARES基准，从临床特异性、分级危害程度与越狱式攻击等方面评估医学大模型的安全性与对抗鲁棒性。",
 "key_points": [
@@ -20490,7 +20490,7 @@
 "year": 2025,
 "date": "2025-12-02",
 "link": "https://doi.org/10.48550/arXiv.2512.03127",
-"cites": 12,
+"cites": 13,
 "zh_title": "ChefNMR：由 NMR 谱解析小分子结构的原子扩散模型",
 "summary": "提出端到端框架 ChefNMR，仅由 1D NMR 谱与化学式直接预测未知小分子结构。",
 "key_points": [
@@ -20720,7 +20720,7 @@
 "year": 2025,
 "date": "2025-07-08",
 "link": "https://doi.org/10.48550/arXiv.2507.06363",
-"cites": 11,
+"cites": 12,
 "zh_title": "HoME：面向3D医学图像分割的层级软混合专家",
 "summary": "提出层级软混合专家HoME，基于Mamba状态空间模型，用于高效长上下文3D医学图像分割。",
 "key_points": [
@@ -20795,7 +20795,7 @@
 "year": 2025,
 "date": "2025-06-17",
 "link": "https://doi.org/10.48550/arXiv.2506.14540",
-"cites": 6,
+"cites": 8,
 "zh_title": "面向临床优先级的评估：校准、标签漂移与错误代价",
 "summary": "提出面向临床优先级的评估框架，指出准确率与AUC-ROC难以反映校准、分布漂移与不对称错误代价，并用于模型选择。",
 "key_points": [
@@ -20997,7 +20997,7 @@
 "year": 2025,
 "date": "2025-10-21",
 "link": "https://doi.org/10.48550/arXiv.2510.18988",
-"cites": 7,
+"cites": 8,
 "zh_title": "ACTMED：通过主动检验选择实现及时临床诊断",
 "summary": "提出ACTMED框架，利用机器学习在资源受限场景下自适应选择临床检验项目以支持及时、低成本诊断。",
 "key_points": [
@@ -22998,7 +22998,7 @@
 "year": 2025,
 "date": "2025-03-05",
 "link": "https://doi.org/10.48550/arXiv.2503.03965",
-"cites": 142,
+"cites": 143,
 "zh_title": "全原子扩散Transformer：分子与材料的统一生成建模",
 "summary": "提出统一的潜在扩散框架ADiT，用同一模型联合生成周期性材料与非周期性分子体系，涵盖全原子建模。",
 "key_points": [
@@ -23178,7 +23178,7 @@
 "year": 2025,
 "date": "2025-03-09",
 "link": "https://doi.org/10.48550/arXiv.2503.07667",
-"cites": 32,
+"cites": 33,
 "zh_title": "CLIMB：大规模多模态临床基础模型的数据基础",
 "summary": "提出整合多来源临床数据的综合性多模态基准 CLIMB，推动大规模临床基础模型研究。",
 "key_points": [
@@ -25567,7 +25567,7 @@
 "year": 2025,
 "date": "2025-03-02",
 "link": "https://doi.org/10.1109/CVPR52734.2025.00486",
-"cites": 34,
+"cites": 35,
 "zh_title": "患者级解剖与扫描级物理结合：大模型赋能个性化联邦低剂量CT去噪",
 "summary": "CVPR 2025 论文提出个性化联邦低剂量CT去噪方法，结合患者级解剖与扫描级物理信息，并由大语言模型赋能，以在多客户端数据不出本地的前提下应对噪声与伪影。",
 "key_points": [
@@ -25925,7 +25925,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://doi.org/10.1109/CVPR52734.2025.02416",
-"cites": 18,
+"cites": 19,
 "zh_title": "SKCDF：语义知识互补解耦的半监督类不平衡医学图像分割框架",
 "summary": "CVPR 2025 提出 SKCDF 解耦框架，用语义知识互补缓解半监督伪标签在类不平衡多器官分割中的小器官漏分问题。",
 "key_points": [
@@ -26281,7 +26281,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://doi.org/10.1109/CVPR52734.2025.01460",
-"cites": 10,
+"cites": 11,
 "zh_title": "KMD：模态不完整下的脑肿瘤分割",
 "summary": "CVPR 2025提出Koopman多模态分解方法，应对MRI模态缺失情形下的泛化脑肿瘤分割。",
 "key_points": [
@@ -26623,7 +26623,7 @@
 "year": 2025,
 "date": "2025-01-08",
 "link": "https://doi.org/10.1109/ICCV51701.2025.02202",
-"cites": 67,
+"cites": 68,
 "zh_title": "RadGPT：构建三维图像-文本肿瘤数据集",
 "summary": "构建首个公开高质量腹部CT图像-文本数据集AbdomenAtlas 3.0，含专家审核报告与肿瘤掩码。",
 "key_points": [
@@ -27826,7 +27826,7 @@
 "year": 2025,
 "date": "2025-08-01",
 "link": "https://doi.org/10.1145/3711896.3736556",
-"cites": 38,
+"cites": 39,
 "zh_title": "统一大语言模型与知识图谱用于生物医学与医疗：综述",
 "summary": "综述统一大语言模型与知识图谱用于生物医学和医疗健康领域的研究。",
 "key_points": [
@@ -27930,7 +27930,7 @@
 "year": 2025,
 "date": "2025-07-12",
 "link": "https://doi.org/10.1145/3711896.3737163",
-"cites": 13,
+"cites": 14,
 "zh_title": "可解释药物相互作用预测的图方法",
 "summary": "KDD 2025提出基于图的方法，在分子与网络层面解释药物相互作用预测。",
 "key_points": [
@@ -28006,7 +28006,7 @@
 "year": 2025,
 "date": "2025-01-18",
 "link": "https://doi.org/10.1145/3690624.3709281",
-"cites": 14,
+"cites": 15,
 "skip": true
 },
 "3e35420253c6f923528af645b07b435e6c64188b": {
@@ -28722,7 +28722,7 @@
 "year": 2025,
 "date": "2025-02-06",
 "link": "https://doi.org/10.1145/3696410.3714782",
-"cites": 253,
+"cites": 252,
 "zh_title": "MedRAG：知识图谱增强的医疗RAG助手",
 "summary": "WWW 2025提出MedRAG，用知识图谱激发推理增强检索生成，用于医疗Copilot，减少误诊。",
 "key_points": [
@@ -30109,7 +30109,7 @@
 "year": 2025,
 "date": "2025-07-13",
 "link": "https://doi.org/10.1145/3726302.3729901",
-"cites": 5,
+"cites": 6,
 "zh_title": "BALI：知识图谱与语言模型对齐增强生物医学表示",
 "summary": "提出BALI联合预训练方法，通过生物医学知识图谱与语言模型对齐，改善模型对领域概念结构与事实信息的理解。",
 "key_points": [
@@ -32565,7 +32565,7 @@
 "year": 2025,
 "date": "2025-03-28",
 "link": "https://doi.org/10.48550/arXiv.2503.22678",
-"cites": 72,
+"cites": 73,
 "zh_title": "自我演化多智能体模拟实现真实临床交互",
 "summary": "开源构建含医生、患者与检查智能体的模拟临床环境MedAgentSim，用于评估和提升LLM在多轮动态诊断中的表现。",
 "key_points": [
@@ -32669,7 +32669,7 @@
 "year": 2025,
 "date": "2025-03-01",
 "link": "https://doi.org/10.48550/arXiv.2503.00266",
-"cites": 35,
+"cites": 36,
 "zh_title": "流匹配用于医学图像合成：兼顾速度与质量",
 "summary": "采用最优传输流匹配方法加速医学图像生成，以缓解扩散模型推理耗时长制约合成数据实用化的问题。",
 "key_points": [
@@ -33127,7 +33127,7 @@
 "year": 2025,
 "date": "2025-07-30",
 "link": "https://doi.org/10.48550/arXiv.2507.22626",
-"cites": 21,
+"cites": 22,
 "zh_title": "缺失模态下脑肿瘤分割的知识蒸馏方法",
 "summary": "提出MST-KDNet，结合多尺度Transformer知识蒸馏与风格匹配，应对脑肿瘤分割中的模态缺失。",
 "key_points": [
@@ -33177,7 +33177,7 @@
 "year": 2025,
 "date": "2025-05-23",
 "link": "https://doi.org/10.48550/arXiv.2505.18423",
-"cites": 19,
+"cites": 20,
 "zh_title": "CENet：面向医学图像分割的上下文增强网络",
 "summary": "提出上下文增强网络 CENet，缓解多域医学图像分割中边界表征不准、器官形态多变与下采样信息损失。",
 "key_points": [
@@ -33275,7 +33275,7 @@
 "year": 2025,
 "date": "2025-09-19",
 "link": "https://doi.org/10.1007/978-3-032-05185-1_60",
-"cites": 23,
+"cites": 24,
 "zh_title": "医学深度伪造检测：数据集与新方法",
 "summary": "针对合成医学图像带来的诊断欺骗等风险，构建医学取证综合数据集并提出检测方法。",
 "key_points": [
@@ -33504,7 +33504,7 @@
 "year": 2025,
 "date": "2025-05-22",
 "link": "https://doi.org/10.48550/arXiv.2505.16809",
-"cites": 14,
+"cites": 15,
 "zh_title": "面向缺失模态脑肿瘤分割的超图域增量学习",
 "summary": "提出超图Tversky感知的域增量学习方法，用于多模态MRI模态缺失情形下的脑肿瘤分割。",
 "key_points": [
@@ -33679,7 +33679,7 @@
 "year": 2025,
 "date": "2025-06-19",
 "link": "https://doi.org/10.48550/arXiv.2506.16784",
-"cites": 14,
+"cites": 15,
 "zh_title": "TextBraTS：文本引导的脑肿瘤体积分割数据集与融合模块",
 "summary": "构建结合影像与报告的脑肿瘤数据集TextBraTS，并探索用于文本引导分割的融合模块。",
 "key_points": [
@@ -33779,7 +33779,7 @@
 "year": 2025,
 "date": "2025-06-28",
 "link": "https://doi.org/10.1007/978-3-032-04978-0_44",
-"cites": 12,
+"cites": 13,
 "zh_title": "MOTOR：基于接地检索的多模态最优传输医学视觉问答",
 "summary": "针对检索增强生成可能引入无关上下文的问题，提出基于接地检索的多模态最优传输方法用于医学视觉问答。",
 "key_points": [
@@ -35348,7 +35348,7 @@
 "year": 2025,
 "date": "2025-07-16",
 "link": "https://doi.org/10.48550/arXiv.2507.12382",
-"cites": 8,
+"cites": 9,
 "zh_title": "文本驱动多平面视觉交互的半监督医学图像分割",
 "summary": "提出文本驱动多平面视觉交互框架，用文本信息增强3D医学图像半监督分割的语义理解。",
 "key_points": [
@@ -35599,7 +35599,7 @@
 "year": 2025,
 "date": "2025-06-22",
 "link": "https://doi.org/10.48550/arXiv.2506.17983",
-"cites": 8,
+"cites": 9,
 "zh_title": "LVPNet：预测驱动的端到端医学图像无损压缩",
 "summary": "针对潜变量后验坍塌与利用低效问题，提出基于预测的端到端无损医学图像压缩框架。",
 "key_points": [
@@ -36053,7 +36053,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-05127-1_48",
-"cites": 5,
+"cites": 6,
 "zh_title": "无源主动域适应用于高效医学视频息肉分割",
 "summary": "提出无源主动域适应方法，用于高效医学视频息肉分割，降低域偏移下的标注与计算需求。",
 "key_points": [
@@ -38604,7 +38604,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-04937-7_22",
-"cites": 4,
+"cites": 5,
 "zh_title": "混合局部窗口注意力U-Net多模态医学图像分割",
 "summary": "提出结合局部窗口注意力的U-Net模型，用于多模态医学图像分割。",
 "key_points": [
@@ -40259,7 +40259,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.1007/978-3-032-04947-6_52",
-"cites": 2,
+"cites": 3,
 "zh_title": "ReSeg-UNet：重建引导的医学图像分割优化框架",
 "summary": "提出ReSeg-UNet重建引导优化框架，用于增强医学图像分割。",
 "key_points": [
@@ -44953,7 +44953,7 @@
 "year": 2025,
 "date": "2025-07-07",
 "link": "https://doi.org/10.1007/978-3-032-05185-1_31",
-"cites": 12,
+"cites": 13,
 "zh_title": "无需标注的成人及胎儿超声心动图心脏时相检测",
 "summary": "通过自监督学习潜在心脏运动轨迹，无需标注即可检测舒张末期与收缩末期。",
 "key_points": [
@@ -45736,7 +45736,7 @@
 "year": 2025,
 "date": "2025-07-02",
 "link": "https://doi.org/10.48550/arXiv.2507.01509",
-"cites": 5,
+"cites": 6,
 "zh_title": "SAM-MaGuP：Mamba引导边界先验的息肉分割",
 "summary": "提出SAM-MaGuP，融合Mamba引导的边界先验与SAM，提升边界模糊息肉的结肠镜分割稳定性与泛化性。",
 "key_points": [
@@ -48584,7 +48584,7 @@
 "year": 2025,
 "date": "2025-01-06",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980762",
-"cites": 6,
+"cites": 7,
 "zh_title": "Rate-My-LoRA：心脏MRI分割的自适应联邦微调",
 "summary": "提出结合低秩适配的自适应联邦学习方法，在降低带宽需求的同时提升心脏分割模型性能。",
 "key_points": [
@@ -48885,7 +48885,7 @@
 "year": 2025,
 "date": "2025-11-01",
 "link": "https://doi.org/10.1109/ISBI61048.2026.11515928",
-"cites": 5,
+"cites": 6,
 "zh_title": "医学分割中年龄差异的标签偏倚与来源",
 "summary": "审计 MAMA-MIA 数据集，量化乳腺癌分割对年轻患者的年龄偏倚，揭示「偏倚标尺」效应并检验偏倚来源。",
 "key_points": [
@@ -58644,7 +58644,7 @@
 "year": 2025,
 "date": "2025-04-14",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980689",
-"cites": 0,
+"cites": 1,
 "zh_title": "深度学习检测皮质电图频谱图中的扩散性去极化",
 "summary": "探索多频段频谱图深度学习检测神经重症中的扩散性去极化，指出关键特征跨越多个频段而非仅delta频段。",
 "key_points": [
@@ -67514,7 +67514,7 @@
 "year": 2026,
 "date": "2026-04-08",
 "link": "https://doi.org/10.1109/ISBI61048.2026.11515680",
-"cites": 1,
+"cites": 2,
 "zh_title": "缺失模态脑肿瘤分割的基础模型蒸馏",
 "summary": "提出两阶段框架TSFMD，以BrainSegFounder蒸馏预训练学生模型，改善缺失模态下脑肿瘤分割。",
 "key_points": [
@@ -85254,7 +85254,7 @@
 "year": 2025,
 "date": "2025-09-29",
 "link": "https://doi.org/10.48550/arXiv.2509.24816",
-"cites": 16,
+"cites": 17,
 "zh_title": "KnowGuard：多轮临床推理中的知识驱动弃答",
 "summary": "提出“先调查再弃答”范式，通过知识图谱探索让LLM在信息不足时更好地弃答，减少过度自信的误诊。",
 "key_points": [
@@ -85818,7 +85818,7 @@
 "year": 2025,
 "date": "2025-06-06",
 "link": "https://arxiv.org/abs/2506.05975",
-"cites": 6,
+"cites": 7,
 "zh_title": "MRI运动校正的可靠评估：数据集与洞见",
 "summary": "研究三类运动校正评估方式，发布配对运动污染3D脑MRI数据集PMoC3D与特征空间指标MoMRISim，发现真实参考评估加MoMRISim最可靠。",
 "key_points": [
@@ -86478,7 +86478,7 @@
 "year": 2025,
 "date": "2025-11-03",
 "link": "https://doi.org/10.1145/3770855.3818911",
-"cites": 32,
+"cites": 33,
 "zh_title": "AnyPPG：基于超10万小时记录的ECG引导PPG基础模型",
 "summary": "提出AnyPPG，用ECG引导在六个大型数据源、逾10万小时PPG-ECG同步记录上预训练，探索PPG在心血管之外的整体健康画像潜力。",
 "key_points": [
@@ -90222,7 +90222,7 @@
 "year": 2026,
 "date": "2026-03-04",
 "link": "https://doi.org/10.48550/arXiv.2603.04240",
-"cites": 1,
+"cites": 2,
 "zh_title": "DeNuC：解耦组织病理细胞核检测与分类",
 "summary": "发现病理基础模型联合优化核检测与分类会导致表征退化，提出用轻量模型定位、再分类的解耦方法DeNuC。",
 "key_points": [
@@ -90410,7 +90410,7 @@
 "year": 2026,
 "date": "2026-06-30",
 "link": "https://doi.org/10.48550/arXiv.2606.31245",
-"cites": 1,
+"cites": 2,
 "zh_title": "HyperVLP：双曲空间中的分层手术视频-语言预训练",
 "summary": "提出双曲空间手术视频-语言预训练框架，显式建模动作、步骤、阶段之间的层级语义包含关系。",
 "key_points": [
@@ -94073,7 +94073,7 @@
 "year": 2026,
 "date": "2026-06-15",
 "link": "https://doi.org/10.48550/arXiv.2606.16756",
-"cites": 0,
+"cites": 1,
 "zh_title": "基于非对称QSM-FLAIR建模的多发性硬化顺磁边缘病灶3D分类",
 "summary": "提出3D多模态深度学习框架，用QSM与FLAIR对多发性硬化病灶做Rim+/Rim−分类，并应对类别不平衡与数据有限。",
 "key_points": [
@@ -98073,7 +98073,7 @@
 "year": 2026,
 "date": "2026-02-06",
 "link": "https://doi.org/10.48550/arXiv.2602.06268",
-"cites": 9,
+"cites": 10,
 "zh_title": "MPIB：医疗提示注入攻击与临床安全基准",
 "summary": "提出含9,697个实例的医疗提示注入基准MPIB，覆盖直接与RAG间接注入，并以临床伤害事件率（CHER）衡量高严重度风险。",
 "key_points": [
@@ -102461,7 +102461,7 @@
 "year": 2026,
 "date": "2026-04-24",
 "link": "https://doi.org/10.48550/arXiv.2604.22177",
-"cites": 7,
+"cites": 8,
 "zh_title": "UniME：缺失模态下脑肿瘤分割的先表征后融合方法",
 "summary": "提出两阶段异构方法UniME：先用掩码图像建模预训练ViT统一编码器，再加入模态特异CNN编码器，用于MRI模态缺失下的脑肿瘤分割。",
 "key_points": [
@@ -103181,7 +103181,7 @@
 "year": 2025,
 "date": "2025-03-21",
 "link": "https://arxiv.org/abs/2503.18968",
-"cites": 115,
+"cites": 116,
 "zh_title": "MedAgent-Pro：基于证据的多模态诊断推理智能体工作流",
 "summary": "提出分层诊断的智能体推理范式，将诊断拆解为逐步、基于证据的定量分析，以提升VLM诊断的可靠性。",
 "key_points": [
@@ -103209,7 +103209,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://arxiv.org/abs/2506.08584",
-"cites": 42,
+"cites": 43,
 "zh_title": "CounselBench：心理健康问答中大模型的专家评估与对抗基准",
 "summary": "与100名心理健康专业人员构建基准，含2,000条专家评估，评测GPT-4、LLaMA 3、Gemini及在线治疗师的回答。",
 "key_points": [
@@ -103733,7 +103733,7 @@
 "year": 2026,
 "date": "2026-02-18",
 "link": "https://doi.org/10.48550/arXiv.2602.16747",
-"cites": 8,
+"cites": 9,
 "zh_title": "LiveClin：无泄漏的实时临床基准",
 "summary": "基于同行评审病例报告构建、每半年更新的医学LLM动态基准，含1,407例病例、6,605个问题，由239名医师参与验证。",
 "key_points": [
@@ -103976,7 +103976,7 @@
 "year": 2026,
 "date": "2026-02-26",
 "link": "https://doi.org/10.48550/arXiv.2602.23285",
-"cites": 4,
+"cites": 5,
 "zh_title": "ODEBrain：用于动态脑网络建模的连续时间脑电图图模型",
 "summary": "提出基于神经ODE的EEG潜在动态预测框架，将时空频特征融入谱图节点，连续建模脑状态。",
 "key_points": [
@@ -105232,7 +105232,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.48550/arXiv.2603.13660",
-"cites": 6,
+"cites": 7,
 "zh_title": "MASS：基于掩码引导自监督的通用3D医学图像表征",
 "summary": "提出 MASS，以上下文分割为预训练任务，利用自动生成的类别无关掩码学习语义丰富的3D医学影像通用表征。",
 "key_points": [
@@ -107697,7 +107697,7 @@
 "year": 2026,
 "date": "2026-10-08",
 "link": "https://doi.org/10.1007/978-3-032-38079-1_39",
-"cites": 0,
+"cites": 2,
 "zh_title": "面向可信脑肿瘤分割的缺失模态感知校准",
 "summary": "提出MMA-LTS，一种事后体素级局部温度缩放方法，针对MRI模态缺失的组合校准误差，提高分割置信度可靠性。",
 "key_points": [
@@ -107773,7 +107773,7 @@
 "year": 2026,
 "date": "2026-06-22",
 "link": "https://doi.org/10.48550/arXiv.2606.23177",
-"cites": 0,
+"cites": 1,
 "zh_title": "基于高斯过程的可解释概率医学图像分割：显式建模标注偏差与变异",
 "summary": "提出基于随机变分高斯过程的logit空间概率分割框架，显式分解参考logit分布与标注者特定的偏差和方差扰动。",
 "key_points": [
@@ -109905,7 +109905,7 @@
 "year": 2026,
 "date": "2026-03-10",
 "link": "https://doi.org/10.48550/arXiv.2603.09448",
-"cites": 0,
+"cites": 1,
 "zh_title": "OncoAgent：指南感知的零样本靶区自动勾画智能体",
 "summary": "提出OncoAgent，无需训练即可把文本临床指南转为三维靶区轮廓，在食管癌病例上零样本CTV Dice为0.842。",
 "key_points": [
