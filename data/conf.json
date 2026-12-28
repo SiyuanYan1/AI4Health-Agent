@@ -7501,7 +7501,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.emnlp-industry.22",
-"cites": 16,
+"cites": 17,
 "zh_title": "LLM生成医学摘要中的遗漏检测",
 "summary": "EMNLP 2025收录工作，聚焦检测大语言模型生成医学摘要时的信息遗漏问题。",
 "key_points": [
@@ -22973,7 +22973,7 @@
 "year": 2025,
 "date": "2025-02-14",
 "link": "https://doi.org/10.48550/arXiv.2502.09838",
-"cites": 172,
+"cites": 173,
 "zh_title": "HealthGPT：统一医学视觉理解与生成的LVLM",
 "summary": "提出医学大视觉语言模型HealthGPT，以异构低秩适配H-LoRA在统一自回归范式中整合医学视觉理解与生成。",
 "key_points": [
@@ -35929,7 +35929,7 @@
 "year": 2025,
 "date": "2025-09-20",
 "link": "https://doi.org/10.1007/978-3-032-04981-0_42",
-"cites": 13,
+"cites": 14,
 "zh_title": "面向自动生成胸片报告的短语级事实核查",
 "summary": "提出短语级事实核查模型，检测自动生成胸片报告中发现及其位置的错误。",
 "key_points": [
@@ -102461,7 +102461,7 @@
 "year": 2026,
 "date": "2026-04-24",
 "link": "https://doi.org/10.48550/arXiv.2604.22177",
-"cites": 8,
+"cites": 9,
 "zh_title": "UniME：缺失模态下脑肿瘤分割的先表征后融合方法",
 "summary": "提出两阶段异构方法UniME：先用掩码图像建模预训练ViT统一编码器，再加入模态特异CNN编码器，用于MRI模态缺失下的脑肿瘤分割。",
 "key_points": [
@@ -103181,7 +103181,7 @@
 "year": 2025,
 "date": "2025-03-21",
 "link": "https://arxiv.org/abs/2503.18968",
-"cites": 116,
+"cites": 117,
 "zh_title": "MedAgent-Pro：基于证据的多模态诊断推理智能体工作流",
 "summary": "提出分层诊断的智能体推理范式，将诊断拆解为逐步、基于证据的定量分析，以提升VLM诊断的可靠性。",
 "key_points": [
@@ -111273,7 +111273,7 @@
 "year": 2026,
 "date": "2026-05-27",
 "link": "https://doi.org/10.48550/arXiv.2605.28422",
-"cites": 0
+"cites": 1
 },
 "5937bdecd6cc0ff80736e3533b20be2610237f5c": {
 "pid": "5937bdecd6cc0ff80736e3533b20be2610237f5c",
