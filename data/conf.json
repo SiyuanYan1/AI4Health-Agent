@@ -86,7 +86,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.findings-acl.751",
-"cites": 99,
+"cites": 100,
 "zh_title": "用可验证医学问题提升大模型复杂推理",
 "summary": "该研究提出以可验证的医学问题训练与评估大模型，提升其医学复杂推理能力。",
 "key_points": [
@@ -110,7 +110,7 @@
 "year": 2025,
 "date": "2025-01-02",
 "link": "https://doi.org/10.18653/v1/2025.acl-long.636",
-"cites": 90,
+"cites": 91,
 "zh_title": "异常感知反馈改进医学大型视觉语言模型",
 "summary": "研究提出UMed-LVLM，并构建MAU数据集与两阶段方法，以提升医学图像异常定位与解读。",
 "key_points": [
@@ -945,7 +945,7 @@
 "year": 2025,
 "date": "2025-09-18",
 "link": "https://doi.org/10.48550/arXiv.2509.14977",
-"cites": 14,
+"cites": 15,
 "zh_title": "EchoVLM：超声通用视觉语言专家混合模型",
 "summary": "提出首个开源百亿参数超声专用视觉语言模型EchoVLM，采用专家混合架构，提升多器官泛化能力。",
 "key_points": [
@@ -2899,7 +2899,7 @@
 "year": 2026,
 "date": "2026-04-10",
 "link": "https://doi.org/10.48550/arXiv.2604.08927",
-"cites": 5,
+"cites": 6,
 "zh_title": "Aegle：多智能体协作虚拟MDT辅助门诊接诊",
 "summary": "提出Aegle，基于图的多智能体框架，将多学科会诊级推理引入门诊初诊流程。",
 "key_points": [
@@ -4355,7 +4355,7 @@
 "year": 2026,
 "date": "2026-01-07",
 "link": "https://doi.org/10.48550/arXiv.2601.03604",
-"cites": 3,
+"cites": 4,
 "zh_title": "面向蛋白质功能理解的交错工具调用推理",
 "summary": "研究发现直接迁移文本思维链推理对蛋白质功能理解无效，强化学习仅放大表面关键词模式，主张需引入工具调用式推理。",
 "key_points": [
@@ -6855,7 +6855,7 @@
 "year": 2025,
 "date": "2025-06-13",
 "link": "https://doi.org/10.48550/arXiv.2506.11474",
-"cites": 50,
+"cites": 51,
 "zh_title": "Med-PRM：基于指南验证式逐步过程奖励的医学推理模型",
 "summary": "EMNLP 2025 论文提出 Med-PRM 过程奖励建模框架，利用检索增强生成对每一步推理按既有医学知识进行验证，以定位并纠正推理过程中的错误。",
 "key_points": [
@@ -9541,7 +9541,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://doi.org/10.18653/v1/2025.findings-naacl.47",
-"cites": 20,
+"cites": 21,
 "zh_title": "OpenBioNER：轻量级开放域生物医学命名实体识别",
 "summary": "提出 OpenBioNER，通过实体类型描述实现轻量级开放域生物医学命名实体识别。",
 "key_points": [
@@ -11533,7 +11533,7 @@
 "year": 2025,
 "date": "2025-01-06",
 "link": "https://doi.org/10.48550/arXiv.2501.03053",
-"cites": 11,
+"cites": 12,
 "zh_title": "Dr. Tongue：面向远程舌诊的体征多标签检测",
 "summary": "提出面向体征的多标签属性检测框架，含自适应舌部特征提取模块，用于远程舌诊的舌象属性识别。",
 "key_points": [
@@ -23204,7 +23204,7 @@
 "year": 2025,
 "date": "2025-06-11",
 "link": "https://doi.org/10.48550/arXiv.2506.21803",
-"cites": 33,
+"cites": 34,
 "zh_title": "ECG-语言多尺度预训练方法",
 "summary": "提出多尺度ECG-语言预训练方法，利用自监督学习减少标注依赖，提升下游任务迁移能力。",
 "key_points": [
@@ -23785,7 +23785,7 @@
 "year": 2025,
 "date": "2025-02-21",
 "link": "https://doi.org/10.48550/arXiv.2503.16456",
-"cites": 7,
+"cites": 8,
 "zh_title": "立场：LLM应成为心理健康护理的伦理共创者",
 "summary": "ICML 2025立场论文主张LLM在心理健康领域应从辅助工具转向伦理且自适应的共创者角色。",
 "key_points": [
@@ -25847,7 +25847,7 @@
 "year": 2025,
 "date": "2025-06-10",
 "link": "https://doi.org/10.1109/CVPR52734.2025.02420",
-"cites": 26,
+"cites": 27,
 "zh_title": "可学习排序状态空间模型用于不完整多模态脑肿瘤分割",
 "summary": "提出LS3M框架，基于Mamba高效建模长程依赖并引入可微置换矩阵重排，以最大化利用可用MRI模态。",
 "key_points": [
@@ -27800,7 +27800,7 @@
 "year": 2025,
 "date": "2025-03-13",
 "link": "https://doi.org/10.1145/3711896.3737393",
-"cites": 77,
+"cites": 78,
 "zh_title": "MentalChat16K：心理健康对话基准数据集",
 "summary": "发布英文心理健康对话基准数据集MentalChat16K，用于大模型心理健康辅助的开发与评估。",
 "key_points": [
@@ -30593,7 +30593,7 @@
 "year": 2025,
 "date": "2025-10-27",
 "link": "https://doi.org/10.1145/3746027.3754562",
-"cites": 44,
+"cites": 43,
 "zh_title": "病理感知原型演化：LLM语义消歧用于多中心糖网诊断",
 "summary": "提出病理感知原型演化方法，借助大模型语义消歧提升多中心糖尿病视网膜病变分级诊断。",
 "key_points": [
@@ -34721,7 +34721,7 @@
 "year": 2025,
 "date": "2025-06-30",
 "link": "https://doi.org/10.48550/arXiv.2506.23673",
-"cites": 14,
+"cites": 15,
 "zh_title": "HASD：病理全切片级别域偏移的分层适应",
 "summary": "提出HASD，分层适应病理全切片级别的域偏移问题。",
 "key_points": [
@@ -35979,7 +35979,7 @@
 "year": 2025,
 "date": "2025-08-11",
 "link": "https://doi.org/10.1007/978-3-032-04965-0_42",
-"cites": 9,
+"cites": 10,
 "zh_title": "RedDino：红细胞分析基础模型",
 "summary": "提出RedDino，基于DINOv2自监督框架并针对红细胞图像适配，在125万张图像数据集上训练。",
 "key_points": [
@@ -47960,7 +47960,7 @@
 "year": 2025,
 "date": "2025-01-22",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980985",
-"cites": 17,
+"cites": 18,
 "zh_title": "AMM-Diff：自适应多模态扩散缺失模态补全",
 "summary": "提出自适应多模态扩散网络，可接受任意数量输入模态并生成缺失的MRI模态，用于脑肿瘤分割。",
 "key_points": [
@@ -47989,7 +47989,7 @@
 "year": 2025,
 "date": "2025-04-14",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10981035",
-"cites": 15,
+"cites": 16,
 "zh_title": "阿尔茨海默病脑状态转换异常：EEG状态动力学",
 "summary": "用拉普拉斯特征图框架分析静息态EEG，发现AD患者脑状态转换一致性更高、灵活性降低。",
 "key_points": [
@@ -49405,7 +49405,7 @@
 "year": 2025,
 "date": "2025-11-18",
 "link": "https://doi.org/10.1109/ISBI61048.2026.11515518",
-"cites": 5,
+"cites": 6,
 "zh_title": "SAM-FED：SAM引导的联邦半监督医学图像分割",
 "summary": "提出SAM-Fed联邦半监督分割框架，用分割基础模型引导轻量客户端训练，结合双知识蒸馏与自适应一致性机制精炼像素级监督。",
 "key_points": [
@@ -58295,7 +58295,7 @@
 "year": 2026,
 "date": "2026-01-07",
 "link": "https://doi.org/10.1109/ISBI61048.2026.11515420",
-"cites": 0,
+"cites": 1,
 "zh_title": "MorphFed：跨机构血液形态学联邦学习",
 "summary": "ISBI 2026提出跨机构联邦学习框架，在不交换数据的前提下训练白细胞形态分析模型，跨站点表现与对未见机构的泛化优于集中式训练。",
 "key_points": [
@@ -85088,7 +85088,7 @@
 "year": 2025,
 "date": "2025-04-15",
 "link": "https://arxiv.org/abs/2504.11373",
-"cites": 20,
+"cites": 21,
 "zh_title": "Cancer-Myth：评估大模型处理含错误预设的癌症患者问题",
 "summary": "医生评估发现LLM回答总体准确，但常无法识别患者问题中的错误预设；作者构建含585个问题的专家验证对抗数据集Cancer-Myth。",
 "key_points": [
@@ -85226,7 +85226,7 @@
 "year": 2025,
 "date": "2025-05-23",
 "link": "https://doi.org/10.48550/arXiv.2505.17779",
-"cites": 20,
+"cites": 21,
 "zh_title": "U2-BENCH：超声理解的大视觉语言模型基准",
 "summary": "提出首个面向超声理解的LVLM综合基准，含7,241例、15个解剖区域、8类临床任务，并评测23个主流LVLM。",
 "key_points": [
@@ -85631,7 +85631,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://www.semanticscholar.org/paper/b36d4c94059a507528a2398cc298a4b0717bba5e",
-"cites": 4,
+"cites": 5,
 "zh_title": "PoseX：AI在蛋白-配体交叉对接上超越物理方法",
 "summary": "仅有标题：该工作称AI方法在蛋白-配体交叉对接任务上胜过基于物理的方法。",
 "key_points": [],
@@ -86784,7 +86784,7 @@
 "year": 2025,
 "date": "2025-10-14",
 "link": "https://doi.org/10.48550/arXiv.2510.12953",
-"cites": 2,
+"cites": 3,
 "zh_title": "面向胎儿超声解读的认知感知视觉-语言基础模型",
 "summary": "提出FetalMind系统，用专家构建的二部图解耦切面与疾病关联，并结合强化学习，用于胎儿超声报告生成与诊断。",
 "key_points": [
@@ -86990,7 +86990,7 @@
 "year": 2026,
 "date": "2026-02-20",
 "link": "https://doi.org/10.1145/3770855.3818963 10.1145/3770855.3818963 10.1145/3770855.3818963 10.1145/3770855.3818963 10.1",
-"cites": 3,
+"cites": 4,
 "zh_title": "面向情境依赖生物医学问答的条件门控推理",
 "summary": "提出首个条件性生物医学问答基准CondMedQA，并提出CGR框架，构建条件感知知识图并按查询条件激活或剪枝推理路径。",
 "key_points": [
@@ -97989,7 +97989,7 @@
 "year": 2026,
 "date": "2026-01-21",
 "link": "https://doi.org/10.18653/2026.findings-emnlp.1783",
-"cites": 9,
+"cites": 10,
 "zh_title": "检索增强的智能体式评分细则生成，用于可靠的医学回答评估",
 "summary": "提出检索增强多智能体框架，基于权威医学证据自动生成实例级评估细则；在HealthBench与LLMEval-Med上CIA得分分别为50.20%和31.90%，优于GPT-4o基线。",
 "key_points": [
@@ -103265,7 +103265,7 @@
 "year": 2025,
 "date": "2025-09-29",
 "link": "https://arxiv.org/abs/2509.25095",
-"cites": 19,
+"cites": 21,
 "zh_title": "ECG基础模型基准：跨临床任务的现实检验",
 "summary": "在12个公开数据集、26项临床任务上评测8个ECG基础模型，比较微调与冻结设置及数据规模缩放；部分模型优于监督基线，紧凑的ECG-CPC在多数任务类别占优。",
 "key_points": [
@@ -104491,7 +104491,7 @@
 "year": 2025,
 "date": "2025-12-25",
 "link": "https://doi.org/10.48550/arXiv.2512.22278",
-"cites": 2,
+"cites": 3,
 "zh_title": "FETAL-GAUGE：胎儿超声视觉语言模型评测基准",
 "summary": "提出首个且最大的胎儿超声视觉问答基准，用于评估视觉语言模型在多种胎儿超声任务上的表现。",
 "key_points": [
@@ -104933,7 +104933,7 @@
 "year": 2026,
 "date": "2026-04-02",
 "link": "https://doi.org/10.48550/arXiv.2604.01749",
-"cites": 6,
+"cites": 7,
 "zh_title": "Ultrasound-CLIP：面向超声图文理解的语义感知对比预训练",
 "summary": "构建含36.5万图文对、覆盖52类解剖的US-365K数据集与超声诊断分类体系，并提出面向超声的CLIP式对比预训练。",
 "key_points": [
