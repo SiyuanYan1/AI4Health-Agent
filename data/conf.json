@@ -6829,7 +6829,7 @@
 "year": 2025,
 "date": "2025-06-11",
 "link": "https://doi.org/10.48550/arXiv.2506.09513",
-"cites": 50,
+"cites": 51,
 "zh_title": "ReasonMed：37万条多智能体生成医学推理数据集",
 "summary": "EMNLP 2025发布迄今最大医学推理数据集ReasonMed，含37万条高质量样本。",
 "key_points": [
@@ -6855,7 +6855,7 @@
 "year": 2025,
 "date": "2025-06-13",
 "link": "https://doi.org/10.48550/arXiv.2506.11474",
-"cites": 51,
+"cites": 52,
 "zh_title": "Med-PRM：基于指南验证式逐步过程奖励的医学推理模型",
 "summary": "EMNLP 2025 论文提出 Med-PRM 过程奖励建模框架，利用检索增强生成对每一步推理按既有医学知识进行验证，以定位并纠正推理过程中的错误。",
 "key_points": [
@@ -6956,7 +6956,7 @@
 "year": 2025,
 "date": "2025-02-11",
 "link": "https://doi.org/10.48550/arXiv.2502.07143",
-"cites": 32,
+"cites": 33,
 "zh_title": "以耐心问诊：人本医疗对话与有据推理",
 "summary": "EMNLP 2025提出Ask Pati（Ask Patients with Patience），使LLM依据权威指南开展人本化医疗对话。",
 "key_points": [
@@ -7323,7 +7323,7 @@
 "year": 2025,
 "date": "2025-09-22",
 "link": "https://doi.org/10.48550/arXiv.2509.17436",
-"cites": 14,
+"cites": 15,
 "zh_title": "MedFact：LLM医学回答循证事实核查中文数据集",
 "summary": "提出首个面向LLM生成医学内容的循证中文事实核查数据集，含1321个问题与7409条论断。",
 "key_points": [
@@ -7959,7 +7959,7 @@
 "year": 2025,
 "date": "2025-05-31",
 "link": "https://doi.org/10.18653/v1/2025.findings-emnlp.892",
-"cites": 11,
+"cites": 12,
 "zh_title": "DrKGC：动态子图检索增强LLM的知识图谱补全",
 "summary": "提出DrKGC，以动态子图检索增强大语言模型，在通用与生物医学领域完成知识图谱补全。",
 "key_points": [
@@ -10418,7 +10418,7 @@
 "year": 2025,
 "date": "2025-08-07",
 "link": "https://doi.org/10.48550/arXiv.2508.05353",
-"cites": 23,
+"cites": 24,
 "zh_title": "PriorRG：先验引导的胸片报告生成",
 "summary": "利用临床背景与既往影像等患者先验知识，通过对比预训练与粗到精解码生成胸片报告。",
 "key_points": [
@@ -10747,7 +10747,7 @@
 "year": 2025,
 "date": "2025-08-12",
 "link": "https://doi.org/10.1609/aaai.v40i8.37593",
-"cites": 15,
+"cites": 16,
 "zh_title": "SurgPub-Video：面向手术智能的视频视觉语言框架",
 "summary": "发布含3000余个手术视频、2500万标注帧的数据集，并构建专用手术视觉语言模型。",
 "key_points": [
@@ -10848,7 +10848,7 @@
 "year": 2025,
 "date": "2025-11-11",
 "link": "https://doi.org/10.48550/arXiv.2511.08206",
-"cites": 18,
+"cites": 17,
 "zh_title": "EHRStruct：结构化电子病历LLM评测基准",
 "summary": "AAAI 2025提出EHRStruct基准框架，用于系统评估大语言模型在结构化电子病历任务上的表现。",
 "key_points": [
@@ -11024,7 +11024,7 @@
 "year": 2025,
 "date": "2025-11-15",
 "link": "https://doi.org/10.48550/arXiv.2511.12259",
-"cites": 15,
+"cites": 16,
 "zh_title": "面向胸片报告生成的疾病感知双阶段框架",
 "summary": "针对现有方法疾病感知与视觉-语言对齐不足，作者提出疾病感知双阶段框架用于胸片放射报告生成，以减轻医生负担。",
 "key_points": [
@@ -11633,7 +11633,7 @@
 "year": 2025,
 "date": "2025-04-11",
 "link": "https://doi.org/10.1609/aaai.v39i3.32323",
-"cites": 8,
+"cites": 9,
 "zh_title": "边界感知预训练实现域泛化医学标志点检测",
 "summary": "针对多中心数据受隐私与标注成本限制的难题，提出鲁棒边界感知预训练方法以提升医学标志点检测的跨域泛化能力。",
 "key_points": [
@@ -11888,7 +11888,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i45.41242",
-"cites": 8,
+"cites": 9,
 "zh_title": "mmJEPA-ECG：跨体姿毫米波雷达无接触心电监测",
 "summary": "提出基于毫米波雷达的无接触心电监测方法，通过捕捉胸壁微振动实现跨体姿连续心律监测，缓解电极接触的不便。",
 "key_points": [
@@ -12178,7 +12178,7 @@
 "year": 2025,
 "date": "2025-09-11",
 "link": "https://doi.org/10.48550/arXiv.2509.09232",
-"cites": 10,
+"cites": 11,
 "zh_title": "Medverse：全分辨率三维医学图像通用模型",
 "summary": "提出面向全分辨率三维医学图像分割、转换与增强的通用模型，支持免重训的上下文学习。",
 "key_points": [
@@ -24575,7 +24575,7 @@
 "year": 2025,
 "date": "2025-02-15",
 "link": "https://doi.org/10.48550/arXiv.2502.10707",
-"cites": 67,
+"cites": 68,
 "zh_title": "以心电“词句”预训练的心电语言模型",
 "summary": "论文借鉴语言建模思路对心电信号进行预训练，改善以往自监督方法固定窗口切分带来的表征局限。",
 "key_points": [
@@ -25411,7 +25411,7 @@
 "year": 2025,
 "date": "2025-02-27",
 "link": "https://doi.org/10.1109/CVPR52734.2025.00968",
-"cites": 100,
+"cites": 101,
 "zh_title": "多视角纵向数据增强对比学习生成胸片报告",
 "summary": "CVPR 2025提出方法，利用多视角纵向数据与增强对比学习生成胸部X光报告。",
 "key_points": [
@@ -25617,7 +25617,7 @@
 "year": 2025,
 "date": "2025-03-25",
 "link": "https://doi.org/10.1109/CVPR52734.2025.01940",
-"cites": 39,
+"cites": 40,
 "zh_title": "Iris：基于上下文学习的通用医学图像分割框架",
 "summary": "CVPR 2025 提出 Iris 框架，通过参考示例的上下文学习适配新分割任务，无需微调。",
 "key_points": [
@@ -44292,7 +44292,7 @@
 "year": 2025,
 "date": "2025-11-11",
 "link": "https://doi.org/10.1609/aaai.v40i33.40063",
-"cites": 3,
+"cites": 4,
 "zh_title": "VEDA：方差爆炸扩散与退火生成三维分子",
 "summary": "AAAI 2025 论文提出 VEDA，将方差爆炸扩散与退火结合的 SE(3) 等变框架，用于高效生成构象准确的三维分子。",
 "key_points": [
@@ -51488,7 +51488,7 @@
 "year": 2025,
 "date": "2025-04-01",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10980778",
-"cites": 2,
+"cites": 3,
 "zh_title": "自监督预训练跨模态迁移性基准：多器官分割",
 "summary": "基于1万例3D CT，评测对比预测编码、token自蒸馏与掩码图像建模等自监督任务在多器官分割和数据受限微调中的迁移表现。",
 "key_points": [
@@ -66884,7 +66884,7 @@
 "year": 2026,
 "date": "2026-04-07",
 "link": "https://doi.org/10.1109/ISBI61048.2026.11515599",
-"cites": 1,
+"cites": 2,
 "zh_title": "Gaze2Report：用视觉注视提示微调大模型生成影像报告",
 "summary": "提出Gaze2Report框架，用扫描路径预测模型融入放射科医生眼动注视信息，微调大模型生成影像报告。",
 "key_points": [
@@ -72062,7 +72062,7 @@
 "year": 2025,
 "date": "2025-01-01",
 "link": "https://www.semanticscholar.org/paper/ead0ed2ecc38775d6557753d51069a18f2d5f21c",
-"cites": 13,
+"cites": 14,
 "zh_title": "MedMod：电子病历与胸片多模态医学预测基准",
 "summary": "CHIL 2025发布MedMod，一个结合电子病历与胸部X光片的多模态医学预测任务基准。",
 "key_points": [],
@@ -83799,7 +83799,7 @@
 "year": 2025,
 "date": "2025-11-13",
 "link": "https://doi.org/10.48550/arXiv.2511.09947",
-"cites": 5,
+"cites": 6,
 "zh_title": "EEGAgent：基于大语言模型的统一自动化脑电分析框架",
 "summary": "提出EEG Agent框架，利用大语言模型调度并规划多种工具，自动完成脑电基础信息感知、时空探索、事件检测、用户交互与报告生成等任务。",
 "key_points": [
@@ -85060,7 +85060,7 @@
 "year": 2025,
 "date": "2025-11-29",
 "link": "https://doi.org/10.48550/arXiv.2512.00306",
-"cites": 26,
+"cites": 28,
 "zh_title": "VCWorld：用于虚拟细胞模拟的生物世界模型",
 "summary": "提出白盒细胞级模拟器VCWorld，将结构化生物知识与大语言模型迭代推理结合，以数据高效方式预测细胞对扰动的响应。",
 "key_points": [
@@ -86478,7 +86478,7 @@
 "year": 2025,
 "date": "2025-11-03",
 "link": "https://doi.org/10.1145/3770855.3818911",
-"cites": 33,
+"cites": 34,
 "zh_title": "AnyPPG：基于超10万小时记录的ECG引导PPG基础模型",
 "summary": "提出AnyPPG，用ECG引导在六个大型数据源、逾10万小时PPG-ECG同步记录上预训练，探索PPG在心血管之外的整体健康画像潜力。",
 "key_points": [
@@ -87485,7 +87485,7 @@
 "year": 2026,
 "date": "2026-08-08",
 "link": "https://doi.org/10.1145/3770855.3819000",
-"cites": 1,
+"cites": 2,
 "zh_title": "连接ECG与PPG：面向稳健生理分析的潜空间预测",
 "summary": "提出面向PPG与ECG的多模态联合嵌入预测架构，在统一潜空间预测以规避输入噪声，并用模态随机丢弃训练。",
 "key_points": [
@@ -98129,7 +98129,7 @@
 "year": 2026,
 "date": "2026-05-28",
 "link": "https://doi.org/10.18653/2026.findings-emnlp.1963",
-"cites": 5,
+"cites": 4,
 "zh_title": "LLM临床分诊失败源自何处：定位选择题格式效应",
 "summary": "利用稀疏自编码器分析Gemma 3与Qwen3，发现选择题格式下的分诊差异出现在决策token处，而非病例理解阶段。",
 "key_points": [
@@ -98678,7 +98678,7 @@
 "year": 2026,
 "date": "2026-06-01",
 "link": "https://doi.org/10.48550/arXiv.2606.02215",
-"cites": 1,
+"cites": 2,
 "zh_title": "经验使其更好：面向循证健康社区笔记的自进化LLM智能体",
 "summary": "提出EvoNote智能体框架，利用经验记忆自进化生成健康社区笔记，并构建1.2K条多模态基准MM-HealthCN评估。",
 "key_points": [
@@ -101434,7 +101434,7 @@
 "year": 2025,
 "date": "2025-03-25",
 "link": "https://arxiv.org/abs/2503.19740",
-"cites": 36,
+"cites": 37,
 "zh_title": "LEMON：大规模内镜单目数据集与手术感知基础模型",
 "summary": "LEMON 汇集 4K+ 手术视频、938 小时、8500 万帧，并提出自监督知识蒸馏预训练的基础模型 LemonFM。",
 "key_points": [
@@ -102164,7 +102164,7 @@
 "year": 2026,
 "date": "2026-03-19",
 "link": "https://doi.org/10.48550/arXiv.2603.18461",
-"cites": 2,
+"cites": 3,
 "zh_title": "细胞类型原型引导的病理图像基因表达估计网络",
 "summary": "提出CPNN，利用公开单细胞RNA测序数据估计细胞类型原型，并从病理图像学习细胞类型组成权重，以估计基因表达。",
 "key_points": [
@@ -102433,7 +102433,7 @@
 "year": 2026,
 "date": "2026-03-30",
 "link": "https://doi.org/10.48550/arXiv.2603.28120",
-"cites": 1,
+"cites": 2,
 "zh_title": "MedLoc-R1：医学视觉定位的GRPO课程奖励调度",
 "summary": "针对 GRPO 在医学视觉定位中奖励稀疏问题，提出按模型表现渐进收紧 IoU 奖励标准的调度框架 MedLoc-R1。",
 "key_points": [
@@ -103237,7 +103237,7 @@
 "year": 2025,
 "date": "2025-06-16",
 "link": "https://doi.org/10.48550/arXiv.2506.13474",
-"cites": 23,
+"cites": 24,
 "zh_title": "基于强化学习的假设驱动临床决策语言智能体",
 "summary": "提出LA-CDM，一个假设驱动、感知不确定性的语言智能体，通过强化学习在交互式、迭代的诊断过程中逐步收敛到诊断。",
 "key_points": [
@@ -103569,7 +103569,7 @@
 "year": 2026,
 "date": "2026-04-14",
 "link": "https://doi.org/10.48550/arXiv.2604.16506",
-"cites": 15,
+"cites": 16,
 "zh_title": "多图像医学思考：MedThinkVQA基准",
 "summary": "提出专家标注的多图像医学诊断推理基准MedThinkVQA，含8067例，最强模型GPT/Gemini/Claude准确率仅约55-57%。",
 "key_points": [
@@ -103733,7 +103733,7 @@
 "year": 2026,
 "date": "2026-02-18",
 "link": "https://doi.org/10.48550/arXiv.2602.16747",
-"cites": 9,
+"cites": 10,
 "zh_title": "LiveClin：无泄漏的实时临床基准",
 "summary": "基于同行评审病例报告构建、每半年更新的医学LLM动态基准，含1,407例病例、6,605个问题，由239名医师参与验证。",
 "key_points": [
@@ -104120,7 +104120,7 @@
 "year": 2026,
 "date": "2026-03-08",
 "link": "https://doi.org/10.48550/arXiv.2603.07710",
-"cites": 2,
+"cites": 3,
 "zh_title": "逆向蒸馏：让蛋白质语言模型表征随规模稳定提升",
 "summary": "提出逆向蒸馏框架，借助同家族小模型将大PLM表征分解为正交子空间，形成嵌套结构，使大模型稳定优于小模型。",
 "key_points": [
@@ -104683,7 +104683,7 @@
 "year": 2026,
 "date": "2026-02-06",
 "link": "https://doi.org/10.48550/arXiv.2602.06965",
-"cites": 27,
+"cites": 28,
 "zh_title": "MedMO：面向医学图像的定位与理解多模态大模型",
 "summary": "MedMO为仅用医学领域数据训练的多模态基础模型，采用跨模态预训练、指令微调及带GIoU奖励的强化学习。",
 "key_points": [
@@ -104767,7 +104767,7 @@
 "year": 2026,
 "date": "2026-02-23",
 "link": "https://doi.org/10.48550/arXiv.2602.20423",
-"cites": 12,
+"cites": 13,
 "zh_title": "MedCLIPSeg：面向数据高效与泛化的概率视觉语言医学图像分割",
 "summary": "基于CLIP的补丁级概率跨模态注意力框架，建模预测不确定性，在16个数据集上评估医学图像分割。",
 "key_points": [
@@ -104961,7 +104961,7 @@
 "year": 2025,
 "date": "2025-11-18",
 "link": "https://doi.org/10.48550/arXiv.2511.14918",
-"cites": 10,
+"cites": 11,
 "zh_title": "X-WIN：通过预测式感知构建胸片世界模型",
 "summary": "提出胸片世界模型X-WIN，通过在潜空间预测胸部CT的2D投影，将3D解剖知识蒸馏到CXR表征学习中。",
 "key_points": [
@@ -105015,7 +105015,7 @@
 "year": 2026,
 "date": "2026-03-19",
 "link": "https://doi.org/10.48550/arXiv.2603.19516",
-"cites": 7,
+"cites": 8,
 "zh_title": "Gastric-X：胃癌视觉语言模型多模态多期相基准数据集",
 "summary": "提出含1.7K例的胃癌多模态基准，含平扫/动态CT、内镜、生化指标与诊断记录，用于评测VLM的多项任务。",
 "key_points": [
@@ -111057,7 +111057,7 @@
 "year": 2026,
 "date": "2026-08-31",
 "link": "https://doi.org/10.48550/arXiv.2608.30188",
-"cites": 4
+"cites": 5
 },
 "cbb19baf6ae38fbb0383a8495f90d2fa05ca3c35": {
 "pid": "cbb19baf6ae38fbb0383a8495f90d2fa05ca3c35",
@@ -111117,7 +111117,7 @@
 "year": 2026,
 "date": "2026-01-01",
 "link": "https://doi.org/10.18653/2026.emnlp-main.469",
-"cites": 3
+"cites": 4
 },
 "24ebcb3f6cef107d03dd5aff5e2ba631a770a38f": {
 "pid": "24ebcb3f6cef107d03dd5aff5e2ba631a770a38f",
