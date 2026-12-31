@@ -1801,7 +1801,7 @@
 "year": 2026,
 "date": "2026-01-05",
 "link": "https://doi.org/10.48550/arXiv.2601.01802",
-"cites": 14,
+"cites": 15,
 "zh_title": "PsychEval：高拟真AI心理咨询师多会话多疗法基准",
 "summary": "提出面向AI心理咨询的多会话、多疗法高拟真基准PsychEval，考察长程记忆连续性与动态目标追踪等能力。",
 "key_points": [
@@ -7246,7 +7246,7 @@
 "year": 2025,
 "date": "2025-04-30",
 "link": "https://doi.org/10.48550/arXiv.2504.21800",
-"cites": 13,
+"cites": 14,
 "zh_title": "合成治疗对话有多真实？延长暴露对话保真度评估",
 "summary": "研究合成PTSD延长暴露治疗对话，并从语言、结构与治疗协议等指标评估其保真度。",
 "key_points": [
@@ -10215,7 +10215,7 @@
 "year": 2025,
 "date": "2025-04-11",
 "link": "https://doi.org/10.1609/aaai.v39i22.34536",
-"cites": 37,
+"cites": 38,
 "skip": true
 },
 "2fd3ebcc9ab0ffd4b544d8b1515567f88f5a771d": {
@@ -14453,7 +14453,7 @@
 "year": 2026,
 "date": "2026-03-14",
 "link": "https://doi.org/10.1609/aaai.v40i26.39300",
-"cites": 1,
+"cites": 2,
 "skip": true
 },
 "eaeab4d5c08c3a5de571796785eb8f45bffebe9a": {
@@ -25719,7 +25719,7 @@
 "year": 2025,
 "date": "2025-03-13",
 "link": "https://doi.org/10.1109/CVPR52734.2025.00954",
-"cites": 22,
+"cites": 23,
 "zh_title": "dFLMoE：专家混合的去中心化联邦学习医学数据分析",
 "summary": "提出基于专家混合的去中心化联邦学习方法，在保护患者隐私前提下用于医学数据分析。",
 "key_points": [
@@ -30746,7 +30746,7 @@
 "year": 2025,
 "date": "2025-08-25",
 "link": "https://doi.org/10.1145/3746027.3758255",
-"cites": 21,
+"cites": 22,
 "zh_title": "Gaze into the Heart：rPPG 与健康标志物多视角视频数据集",
 "summary": "ACM MM 2025 发布大规模多视角视频数据集，含 600 名受试者 3600 段同步录制，用于远程光电容积描记与健康生物标志物估计。",
 "key_points": [
@@ -34078,7 +34078,7 @@
 "year": 2026,
 "date": "2026-06-18",
 "link": "https://doi.org/10.1007/978-3-032-04978-0_9",
-"cites": 16,
+"cites": 17,
 "zh_title": "医学VQA下的多模态大模型置信度校准研究",
 "summary": "通过医学视觉问答首次系统分析多模态大模型准确率与置信度的失配，并提出校准方法。",
 "key_points": [
@@ -34497,7 +34497,7 @@
 "year": 2025,
 "date": "2025-06-29",
 "link": "https://doi.org/10.48550/arXiv.2506.23298",
-"cites": 8,
+"cites": 9,
 "zh_title": "揭示与缓解MLLM医学图像少样本学习的校准偏差与不公平",
 "summary": "首次考察多模态大模型少样本医学图像分类的校准偏差与人群不公平，并提出缓解方法。",
 "key_points": [
@@ -57245,7 +57245,7 @@
 "year": 2025,
 "date": "2025-04-14",
 "link": "https://doi.org/10.1109/ISBI60581.2025.10981142",
-"cites": 0,
+"cites": 1,
 "zh_title": "混合专家框架分类口腔潜在恶性疾患",
 "summary": "以三种损失函数的MobileNetV2专家加聚合模块分类口腔潜在恶性疾患，测试准确率0.636、加权F1 0.422。",
 "key_points": [
@@ -92594,7 +92594,7 @@
 "year": 2026,
 "date": "2026-06-18",
 "link": "https://doi.org/10.1007/978-3-032-38091-3_31",
-"cites": 0,
+"cites": 1,
 "zh_title": "融合元数据的几何感知超像素图Transformer用于皮肤病变分类",
 "summary": "提出以超像素区域构图、编码区域间几何并引入元数据上下文节点的皮肤镜图像分类框架。",
 "key_points": [
@@ -98185,7 +98185,7 @@
 "year": 2026,
 "date": "2026-08-27",
 "link": "https://doi.org/10.48550/arXiv.2608.27004",
-"cites": 5,
+"cites": 6,
 "zh_title": "MVC-Bench：医学视觉语言模型校准基准",
 "summary": "提出面向医学图像分类的VLM校准基准，涵盖眼底、组织病理和胸片，评估域偏移、校准策略与提示稳定性。",
 "key_points": [
@@ -111045,7 +111045,7 @@
 "year": 2026,
 "date": "2026-06-12",
 "link": "https://doi.org/10.48550/arXiv.2606.14697",
-"cites": 3
+"cites": 4
 },
 "9eb8e49f0a50a4b7b05af5f88e6f76eabd160c92": {
 "pid": "9eb8e49f0a50a4b7b05af5f88e6f76eabd160c92",
